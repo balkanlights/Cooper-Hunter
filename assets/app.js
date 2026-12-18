@@ -102,6 +102,7 @@
     var tray = document.getElementById("compare-tray");
     if (tray) {
       tray.hidden = list.length === 0;
+      tray.style.display = list.length === 0 ? "none" : "";
       document.getElementById("tray-text").textContent =
         list.length + " modell kiválasztva" + (list.length < 2 ? " — válasszon még egyet" : "");
     }
