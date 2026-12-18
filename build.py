@@ -1,7 +1,18 @@
 #!/usr/bin/env python3
-"""Cooper & Hunter static site generator. No framework, GitHub Pages ready.
-Reads data/products.json, writes site/. Run: python3 build.py"""
-import json, re, html, unicodedata, shutil
+"""Cooper & Hunter magyar katalógusoldal generátor (CH-Klíma Magyarország Kft.).
+Lovable nélkül, statikus HTML, GitHub Pages kész.
+Adat: data/products.json (226 modell, lengyel gyártói adatlapokból).
+Futtatás: python3 build.py
+
+KÉPEK: USE_PRODUCT_IMAGES kapcsoló. True esetén a assets-src/ mappában lévő
+termékfotók kerülnek az oldalra (forrásuk: images.json, nagyrészt a cég saját
+chklima.hu oldala). False esetén saját semleges illusztráció jelenik meg.
+Saját fotókra cserélés: tedd a képet assets-src/ alá ugyanazzal a névvel,
+vagy módosítsd az IMAGE_MAP-et.
+A repóban a fotók base64 szövegként vannak (.webp.b64), mert a feltöltés
+szöveges; az app.js a böngészőben állítja vissza őket data URI-vá.
+"""
+import json, re, html, unicodedata, shutil, base64
 from pathlib import Path
 from collections import defaultdict
 
@@ -10,158 +21,261 @@ SITE = ROOT / "site"
 DATA = json.loads((ROOT / "data/products.json").read_text(encoding="utf-8"))
 PRODUCTS = DATA["products"]
 
-CATS = {
- "klimatyzatory-pokojowe": ("Klimatyzatory pokojowe", "Ścienne i konsolowe klimatyzatory split do mieszkań i domów."),
- "free-match": ("Free-Match (multi split)", "Jedna jednostka zewnętrzna i kilka jednostek wewnętrznych w różnych pomieszczeniach."),
- "komercyjne": ("Klimatyzatory komercyjne", "Kasetonowe, kanałowe i przypodłogowo-podsufitowe rozwiązania do obiektów komercyjnych."),
- "pompy-ciepla": ("Pompy ciepła", "Pompy ciepła do ogrzewania i przygotowania ciepłej wody."),
- "hrv": ("Centrale wentylacyjne HRV", "Wentylacja mechaniczna z odzyskiem ciepła."),
- "rekuperatory-scienne": ("Rekuperatory ścienne", "Decentralne rekuperatory montowane w ścianie."),
- "oczyszczacze": ("Oczyszczacze powietrza", "Oczyszczanie powietrza w pomieszczeniach."),
- "klimakonwektory": ("Klimakonwektory", "Klimakonwektory ścienne, kasetonowe, kanałowe i przypodłogowe."),
- "sterowanie": ("Sterowanie", "Piloty, sterowniki i moduły komunikacyjne."),
-}
-SOLUTIONS = [
- ("dla-domu","Dla domu","Klimatyzacja i ogrzewanie dla domu jednorodzinnego — od pojedynczego splita po system multi."),
- ("dla-mieszkania","Dla mieszkania","Ciche jednostki ścienne i konsolowe do salonu i sypialni."),
- ("dla-hotelu","Dla hotelu","Rozwiązania do pokoi hotelowych i części wspólnych, z centralnym sterowaniem."),
- ("dla-lokalu","Dla lokalu usługowego","Sklepy, restauracje i biura — wydajność i niezawodność przez cały rok."),
- ("dla-duzych-obiektow","Dla dużych obiektów","Systemy komercyjne i wentylacja z odzyskiem ciepła dla większych budynków."),
+USE_PRODUCT_IMAGES = True
+# családnév-részlet -> képfájl az assets-src/ mappában
+IMAGE_MAP = [
+    ("Arctic Plus", "arctic-plus.webp"), ("Arctic 2", "arctic-2.webp"),
+    ("Supreme Continental", "supreme-continental-2.webp"),
+    ("Nature", "nature.webp"), ("Daytona", "daytona-2.webp"),
+    ("Veritas", "veritas-2.webp"), ("Vital", "vital.webp"),
+    ("Veyron", "veyron.webp"), ("Konsole", "konsole-2.webp"),
+    ("Ecopower", "ecopower-r290.webp"), ("Hyperpower", "ecopower-r290.webp"),
+    ("Kasetonowe", "kazettas.webp"),
 ]
 
+COMPANY = {
+    "name": "CH-Klíma Magyarország Kft.",
+    "brand": "C&H Klíma",
+    "address": "1151 Budapest, Bogáncs utca 1–3.",
+    "phone": "+36 30 010 7752", "phone_href": "+36300107752",
+    "email": "info@chklima.hu",
+}
+PARTNERS = [
+    ("Budapest", "1151 Budapest, Bogáncs utca 1–3.", "+36 30 010 7752", "info@chklima.hu"),
+    ("Budapest XVIII.", "1182 Budapest, Üllői út 545.", "+36 1 295 0296 · +36 70 360 9454", "info@pannonklima.hu"),
+    ("Siófok", "8000 Siófok, Vámház utca 4.", "+36 20 992 2600", "info@xxl-klima.hu"),
+    ("Szentendre", "2000 Szentendre, Paprikabíró utca 20–23.", "+36 70 310 8981", "info@kontaktklima.hu"),
+    ("Vác", "2600 Vác, Zrínyi Miklós u. 17.", "+36 20 297 3536", "info@jakuklima.hu"),
+    ("Kaposvár", "7400 Kaposvár, Vásártéri út 1.", "+36 20 428 2394", "ugklima@gmail.com"),
+    ("Debrecen", "4028 Debrecen, Árpád tér 16.", "+36 52 954 032", "info@gmklima.hu"),
+    ("Nagykürtös (SK)", "99001 Nagykürtös, Nemocničná 757.", "+421 907 832 491", "info@cooperklima.sk"),
+]
+
+CATS = {
+ "klimatyzatory-pokojowe": ("Lakossági klímák", "Oldalfali és konzol split klímák lakásba, házba — hűtésre és fűtésre."),
+ "free-match": ("Multi split (Free-Match)", "Egy kültéri egység, több beltéri: minden szobába külön szabályozható klíma."),
+ "komercyjne": ("Kereskedelmi klímák", "Kazettás, légcsatornázható és padló/mennyezeti rendszerek üzletbe, irodába."),
+ "pompy-ciepla": ("Hőszivattyúk", "Monoblokk hőszivattyúk fűtésre és melegvízre, R290 és R32 hűtőközeggel."),
+ "hrv": ("HRV légkezelők", "Hővisszanyerős szellőztetés: friss levegő, minimális hőveszteséggel."),
+ "rekuperatory-scienne": ("Fali hővisszanyerők", "Helyiségenként telepíthető, falba építhető szellőztetők."),
+ "oczyszczacze": ("Légtisztítók", "Tisztább levegő a lakásban, allergiásoknak is."),
+ "klimakonwektory": ("Fan-coilok", "Vizes rendszerekhez: oldalfali, kazettás, légcsatornás és padló kivitel."),
+ "sterowanie": ("Vezérlés", "Távirányítók, fali vezérlők, Wi-Fi modulok és központi rendszerek."),
+}
+SOLUTIONS = [
+ ("otthonra","Otthonra","Családi házba és lakásba: csendes oldalfali klímák, amelyek télen fűtenek is.","klimatyzatory-pokojowe"),
+ ("lakasba","Lakásba","Kompakt beltéri egységek nappaliba és hálóba, Wi-Fi vezérléssel telefonról.","klimatyzatory-pokojowe"),
+ ("hotelbe","Hotelbe","Szobánként szabályozható rendszerek központi felügyelettel.","free-match"),
+ ("uzletbe","Üzletbe, irodába","Nagy teljesítmény, egyenletes légelosztás, egész éves üzem.","komercyjne"),
+ ("nagy-epuletbe","Nagy épületbe","Kereskedelmi rendszerek és hővisszanyerős szellőztetés egy kézből.","komercyjne"),
+]
+# lengyel családnevek magyarítása megjelenítéshez (az adat változatlan)
+FAM_HU = [
+ ("(Free-Match beltéri)", "(Free-Match beltéri)"), ("(kültéri egység)", "(kültéri egység)"),
+ ("(víztartály/hidromodul)", "(víztartály / hidromodul)"), ("(komercyjne)", "(kereskedelmi)"),
+ ("Kanałowe 2", "Légcsatornás 2"), ("Kasetonowe 2", "Kazettás 2"),
+ ("Przypodłogowo-podsufitowe 2", "Padló/mennyezeti 2"),
+ ("Agregaty do central + AHU Kit", "Légkezelő aggregát + AHU Kit"),
+ ("Przenośne", "Mobil klíma"), ("Nagrzewnica elektryczna HRV", "HRV elektromos fűtő"),
+ ("Rekuperatory ścienne", "Fali hővisszanyerő"),
+ ("Klimakonwektory kanałowe", "Légcsatornás fan-coil"),
+ ("Klimakonwektory kasetonowe", "Kazettás fan-coil"),
+ ("Klimakonwektory przypodłogowe", "Padló fan-coil"),
+ ("Klimakonwektory ścienne", "Oldalfali fan-coil"),
+ ("Bramka Modbus", "Modbus átjáró"), ("Czujnik HRV", "HRV érzékelő"),
+ ("Hydromoduł All-in-One", "Hidromodul All-in-One"), ("Hydromoduł", "Hidromodul"),
+ ("Moduł Fresh Air Kit", "Fresh Air Kit modul"), ("Moduł WiFi HRV", "HRV Wi-Fi modul"),
+ ("Moduł WiFi pompy ciepła", "Hőszivattyú Wi-Fi modul"),
+ ("Moduł jakości powietrza IAQ", "IAQ levegőminőség-modul"),
+ ("Moduł sterowania On/Off", "On/Off vezérlőmodul"),
+ ("Pilot klimakonwektora", "Fan-coil távirányító"), ("Pilot", "Távirányító"),
+ ("Sterowanie HRV", "HRV vezérlés"), ("Sterowanie klimatyzatory", "Klíma vezérlés"),
+ ("Sterowanie pompy ciepła", "Hőszivattyú vezérlés"),
+ ("Sterownik centralny klimakonwektorów", "Fan-coil központi vezérlő"),
+ ("Sterownik centralny", "Központi vezérlő"),
+ ("Sterownik dotykowy HRV", "HRV érintős vezérlő"),
+ ("Sterownik klimakonwektora", "Fan-coil vezérlő"),
+ ("Sterownik przewodowy", "Vezetékes vezérlő"),
+ ("Sterownik rozszerzeń pompy ciepła", "Hőszivattyú bővítő vezérlő"),
+]
+def fam_hu(f):
+    for pl, hu in FAM_HU:
+        f = f.replace(pl, hu)
+    return f
+for p in PRODUCTS:
+    p["family_hu"] = fam_hu(p["family"])
+
 def slug(s):
-    s = unicodedata.normalize("NFKD", str(s)).encode("ascii","ignore").decode()
-    return re.sub(r"[^a-z0-9]+","-",s.lower()).strip("-") or "x"
+    s = unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-") or "x"
 def e(s): return html.escape(str(s)) if s is not None else ""
 def num(v, unit=""):
     if v is None or v == "": return None
-    if isinstance(v,(int,float)):
-        t = f"{v:,.2f}".replace(","," ").rstrip("0").rstrip(".").replace(".",",")
-    else: t = str(v)
+    if isinstance(v, (int, float)):
+        t = f"{v:,.2f}".replace(",", " ").rstrip("0").rstrip(".").replace(".", ",")
+    else:
+        t = str(v)
     return t + unit
-def price(v):
-    return f"{v:,.0f}".replace(","," ") + " zł netto" if isinstance(v,(int,float)) else None
-
-# Polish display names for families scraped with Hungarian annotations
-FAM_PL = {"(Free-Match beltéri)": "(jednostka wewnętrzna Free-Match)",
-          "(kültéri egység)": "(jednostka zewnętrzna)",
-          "(víztartály/hidromodul)": "(zasobnik / hydromoduł)"}
-for p in PRODUCTS:
-    for hu, pl in FAM_PL.items():
-        p["family"] = p["family"].replace(hu, pl)
 
 by_cat = defaultdict(list); by_fam = defaultdict(list)
 for p in PRODUCTS:
     by_cat[p["category"]].append(p)
     by_fam[(p["category"], p["family"])].append(p)
-for v in list(by_cat.values())+list(by_fam.values()):
-    v.sort(key=lambda p:(p.get("cooling_kw") or 999, p["model"]))
+for v in list(by_cat.values()) + list(by_fam.values()):
+    v.sort(key=lambda p: (p.get("cooling_kw") or 999, p["model"]))
 
-def fam_url(cat,fam): return f"rodziny/{cat}--{slug(fam)}.html"
-def model_url(p): return f"modele/{slug(p['model'])}.html"
-def cat_url(c): return f"kategorie/{c}.html"
+def fam_url(cat, fam): return f"csalad/{cat}--{slug(fam)}.html"
+def model_url(p): return f"modell/{slug(p['model'])}.html"
+def cat_url(c): return f"kategoria/{c}.html"
 
-# ---------- shared chrome ----------
+def image_for(family):
+    if not USE_PRODUCT_IMAGES: return None
+    for key, fn in IMAGE_MAP:
+        if key in family and ((ROOT / "assets-src" / fn).exists() or (ROOT / "assets-src" / (fn + ".b64")).exists()):
+            return fn
+    return None
+
+def illu(label):
+    return f"""<svg class="illu" viewBox="0 0 320 180" role="img" aria-label="{e(label)}">
+<rect width="320" height="180" fill="#eef3f9"/><circle cx="278" cy="26" r="56" fill="#dbe7f4"/>
+<rect x="42" y="50" width="236" height="60" rx="14" fill="#ffffff" stroke="#c9d6e6"/>
+<rect x="60" y="90" width="200" height="8" rx="4" fill="#c9d6e6"/>
+<rect x="60" y="66" width="72" height="7" rx="3.5" fill="#d9232e"/>
+<path d="M86 128 q10 14 0 28 M140 128 q10 14 0 28 M194 128 q10 14 0 28 M240 128 q10 14 0 28" stroke="#7db8f0" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="42" y="34" font-family="Arial" font-size="15" font-weight="bold" fill="#0a2a52">CH</text></svg>"""
+
+def visual(prefix, family, label, cls="card-img"):
+    fn = image_for(family)
+    if fn:
+        return (f'<span class="{cls}"><img data-b64="{prefix}assets/img/{fn}.b64" '
+                f'src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 500 500%27%3E%3Crect width=%27500%27 height=%27500%27 fill=%27%23eef3f9%27/%3E%3C/svg%3E" '
+                f'alt="Cooper&amp;Hunter {e(label)}" loading="lazy" width="500" height="500"></span>')
+    return f'<span class="{cls}">{illu(label)}</span>'
+
+# ---------- közös keret ----------
 def nav(prefix):
     cols = ""
-    for c,(name,_) in CATS.items():
-        fams = sorted({f for (cc,f) in by_fam if cc==c})
-        links = "".join(f'<li><a href="{prefix}{fam_url(c,f)}">{e(f)}</a></li>' for f in fams)
-        cols += f'<div class="mega-col"><a class="mega-head" href="{prefix}{cat_url(c)}">{e(name)}</a><ul>{links}</ul></div>'
-    sol = "".join(f'<li><a href="{prefix}rozwiazania/{s}.html">{e(t)}</a></li>' for s,t,_ in SOLUTIONS)
+    for c, (name, _) in CATS.items():
+        fams = sorted({f for (cc, f) in by_fam if cc == c}, key=fam_hu)
+        links = "".join(f'<li><a href="{prefix}{fam_url(c, f)}">{e(fam_hu(f))}</a></li>' for f in fams)
+        cols += (f'<div class="mega-col"><a class="mega-head" href="{prefix}{cat_url(c)}">{e(name)}</a>'
+                 f'<span class="mega-count">{len(by_cat[c])} modell</span><ul>{links}</ul></div>')
+    sol = "".join(f'<li><a href="{prefix}megoldasok/{s}.html">{e(t)}</a></li>' for s, t, _, _ in SOLUTIONS)
     mob = ""
-    for c,(name,_) in CATS.items():
-        fams = sorted({f for (cc,f) in by_fam if cc==c})
-        links = "".join(f'<li><a href="{prefix}{fam_url(c,f)}">{e(f)}</a></li>' for f in fams)
-        mob += (f'<div class="acc"><button class="acc-btn" aria-expanded="false">{e(name)}<span aria-hidden="true">▾</span></button>'
-                f'<div class="acc-panel" hidden><ul><li><a href="{prefix}{cat_url(c)}"><strong>Wszystkie: {e(name)}</strong></a></li>{links}</ul></div></div>')
+    for c, (name, _) in CATS.items():
+        fams = sorted({f for (cc, f) in by_fam if cc == c}, key=fam_hu)
+        links = "".join(f'<li><a href="{prefix}{fam_url(c, f)}">{e(fam_hu(f))}</a></li>' for f in fams)
+        mob += (f'<div class="acc"><button class="acc-btn" aria-expanded="false">{e(name)}'
+                f'<span aria-hidden="true">▾</span></button><div class="acc-panel" hidden><ul>'
+                f'<li><a href="{prefix}{cat_url(c)}"><strong>Összes: {e(name)}</strong></a></li>{links}</ul></div></div>')
     return f"""
+<a class="skip" href="#tartalom">Ugrás a tartalomra</a>
+<div class="topbar"><div class="wrap topbar-in">
+ <span>{COMPANY['name']} · Cooper&amp;Hunter magyarországi forgalmazó</span>
+ <span class="topbar-links"><a href="tel:{COMPANY['phone_href']}">{COMPANY['phone']}</a>
+ <a href="mailto:{COMPANY['email']}">{COMPANY['email']}</a></span>
+</div></div>
 <header class="site-header">
  <div class="wrap header-in">
-  <a class="logo" href="{prefix}index.html" aria-label="Cooper and Hunter — strona główna">
+  <a class="logo" href="{prefix}index.html" aria-label="C&amp;H Klíma — főoldal">
     <span class="monogram"><span class="c">C</span><span class="h">H</span></span>
     <span class="logo-text">Cooper <span class="amp">&amp;</span> Hunter<small>COMFORT INNOVATIONS</small></span>
   </a>
-  <nav class="main-nav" aria-label="Menu główne">
+  <form class="head-search" action="{prefix}kereso.html" method="get" role="search">
+    <label class="sr" for="hq">Keresés modellre vagy családra</label>
+    <input id="hq" name="q" type="search" placeholder="Keresés: modellkód, pl. CH-S09…">
+    <button type="submit" aria-label="Keresés">⌕</button>
+  </form>
+  <nav class="main-nav" aria-label="Főmenü">
     <div class="has-drop">
-      <button class="nav-btn" aria-expanded="false" aria-haspopup="true">Produkty <span aria-hidden="true">▾</span></button>
+      <button class="nav-btn" aria-expanded="false" aria-haspopup="true">Termékek <span aria-hidden="true">▾</span></button>
       <div class="mega" hidden><div class="mega-grid">{cols}</div></div>
     </div>
     <div class="has-drop">
-      <button class="nav-btn" aria-expanded="false" aria-haspopup="true">Rozwiązania <span aria-hidden="true">▾</span></button>
+      <button class="nav-btn" aria-expanded="false" aria-haspopup="true">Megoldások <span aria-hidden="true">▾</span></button>
       <div class="drop" hidden><ul>{sol}</ul></div>
     </div>
-    <a class="nav-link" href="{prefix}szukaj.html">Szukaj i porównaj</a>
-    <a class="nav-cta" href="{prefix}kontakt.html">Kontakt</a>
+    <a class="nav-link" href="{prefix}kereso.html">Kereső és összehasonlítás</a>
+    <a class="nav-cta" href="{prefix}kapcsolat.html">Kapcsolat</a>
   </nav>
-  <button class="burger" aria-expanded="false" aria-label="Otwórz menu">☰</button>
+  <button class="burger" aria-expanded="false" aria-label="Menü megnyitása">☰</button>
  </div>
  <div class="mobile-menu" hidden>
-   <a class="mob-link" href="{prefix}szukaj.html">Szukaj i porównaj</a>
-   <div class="acc"><button class="acc-btn" aria-expanded="false">Rozwiązania<span aria-hidden="true">▾</span></button>
+   <form class="head-search mob" action="{prefix}kereso.html" method="get" role="search">
+     <label class="sr" for="mq">Keresés</label>
+     <input id="mq" name="q" type="search" placeholder="Modellkód, család…">
+     <button type="submit" aria-label="Keresés">⌕</button>
+   </form>
+   <a class="mob-link" href="{prefix}kereso.html">Kereső és összehasonlítás</a>
+   <div class="acc"><button class="acc-btn" aria-expanded="false">Megoldások<span aria-hidden="true">▾</span></button>
      <div class="acc-panel" hidden><ul>{sol}</ul></div></div>
    {mob}
-   <a class="mob-link" href="{prefix}kontakt.html">Kontakt</a>
+   <a class="mob-link" href="{prefix}kapcsolat.html">Kapcsolat</a>
+   <a class="mob-call" href="tel:{COMPANY['phone_href']}">Hívás: {COMPANY['phone']}</a>
  </div>
 </header>"""
 
 def footer(prefix):
-    cats = "".join(f'<li><a href="{prefix}{cat_url(c)}">{e(n)}</a></li>' for c,(n,_) in CATS.items())
+    cats = "".join(f'<li><a href="{prefix}{cat_url(c)}">{e(n)}</a></li>' for c, (n, _) in CATS.items())
+    sols = "".join(f'<li><a href="{prefix}megoldasok/{s}.html">{e(t)}</a></li>' for s, t, _, _ in SOLUTIONS)
     return f"""
 <footer class="site-footer"><div class="wrap foot-grid">
  <div><span class="monogram light"><span class="c">C</span><span class="h">H</span></span>
- <p>Cooper &amp; Hunter — klimatyzacja, pompy ciepła i wentylacja z odzyskiem ciepła.</p>
- <p class="muted">Dane techniczne pochodzą z kart katalogowych producenta. Ceny netto z cennika 2026/2027, jeśli podano.</p></div>
- <div><h3>Produkty</h3><ul>{cats}</ul></div>
- <div><h3>Na skróty</h3><ul>
-   <li><a href="{prefix}szukaj.html">Szukaj i porównaj modele</a></li>
-   <li><a href="{prefix}kontakt.html">Kontakt</a></li>
-   <li><a href="{prefix}index.html">Strona główna</a></li></ul></div>
-</div><div class="wrap foot-bottom">© Cooper &amp; Hunter Polska — strona katalogowa.</div></footer>"""
+ <p><strong>{COMPANY['name']}</strong><br>{COMPANY['address']}<br>
+ <a href="tel:{COMPANY['phone_href']}">{COMPANY['phone']}</a><br>
+ <a href="mailto:{COMPANY['email']}">{COMPANY['email']}</a></p>
+ <p class="muted">A műszaki adatok a gyártói adatlapokból származnak. A gyártó fenntartja a műszaki adatok és a konstrukció megváltoztatásának jogát.</p></div>
+ <div><h3>Termékek</h3><ul>{cats}</ul></div>
+ <div><h3>Megoldások</h3><ul>{sols}</ul></div>
+ <div><h3>Gyors elérés</h3><ul>
+   <li><a href="{prefix}kereso.html">Kereső és összehasonlítás</a></li>
+   <li><a href="{prefix}kapcsolat.html">Kapcsolat és partnerek</a></li>
+   <li><a href="{prefix}index.html">Főoldal</a></li></ul></div>
+</div><div class="wrap foot-bottom">© {COMPANY['name']} — Cooper&amp;Hunter katalógus. Árakért és készletért kérjen ajánlatot.</div></footer>
+<div class="compare-tray" id="compare-tray" hidden>
+  <span id="tray-text"></span>
+  <a class="btn red small" href="{prefix}kereso.html#osszehasonlitas">Összehasonlítás</a>
+  <button class="tray-clear" type="button">Ürítés</button>
+</div>"""
 
 def page(prefix, title, desc, body):
     return f"""<!DOCTYPE html>
-<html lang="pl"><head><meta charset="utf-8">
+<html lang="hu"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(title)} | Cooper &amp; Hunter</title>
+<title>{e(title)} | C&amp;H Klíma — Cooper&amp;Hunter</title>
 <meta name="description" content="{e(desc)}">
 <link rel="stylesheet" href="{prefix}assets/style.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23071f3d'/%3E%3Ctext x='8' y='42' font-size='30' font-family='Arial' font-weight='bold' fill='%234da3ff'%3EC%3C/text%3E%3Ctext x='32' y='42' font-size='30' font-family='Arial' font-weight='bold' fill='%23e02330'%3EH%3C/text%3E%3C/svg%3E">
-</head><body>{nav(prefix)}<main>{body}</main>{footer(prefix)}
+</head><body>{nav(prefix)}<main id="tartalom">{body}</main>{footer(prefix)}
 <script src="{prefix}assets/app.js" defer></script></body></html>"""
 
-def illu(cat, label):
-    """Neutral own illustration (no copied product photos)."""
-    return f"""<svg class="illu" viewBox="0 0 320 180" role="img" aria-label="{e(label)}">
-<rect width="320" height="180" fill="#0a2a52"/><circle cx="272" cy="34" r="52" fill="#103a6e"/>
-<rect x="46" y="52" width="228" height="58" rx="14" fill="#f4f7fb"/>
-<rect x="62" y="88" width="196" height="8" rx="4" fill="#c9d6e6"/>
-<rect x="62" y="66" width="70" height="7" rx="3.5" fill="#d9232e"/>
-<path d="M86 126 q10 14 0 28 M140 126 q10 14 0 28 M194 126 q10 14 0 28 M240 126 q10 14 0 28" stroke="#7db8f0" stroke-width="5" fill="none" stroke-linecap="round"/>
-<text x="46" y="34" font-family="Arial" font-size="15" font-weight="bold" fill="#fff">CH</text></svg>"""
+def crumbs(prefix, items):
+    parts = [f'<a href="{prefix}index.html">Főoldal</a>']
+    for label, url in items:
+        parts.append(f'<a href="{prefix}{url}">{e(label)}</a>' if url else f'<span aria-current="page">{e(label)}</span>')
+    return '<nav class="crumbs" aria-label="Morzsamenü">' + " <span aria-hidden=\"true\">›</span> ".join(parts) + "</nav>"
 
 def specs(p):
     rows = [
-      ("Model", p["model"]), ("Rodzina", p["family"]),
-      ("Wydajność chłodnicza", num(p.get("cooling_kw")," kW")),
-      ("Wydajność grzewcza", num(p.get("heating_kw")," kW")),
-      ("SEER", num(p.get("seer"))), ("SCOP", num(p.get("scop"))),
+      ("Modell", p["model"]), ("Család", p["family_hu"]),
+      ("Hűtőteljesítmény", num(p.get("cooling_kw"), " kW")),
+      ("Fűtőteljesítmény", num(p.get("heating_kw"), " kW")),
+      ("SEER (hűtési hatékonyság)", num(p.get("seer"))),
+      ("SCOP (fűtési hatékonyság)", num(p.get("scop"))),
       ("EER", num(p.get("eer"))), ("COP", num(p.get("cop"))),
-      ("Klasa energetyczna (chłodzenie)", p.get("energy_class_cooling")),
-      ("Klasa energetyczna (grzanie)", p.get("energy_class_heating")),
-      ("Czynnik chłodniczy", p.get("refrigerant")),
-      ("Wi-Fi", "tak" if p.get("wifi") is True else ("nie" if p.get("wifi") is False else None)),
-      ("Zakres pracy — chłodzenie", p.get("operating_range_cooling")),
-      ("Zakres pracy — grzanie", p.get("operating_range_heating")),
-      ("Wymiary jednostki wewnętrznej (mm)", p.get("indoor_dimensions_mm")),
-      ("Masa jednostki wewnętrznej", num(p.get("indoor_weight_kg")," kg")),
-      ("Wymiary jednostki zewnętrznej (mm)", p.get("outdoor_dimensions_mm")),
-      ("Masa jednostki zewnętrznej", num(p.get("outdoor_weight_kg")," kg")),
-      ("Poziom hałasu jednostki wewnętrznej dB(A)", p.get("indoor_noise_db")),
-      ("Przepływ powietrza", num(p.get("airflow_m3h")," m³/h")),
-      ("Cena katalogowa", price(p.get("price_pln_net"))),
+      ("Energiaosztály (hűtés)", p.get("energy_class_cooling")),
+      ("Energiaosztály (fűtés)", p.get("energy_class_heating")),
+      ("Hűtőközeg", p.get("refrigerant")),
+      ("Wi-Fi vezérlés", "igen" if p.get("wifi") is True else ("nem" if p.get("wifi") is False else None)),
+      ("Működési tartomány — hűtés", p.get("operating_range_cooling")),
+      ("Működési tartomány — fűtés", p.get("operating_range_heating")),
+      ("Beltéri méret (mm)", p.get("indoor_dimensions_mm")),
+      ("Beltéri súly", num(p.get("indoor_weight_kg"), " kg")),
+      ("Kültéri méret (mm)", p.get("outdoor_dimensions_mm")),
+      ("Kültéri súly", num(p.get("outdoor_weight_kg"), " kg")),
+      ("Beltéri zajszint dB(A)", p.get("indoor_noise_db")),
     ]
-    return [(k,v) for k,v in rows if v not in (None,"")]
+    return [(k, v) for k, v in rows if v not in (None, "")]
 
 def accordion(title, inner, open_=False):
     return (f'<div class="acc card-acc"><button class="acc-btn" aria-expanded="{str(open_).lower()}">'
@@ -169,174 +283,291 @@ def accordion(title, inner, open_=False):
             f'<div class="acc-panel" {"hidden" if not open_ else ""}>{inner}</div></div>')
 
 def spec_table(p):
-    rows = "".join(f"<tr><th>{e(k)}</th><td>{e(v)}</td></tr>" for k,v in specs(p))
+    rows = "".join(f"<tr><th scope=\"row\">{e(k)}</th><td>{e(v)}</td></tr>" for k, v in specs(p))
     return f'<div class="table-scroll"><table class="spec">{rows}</table></div>'
 
 def features(p):
     f = []
-    if p.get("wifi") is True: f.append("Sterowanie Wi-Fi")
-    if p.get("refrigerant"): f.append(f"Czynnik {p['refrigerant']}")
-    if p.get("operating_range_heating"): f.append(f"Grzanie w zakresie {p['operating_range_heating']}")
-    if p.get("seer"): f.append(f"SEER {num(p['seer'])}")
-    if p.get("energy_class_cooling"): f.append(f"Klasa energetyczna {p['energy_class_cooling']}")
-    if not f: return "<p>Szczegóły funkcji znajdziesz w karcie katalogowej poniżej.</p>"
+    if p.get("wifi") is True: f.append("Wi-Fi vezérlés telefonról")
+    if p.get("refrigerant"): f.append(f"{p['refrigerant']} hűtőközeg")
+    if p.get("operating_range_heating"): f.append(f"Fűtési működési tartomány: {p['operating_range_heating']}")
+    if p.get("seer"): f.append(f"SEER {num(p['seer'])} — magas hűtési hatékonyság")
+    if p.get("energy_class_cooling"): f.append(f"Energiaosztály hűtésben: {p['energy_class_cooling']}")
+    if p.get("indoor_noise_db"): f.append(f"Beltéri zajszint: {p['indoor_noise_db']} dB(A)")
+    if not f: return "<p>A funkciók részleteit az adatlap tartalmazza.</p>"
     return "<ul class='ticks'>" + "".join(f"<li>{e(x)}</li>" for x in f) + "</ul>"
 
 def downloads(p):
     if p.get("datasheet_url"):
-        return f'<p><a class="btn" href="{e(p["datasheet_url"])}" target="_blank" rel="noopener">Karta katalogowa (PDF)</a></p>'
-    return "<p>Karta katalogowa dla tego modelu nie jest jeszcze dostępna online — zapytaj dystrybutora.</p>"
+        return (f'<p><a class="btn" href="{e(p["datasheet_url"])}" target="_blank" rel="noopener">'
+                f'Gyártói adatlap (PDF)</a></p><p class="muted">Az adatlap a gyártó oldaláról nyílik meg.</p>')
+    return "<p>Ehhez a modellhez még nincs online adatlap — kérje munkatársunktól.</p>"
+
+def badges(p):
+    b = []
+    if p.get("energy_class_cooling"): b.append(p["energy_class_cooling"])
+    if p.get("wifi") is True: b.append("Wi-Fi")
+    if p.get("refrigerant"): b.append(p["refrigerant"])
+    return "".join(f'<span class="badge">{e(x)}</span>' for x in b)
 
 def card(prefix, p):
     bits = []
-    if p.get("cooling_kw"): bits.append(f"{num(p['cooling_kw'])} kW")
+    if p.get("cooling_kw"): bits.append(f"{num(p['cooling_kw'])} kW hűtés")
+    if p.get("heating_kw"): bits.append(f"{num(p['heating_kw'])} kW fűtés")
     if p.get("seer"): bits.append(f"SEER {num(p['seer'])}")
-    if p.get("energy_class_cooling"): bits.append(e(p["energy_class_cooling"]))
-    pr = price(p.get("price_pln_net"))
-    return f"""<article class="card">{illu(p['category'], p['family'])}
- <div class="card-body"><p class="eyebrow">{e(p['family'])}</p>
+    return f"""<article class="card" data-model="{e(p['model'])}">
+ <a class="card-media" href="{prefix}{model_url(p)}" tabindex="-1" aria-hidden="true">{visual(prefix, p['family'], p['family_hu'])}</a>
+ <div class="card-body"><p class="eyebrow">{e(p['family_hu'])}</p>
  <h3><a href="{prefix}{model_url(p)}">{e(p['model'])}</a></h3>
- <p class="meta">{' · '.join(bits) if bits else 'Zobacz dane techniczne'}</p>
- {f'<p class="price">{e(pr)}</p>' if pr else ''}
- <a class="more" href="{prefix}{model_url(p)}">Zobacz więcej →</a></div></article>"""
+ <p class="meta">{' · '.join(bits) if bits else 'Részletek az adatlapban'}</p>
+ <p class="badges">{badges(p)}</p>
+ <div class="card-actions"><a class="more" href="{prefix}{model_url(p)}">Részletek →</a>
+ <button class="cmp-btn" type="button" data-cmp="{e(p['model'])}" aria-pressed="false">+ Összehasonlítás</button></div>
+ </div></article>"""
+
+def fam_card(prefix, c, f):
+    ms = by_fam[(c, f)]
+    caps = sorted({p["cooling_kw"] for p in ms if p.get("cooling_kw")})
+    cap_txt = " / ".join(num(x) for x in caps[:6]) + (" kW" if caps else "")
+    best_seer = max([p["seer"] for p in ms if p.get("seer")], default=None)
+    return f"""<article class="card fam-card">
+ <a class="card-media" href="{prefix}{fam_url(c, f)}" tabindex="-1" aria-hidden="true">{visual(prefix, f, fam_hu(f))}</a>
+ <div class="card-body"><p class="eyebrow">{e(CATS[c][0])}</p>
+ <h3><a href="{prefix}{fam_url(c, f)}">{e(fam_hu(f))}</a></h3>
+ <p class="meta">{len(ms)} modell{(' · ' + cap_txt) if cap_txt else ''}{(' · SEER akár ' + num(best_seer)) if best_seer else ''}</p>
+ <a class="more" href="{prefix}{fam_url(c, f)}">Modellek megtekintése →</a></div></article>"""
 
 def write(path, content):
     f = SITE / path; f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text(content, encoding="utf-8")
 
-# ---------- pages ----------
+# ---------- oldalak ----------
 def build():
     if SITE.exists():
         for old in SITE.rglob("*.html"): old.unlink()
     SITE.mkdir(parents=True, exist_ok=True)
-    (SITE/"data").mkdir(exist_ok=True)
+    (SITE / "data").mkdir(exist_ok=True)
+    (SITE / "assets").mkdir(exist_ok=True)
+    for asset in ("style.css", "app.js"):
+        src = ROOT / "assets" / asset
+        if src.exists(): shutil.copy(src, SITE / "assets" / asset)
+    img_dst = SITE / "assets" / "img"
+    if img_dst.exists(): shutil.rmtree(img_dst)
+    if USE_PRODUCT_IMAGES and (ROOT / "assets-src").exists():
+        img_dst.mkdir(parents=True, exist_ok=True)
+        for src in sorted((ROOT / "assets-src").iterdir()):
+            if src.suffix == ".webp":
+                (img_dst / (src.name + ".b64")).write_text(
+                    base64.b64encode(src.read_bytes()).decode(), encoding="ascii")
+            elif src.name.endswith(".webp.b64"):
+                shutil.copy(src, img_dst / src.name)
     cleaned = dict(DATA)
-    cleaned["products"] = [{k: v for k, v in p.items() if k != "notes"} for p in PRODUCTS]
-    (SITE/"data/products.json").write_text(
+    cleaned["products"] = [{k: v for k, v in p.items() if k not in ("notes", "price_pln_net")}
+                           for p in PRODUCTS]
+    (SITE / "data/products.json").write_text(
         json.dumps(cleaned, ensure_ascii=False, indent=1), encoding="utf-8")
 
-    # home
-    featured = [p for p in PRODUCTS if p["category"]=="klimatyzatory-pokojowe" and p.get("seer")][:6]
+    # ---- főoldal ----
+    popular_fams = [("klimatyzatory-pokojowe", "Arctic 2"), ("klimatyzatory-pokojowe", "Supreme Continental 2"),
+                    ("klimatyzatory-pokojowe", "Nature"), ("klimatyzatory-pokojowe", "Daytona 2"),
+                    ("klimatyzatory-pokojowe", "Veritas 2"), ("pompy-ciepla", "Ecopower R290")]
+    pop = "".join(fam_card("", c, f) for c, f in popular_fams if (c, f) in by_fam)
     sol_cards = "".join(
-      f'<article class="card">{illu(s,t)}<div class="card-body"><h3>{e(t)}</h3><p>{e(d)}</p>'
-      f'<a class="more" href="rozwiazania/{s}.html">Zobacz więcej →</a></div></article>'
-      for s,t,d in SOLUTIONS)
+      f'<article class="card sol-card"><div class="card-body"><h3>{e(t)}</h3><p>{e(d)}</p>'
+      f'<a class="more" href="megoldasok/{s}.html">Tudjon meg többet →</a></div></article>'
+      for s, t, d, _ in SOLUTIONS)
     cat_cards = "".join(
-      f'<article class="card">{illu(c,n)}<div class="card-body"><h3>{e(n)}</h3><p>{e(d)}</p>'
-      f'<p class="meta">{len(by_cat[c])} modeli</p><a class="more" href="{cat_url(c)}">Zobacz więcej →</a></div></article>'
-      for c,(n,d) in CATS.items())
+      f'<a class="cat-tile" href="{cat_url(c)}"><strong>{e(n)}</strong>'
+      f'<span>{len(by_cat[c])} modell</span><small>{e(d)}</small></a>'
+      for c, (n, d) in CATS.items())
+    tech = [
+      ("I-Action inverter technológia", "A kompresszor a kívánt hőmérséklet elérése után nem kapcsol ki teljesen, hanem minimális fogyasztással tartja a hőmérsékletet — egyenletesebb komfort, alacsonyabb fogyasztás."),
+      ("Intelligens leolvasztás", "A leolvasztás csak akkor indul, amikor valóban szükséges, és csak a szükséges ideig tart, így fűtésben kevesebb energia vész el."),
+      ("I FEEL funkció", "A távirányítóba épített érzékelő ott méri a hőmérsékletet, ahol Ön tartózkodik, és ahhoz igazítja a klíma működését."),
+      ("CH 7-SKY levegőtisztítás", "Többféle szűrő kombinációja a tisztább beltéri levegőért, típustól függően antibakteriális, ezüstionos vagy fotokatalitikus szűrővel."),
+      ("R32 hűtőközeg és magas energiaosztály", "A korszerű modellek környezetkímélőbb R32 hűtőközeggel és akár A+++ energiaosztállyal érhetők el."),
+    ]
+    tech_acc = "".join(accordion(t, f"<p>{e(d)}</p>", i == 0) for i, (t, d) in enumerate(tech))
     body = f"""
 <section class="hero"><div class="wrap hero-in">
- <div><p class="eyebrow light">Cooper &amp; Hunter · Comfort Innovations</p>
- <h1>Klimatyzacja, pompy ciepła i wentylacja w jednym katalogu</h1>
- <p class="lead">{len(PRODUCTS)} modeli w {len(CATS)} kategoriach — od klimatyzatorów pokojowych po systemy komercyjne i HRV. Dane techniczne prosto z kart katalogowych producenta.</p>
- <p><a class="btn red" href="szukaj.html">Szukaj i porównaj modele</a>
- <a class="btn ghost" href="{cat_url('klimatyzatory-pokojowe')}">Klimatyzatory pokojowe</a></p></div>
- <div class="hero-art">{illu('hero','Klimatyzator Cooper and Hunter')}</div>
+ <div><p class="eyebrow">Cooper&amp;Hunter · {COMPANY['brand']}</p>
+ <h1>Komfort-innováció otthonra és vállalkozásnak</h1>
+ <p class="lead">Klímák, hőszivattyúk és hővisszanyerős szellőztetés egy katalógusban: {len(PRODUCTS)} modell, gyártói adatokkal. A legtöbb készülék raktárról, várakozás nélkül elérhető.</p>
+ <form class="hero-search" action="kereso.html" method="get" role="search">
+   <label class="sr" for="hero-q">Keresés modellre</label>
+   <input id="hero-q" name="q" type="search" placeholder="Modellkód vagy család, pl. Arctic">
+   <button class="btn red" type="submit">Keresés</button>
+ </form>
+ <p class="hero-links"><a href="{cat_url('klimatyzatory-pokojowe')}">Lakossági klímák</a> ·
+ <a href="{cat_url('pompy-ciepla')}">Hőszivattyúk</a> · <a href="kapcsolat.html">Kapcsolat</a></p></div>
+ <div class="hero-art">{visual('', 'Supreme Continental 2', 'Supreme Continental 2 beltéri egység', 'hero-img')}</div>
 </div></section>
-<section class="wrap section"><h2>Rozwiązania dla Ciebie</h2><div class="grid">{sol_cards}</div></section>
-<section class="band"><div class="wrap section"><h2>Kategorie produktów</h2><div class="grid">{cat_cards}</div></div></section>
-<section class="wrap section"><h2>Wybrane modele</h2><div class="grid">{''.join(card('',p) for p in featured)}</div></section>
-<section class="warranty"><div class="wrap"><strong>Gwarancja producenta</strong>
- <span>Wybrane rodziny objęte są wieloletnią gwarancją — szczegóły w karcie katalogowej modelu i u dystrybutora.</span></div></section>"""
-    write("index.html", page("", "Klimatyzacja i pompy ciepła", "Katalog Cooper & Hunter: klimatyzatory, pompy ciepła, HRV i sterowanie.", body))
+<section class="finder"><div class="wrap finder-in">
+ <div><h2>Nem tudja, mekkora klíma kell?</h2>
+ <p>Adja meg a helyiség méretét, és megmutatjuk a megfelelő teljesítményű modelleket. Tájékoztató érték, a pontos méretezéshez kérjen felmérést.</p></div>
+ <form class="finder-form" id="finder">
+   <label>Helyiség mérete (m²) <input type="number" id="room" min="5" max="300" step="1" placeholder="pl. 25"></label>
+   <label>Használat <select id="use"><option value="1">Hűtés és fűtés</option><option value="0.9">Csak hűtés</option><option value="1.15">Erős napsütés / tetőtér</option></select></label>
+   <button class="btn red" type="submit">Modellek mutatása</button>
+   <p class="finder-out" id="finder-out" role="status"></p>
+ </form>
+</div></section>
+<section class="wrap section"><div class="sec-head"><h2>Legnépszerűbb termékcsaládok</h2>
+ <a class="more" href="kereso.html">Összes modell →</a></div><div class="grid">{pop}</div></section>
+<section class="band"><div class="wrap section"><h2>Megoldások</h2><div class="grid">{sol_cards}</div></div></section>
+<section class="wrap section"><h2>Termékkategóriák</h2><div class="cat-grid">{cat_cards}</div></section>
+<section class="band"><div class="wrap section two-col">
+ <div><h2>Technológiák</h2>{tech_acc}</div>
+ <div><h2>A márkáról</h2>
+ <p>A Cooper&amp;Hunter HVAC készülékei évtizedek óta jelen vannak a világpiacon: a hangsúly a megbízhatóságon, az energiatakarékosságon és a csendes működésen van.</p>
+ <div class="stats"><div><strong>23</strong><span>év tapasztalat</span></div>
+ <div><strong>50</strong><span>országban forgalmazva</span></div>
+ <div><strong>{len(PRODUCTS)}</strong><span>modell a katalógusban</span></div></div>
+ <p><a class="btn" href="kapcsolat.html">Kérjen ajánlatot</a></p></div>
+</div></section>
+<section class="warranty"><div class="wrap"><strong>36 hónap jótállás + 24 hónap a kompresszorra</strong>
+ <span>A feltételek (évenkénti karbantartás, regisztrált szerelő) részleteiért kérdezze munkatársunkat vagy partnerünket.</span>
+ <a class="btn ghost" href="kapcsolat.html">Partnereink</a></div></section>"""
+    write("index.html", page("", "Klímák és hőszivattyúk",
+          "Cooper&Hunter klímák, hőszivattyúk, HRV rendszerek magyar katalógusa a CH-Klíma Magyarország Kft.-től.", body))
 
-    # solutions
-    sol_cat = {"dla-domu":"klimatyzatory-pokojowe","dla-mieszkania":"klimatyzatory-pokojowe",
-               "dla-hotelu":"free-match","dla-lokalu":"komercyjne","dla-duzych-obiektow":"komercyjne"}
-    for s,t,d in SOLUTIONS:
-        c = sol_cat[s]; items = by_cat[c][:6]
-        body = f"""<section class="page-head"><div class="wrap"><p class="eyebrow light">Rozwiązania</p>
-        <h1>{e(t)}</h1><p class="lead">{e(d)}</p></div></section>
-        <section class="wrap section"><h2>Polecane kategorie</h2>
-        <p><a class="btn" href="../{cat_url(c)}">{e(CATS[c][0])}</a></p>
-        <div class="grid">{''.join(card('../',p) for p in items)}</div></section>"""
-        write(f"rozwiazania/{s}.html", page("../", t, d, body))
+    # ---- megoldások ----
+    for s, t, d, c in SOLUTIONS:
+        fams = sorted({f for (cc, f) in by_fam if cc == c}, key=fam_hu)[:6]
+        body = f"""<section class="page-head"><div class="wrap">{crumbs('../', [("Megoldások", None), (t, None)])}
+        <h1>{e(t)}</h1><p class="lead">{e(d)}</p>
+        <p><a class="btn red" href="../{cat_url(c)}">{e(CATS[c][0])} megtekintése</a></p></div></section>
+        <section class="wrap section"><h2>Ajánlott termékcsaládok</h2>
+        <div class="grid">{''.join(fam_card('../', c, f) for f in fams)}</div></section>"""
+        write(f"megoldasok/{s}.html", page("../", t, d, body))
 
-    # categories + families + models
-    for c,(name,desc) in CATS.items():
-        fams = sorted({f for (cc,f) in by_fam if cc==c})
+    # ---- kategória / család / modell ----
+    for c, (name, desc) in CATS.items():
+        fams = sorted({f for (cc, f) in by_fam if cc == c}, key=fam_hu)
         fam_acc = ""
         for f in fams:
-            ms = by_fam[(c,f)]
+            ms = by_fam[(c, f)]
             links = "".join(f'<li><a href="../{model_url(p)}">{e(p["model"])}</a>'
-                            f'{" — "+num(p["cooling_kw"])+" kW" if p.get("cooling_kw") else ""}</li>' for p in ms)
-            fam_acc += accordion(f"{f} ({len(ms)})",
-                f'<p><a class="more" href="../{fam_url(c,f)}">Strona rodziny {e(f)} →</a></p><ul class="model-list">{links}</ul>')
-        body = f"""<section class="page-head"><div class="wrap"><p class="eyebrow light">Produkty</p>
-        <h1>{e(name)}</h1><p class="lead">{e(desc)}</p><p class="meta light">{len(by_cat[c])} modeli · {len(fams)} rodzin</p></div></section>
-        <section class="wrap section two-col"><div><h2>Rodziny i modele</h2>{fam_acc}</div>
-        <div><h2>Wszystkie modele</h2><div class="grid one">{''.join(card('../',p) for p in by_cat[c])}</div></div></section>"""
+                            f'{" — " + num(p["cooling_kw"]) + " kW" if p.get("cooling_kw") else ""}</li>' for p in ms)
+            fam_acc += accordion(f"{fam_hu(f)} ({len(ms)} modell)",
+                f'<p><a class="more" href="../{fam_url(c, f)}">A család oldala →</a></p><ul class="model-list">{links}</ul>')
+        body = f"""<section class="page-head"><div class="wrap">{crumbs('../', [("Termékek", None), (name, None)])}
+        <h1>{e(name)}</h1><p class="lead">{e(desc)}</p>
+        <p class="meta light">{len(by_cat[c])} modell · {len(fams)} termékcsalád</p></div></section>
+        <section class="wrap section"><h2>Termékcsaládok</h2>
+        <div class="grid">{''.join(fam_card('../', c, f) for f in fams)}</div></section>
+        <section class="wrap section"><h2>Modellek családonként</h2>{fam_acc}
+        <p><a class="btn" href="../kereso.html?cat={c}">Szűrés és összehasonlítás a keresőben</a></p></section>"""
         write(cat_url(c), page("../", name, desc, body))
 
         for f in fams:
-            ms = by_fam[(c,f)]
-            head = ("<tr><th>Model</th><th>Chłodzenie</th><th>Grzanie</th><th>SEER</th><th>SCOP</th>"
-                    "<th>Klasa</th><th>Hałas dB(A)</th><th>Cena</th></tr>")
+            ms = by_fam[(c, f)]
+            caps = sorted({p["cooling_kw"] for p in ms if p.get("cooling_kw")})
+            head = ("<tr><th>Modell</th><th>Hűtés</th><th>Fűtés</th><th>SEER</th><th>SCOP</th>"
+                    "<th>Energiaosztály</th><th>Zaj dB(A)</th><th></th></tr>")
             rows = ""
             for p in ms:
-                rows += (f'<tr><td><a href="../{model_url(p)}">{e(p["model"])}</a></td>'
-                         f'<td>{num(p.get("cooling_kw")," kW") or "—"}</td><td>{num(p.get("heating_kw")," kW") or "—"}</td>'
+                rows += (f'<tr><td><a href="../{model_url(p)}"><strong>{e(p["model"])}</strong></a></td>'
+                         f'<td>{num(p.get("cooling_kw"), " kW") or "—"}</td><td>{num(p.get("heating_kw"), " kW") or "—"}</td>'
                          f'<td>{num(p.get("seer")) or "—"}</td><td>{num(p.get("scop")) or "—"}</td>'
                          f'<td>{e(p.get("energy_class_cooling") or "—")}</td>'
-                         f'<td>{e(p.get("indoor_noise_db") or "—")}</td><td>{e(price(p.get("price_pln_net")) or "—")}</td></tr>')
+                         f'<td>{e(p.get("indoor_noise_db") or "—")}</td>'
+                         f'<td><button class="cmp-btn" type="button" data-cmp="{e(p["model"])}" aria-pressed="false">+ Összehasonlítás</button></td></tr>')
             first = ms[0]
             body = f"""<section class="page-head"><div class="wrap">
-            <p class="eyebrow light"><a href="../{cat_url(c)}">{e(name)}</a></p>
-            <h1>{e(f)}</h1><p class="lead">{len(ms)} modeli w rodzinie. Wybierz model z tabeli albo rozwiń sekcje poniżej.</p>
+            {crumbs('../', [(name, cat_url(c)), (fam_hu(f), None)])}
+            <div class="fam-head"><div><h1>{e(fam_hu(f))}</h1>
+            <p class="lead">{len(ms)} modell{(' · teljesítmény: ' + ' / '.join(num(x) for x in caps) + ' kW') if caps else ''}</p>
+            <p><a class="btn red" href="tel:{COMPANY['phone_href']}">Ajánlatkérés: {COMPANY['phone']}</a></p></div>
+            <div class="fam-art">{visual('../', f, fam_hu(f), 'hero-img')}</div></div>
             </div></section>
-            <section class="wrap section"><div class="table-scroll"><table class="spec">{head}{rows}</table></div>
-            {accordion("Dane techniczne — "+first["model"], spec_table(first), True)}
-            {accordion("Funkcje", features(first))}
-            {accordion("Do pobrania", downloads(first))}
-            <h2>Modele rodziny</h2><div class="grid">{''.join(card('../',p) for p in ms)}</div></section>"""
-            write(fam_url(c,f), page("../", f, f"Rodzina {f}: modele, dane techniczne i karty katalogowe.", body))
+            <section class="wrap section"><h2>Modellek</h2>
+            <div class="table-scroll"><table class="spec">{head}{rows}</table></div>
+            <div class="grid">{''.join(card('../', p) for p in ms)}</div>
+            {accordion("Műszaki adatok — " + first["model"], spec_table(first), True)}
+            {accordion("Funkciók", features(first))}
+            {accordion("Letöltések", downloads(first))}
+            </section>"""
+            write(fam_url(c, f), page("../", fam_hu(f),
+                  f"{fam_hu(f)} Cooper&Hunter modellek, műszaki adatok és adatlapok.", body))
 
     for p in PRODUCTS:
         c = p["category"]
-        siblings = [x for x in by_fam[(c,p["family"])] if x is not p][:4]
+        siblings = [x for x in by_fam[(c, p["family"])] if x is not p][:4]
+        lead_bits = [num(p.get("cooling_kw"), " kW hűtés"), num(p.get("heating_kw"), " kW fűtés"),
+                     ("SEER " + num(p["seer"])) if p.get("seer") else None]
         body = f"""<section class="page-head"><div class="wrap">
-        <p class="eyebrow light"><a href="../{cat_url(c)}">{e(CATS[c][0])}</a> · <a href="../{fam_url(c,p['family'])}">{e(p['family'])}</a></p>
+        {crumbs('../', [(CATS[c][0], cat_url(c)), (p['family_hu'], fam_url(c, p['family'])), (p['model'], None)])}
         <h1>{e(p['model'])}</h1>
-        <p class="lead">{' · '.join(x for x in [num(p.get('cooling_kw'),' kW chłodzenia'), num(p.get('seer'),' SEER') if p.get('seer') else None, price(p.get('price_pln_net'))] if x) or 'Dane techniczne poniżej.'}</p>
+        <p class="lead">{' · '.join(x for x in lead_bits if x) or 'Műszaki adatok alább.'}</p>
+        <p class="badges">{badges(p)}</p></div></section>
+        <section class="wrap section two-col"><div>
+        <div class="model-art">{visual('../', p['family'], p['family_hu'], 'hero-img')}</div>
+        {accordion("Funkciók", features(p), True)}
+        {accordion("Letöltések", downloads(p))}
+        {accordion("Garancia és telepítés", "<p>A jótállási jegy szerint 36 hónap, a kompresszorra további 24 hónap, feltételekkel (évenkénti karbantartás, NKVH-regisztrált szerelő). A szakszerű telepítés a hatékony és hosszú távon megbízható működés alapja — kérjen ajánlatot partnerünktől.</p>")}
+        </div>
+        <div><h2>Műszaki adatok</h2>{spec_table(p)}
+        <p class="muted">A hiányzó érték azt jelenti, hogy a gyártói adatlap nem közli.</p>
+        <p><button class="cmp-btn big" type="button" data-cmp="{e(p['model'])}" aria-pressed="false">+ Hozzáadás az összehasonlításhoz</button></p>
         </div></section>
-        <section class="wrap section two-col"><div>{illu(c,p['family'])}
-        {accordion("Funkcje", features(p), True)}
-        {accordion("Do pobrania", downloads(p))}</div>
-        <div><h2>Dane techniczne</h2>{spec_table(p)}
-        <p class="muted">Brakująca wartość oznacza, że karta katalogowa jej nie podaje.</p></div></section>
-        {f'<section class="wrap section"><h2>Inne modele z rodziny</h2><div class="grid">{"".join(card("../",x) for x in siblings)}</div></section>' if siblings else ''}"""
-        write(model_url(p), page("../", p["model"], f"{p['model']} ({p['family']}): dane techniczne, funkcje i karta katalogowa.", body))
+        {f'<section class="wrap section"><h2>További modellek a családból</h2><div class="grid">{"".join(card("../", x) for x in siblings)}</div></section>' if siblings else ''}
+        <div class="sticky-cta"><a class="btn red" href="tel:{COMPANY['phone_href']}">Hívás</a>
+        <a class="btn" href="mailto:{COMPANY['email']}?subject=Ajánlatkérés: {e(p['model'])}">Ajánlatkérés e-mailben</a></div>"""
+        write(model_url(p), page("../", p["model"],
+              f"{p['model']} ({p['family_hu']}) Cooper&Hunter: műszaki adatok, funkciók, adatlap.", body))
 
-    # search / compare
-    cat_opts = "".join(f'<option value="{c}">{e(n)}</option>' for c,(n,_) in CATS.items())
-    body = f"""<section class="page-head"><div class="wrap"><p class="eyebrow light">Katalog</p>
-    <h1>Szukaj i porównaj</h1><p class="lead">Filtruj {len(PRODUCTS)} modeli po kategorii, wydajności i SEER. Zaznacz do trzech modeli do porównania.</p></div></section>
+    # ---- kereső ----
+    cat_opts = "".join(f'<option value="{c}">{e(n)}</option>' for c, (n, _) in CATS.items())
+    body = f"""<section class="page-head"><div class="wrap">{crumbs('', [("Kereső", None)])}
+    <h1>Kereső és összehasonlítás</h1>
+    <p class="lead">Szűrje a {len(PRODUCTS)} modellt kategória, teljesítmény és hatékonyság szerint, és hasonlítson össze legfeljebb hármat.</p></div></section>
     <section class="wrap section">
      <form class="filters" id="filters">
-      <label>Szukaj <input type="search" id="q" placeholder="np. CH-S09 albo Nature"></label>
-      <label>Kategoria <select id="cat"><option value="">Wszystkie</option>{cat_opts}</select></label>
-      <label>Chłodzenie od (kW) <input type="number" id="kwmin" step="0.1" min="0"></label>
-      <label>Chłodzenie do (kW) <input type="number" id="kwmax" step="0.1" min="0"></label>
-      <label>SEER min. <input type="number" id="seermin" step="0.1" min="0"></label>
+      <label>Keresés <input type="search" id="q" placeholder="pl. CH-S09 vagy Arctic"></label>
+      <label>Kategória <select id="cat"><option value="">Összes</option>{cat_opts}</select></label>
+      <label>Hűtés legalább (kW) <input type="number" id="kwmin" step="0.1" min="0"></label>
+      <label>Hűtés legfeljebb (kW) <input type="number" id="kwmax" step="0.1" min="0"></label>
+      <label>SEER legalább <input type="number" id="seermin" step="0.1" min="0"></label>
+      <label class="check"><input type="checkbox" id="wifi"> Csak Wi-Fi modellek</label>
+      <label>Rendezés <select id="sort">
+        <option value="rel">Relevancia</option><option value="kw-asc">Teljesítmény növekvő</option>
+        <option value="kw-desc">Teljesítmény csökkenő</option><option value="seer-desc">SEER szerint</option>
+        <option value="name">Modellkód szerint</option></select></label>
+      <button class="btn ghost-dark" type="button" id="reset">Szűrők törlése</button>
      </form>
-     <p id="count" class="meta" role="status"></p>
+     <p id="count" class="meta" role="status" aria-live="polite"></p>
+     <div id="osszehasonlitas"></div>
      <div id="compare" class="compare" hidden></div>
      <div id="results" class="grid"></div>
-     <noscript><p>Włącz JavaScript, aby korzystać z wyszukiwarki, albo przeglądaj <a href="index.html">kategorie</a>.</p></noscript>
+     <p class="center"><button class="btn" type="button" id="more" hidden>További modellek</button></p>
+     <noscript><p>A keresőhöz JavaScript kell, de a <a href="index.html">kategóriák</a> anélkül is böngészhetők.</p></noscript>
     </section>"""
-    write("szukaj.html", page("", "Szukaj i porównaj", "Wyszukiwarka i porównywarka modeli Cooper & Hunter.", body))
+    write("kereso.html", page("", "Kereső és összehasonlítás",
+          "Cooper&Hunter modellek keresése, szűrése és összehasonlítása.", body))
 
-    body = """<section class="page-head"><div class="wrap"><p class="eyebrow light">Kontakt</p>
-    <h1>Kontakt</h1><p class="lead">Zapytaj dystrybutora o dostępność, montaż i warunki gwarancji wybranego modelu.</p></div></section>
-    <section class="wrap section"><p>Przy zapytaniu podaj kod modelu z katalogu — znajdziesz go na stronie każdego produktu.</p>
-    <p><a class="btn red" href="szukaj.html">Znajdź model</a></p></section>"""
-    write("kontakt.html", page("", "Kontakt", "Kontakt w sprawie produktów Cooper & Hunter.", body))
-    write("404.html", page("", "Nie znaleziono strony", "Strona nie istnieje.",
-        '<section class="wrap section"><h1>Nie znaleziono strony</h1><p><a class="btn" href="index.html">Wróć na stronę główną</a></p></section>'))
+    # ---- kapcsolat ----
+    partner_cards = "".join(
+      f'<article class="card"><div class="card-body"><h3>{e(city)}</h3><p>{e(addr)}<br>'
+      f'<a href="tel:{re.sub(r"[^+0-9]", "", phone.split("·")[0])}">{e(phone)}</a><br>'
+      f'<a href="mailto:{e(mail)}">{e(mail)}</a></p></div></article>'
+      for city, addr, phone, mail in PARTNERS)
+    body = f"""<section class="page-head"><div class="wrap">{crumbs('', [("Kapcsolat", None)])}
+    <h1>Kapcsolat</h1><p class="lead">{COMPANY['name']} — Cooper&amp;Hunter készülékek raktárról, országos partnerhálózattal.</p>
+    <p><a class="btn red" href="tel:{COMPANY['phone_href']}">{COMPANY['phone']}</a>
+    <a class="btn ghost" href="mailto:{COMPANY['email']}">{COMPANY['email']}</a></p></div></section>
+    <section class="wrap section"><h2>Központ és partnereink</h2>
+    <p class="muted">Ajánlatkéréskor adja meg a modell kódját — minden termékoldalon megtalálja. Nyitvatartásról és készletről telefonon érdeklődjön.</p>
+    <div class="grid">{partner_cards}</div></section>"""
+    write("kapcsolat.html", page("", "Kapcsolat",
+          "CH-Klíma Magyarország Kft. elérhetőségei és partnerhálózata.", body))
+    write("404.html", page("", "Az oldal nem található", "Az oldal nem létezik.",
+        '<section class="wrap section"><h1>Az oldal nem található</h1>'
+        '<p><a class="btn red" href="index.html">Vissza a főoldalra</a> '
+        '<a class="btn" href="kereso.html">Kereső</a></p></section>'))
 
     n = len(list(SITE.rglob("*.html")))
-    print(f"OK: {n} pages, {len(PRODUCTS)} models")
+    print(f"OK: {n} oldal, {len(PRODUCTS)} modell, képek: {'be' if USE_PRODUCT_IMAGES else 'ki'}")
 
 if __name__ == "__main__":
     build()

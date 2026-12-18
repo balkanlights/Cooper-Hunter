@@ -1,72 +1,52 @@
-# Cooper & Hunter — strona katalogowa
+# C&H Klíma — Cooper&Hunter magyar katalógusoldal
 
-Statyczna strona katalogowa Cooper & Hunter (klimatyzatory, pompy ciepła, HRV,
-klimakonwektory, sterowanie), zbudowana bez frameworka i bez Lovable.
-Dane techniczne: karty katalogowe producenta (cooperhunter.pl), ceny netto
-z cennika 2026/2027 tam, gdzie podano.
+Statikus katalógusoldal a CH-Klíma Magyarország Kft. számára, keretrendszer és
+Lovable nélkül. Műszaki adatok: gyártói adatlapok (cooperhunter.pl), 226 modell,
+9 kategória, 63 termékcsalád. Design és UX a lengyel gyártói oldal mintájára,
+magyar felülettel.
 
-**Strona na żywo:** https://balkanlights.github.io/Cooper-Hunter/
+**Élő oldal (Pages bekapcsolása után):** https://balkanlights.github.io/Cooper-Hunter/
 
-## Struktura repozytorium
+## Szerkezet
 
-- `site/` — gotowa strona (307 stron): strona główna, 9 kategorii,
-  63 rodziny, 226 modeli, rozwiązania, wyszukiwarka z filtrami
-  i porównywarką (maks. 3 modele), kontakt, 404
-- `data/` — dane źródłowe katalogu (`products.json`, `products.csv`,
-  pliki per kategoria)
-- `build.py` — generator strony z danych
-- `design-jegyzet.md` — notatki o identyfikacji wizualnej i menu
+- `site/` — kész oldal (307 oldal): főoldal méretezővel, 9 kategória, 63 család,
+  226 modell, megoldások, kereső szűréssel és összehasonlítással (max. 3 modell),
+  kapcsolat partnerlistával, 404
+- `data/` — katalógus forrásadatok (`products.json`, `products.csv`, kategóriánkénti fájlok)
+- `build.py` — oldal generátor az adatokból
+- `assets/` — stílus és JavaScript forrás; `assets-src/` — termékfotók
+- `images.json` — fotók eredete és engedélyállapota
+- `design-audit-2026-12-18.md`, `chklima-audit.md`, `design-jegyzet.md` — auditok, jegyzetek
 
-Menu główne: „Produkty” rozwija mega-menu z kategoriami i rodzinami,
-„Rozwiązania” rozwija listę zastosowań. Strony kategorii, rodzin i modeli
-mają sekcje rozwijane (Dane techniczne / Funkcje / Do pobrania).
-Na telefonie menu działa jako accordion. Wszystko obsługiwane też
-z klawiatury (Escape zamyka).
+Menük: „Termékek” mega-dropdown kategóriákkal és családlistákkal, „Megoldások”
+lenyíló, kategória/család/modell oldalon accordion szekciók (Műszaki adatok /
+Funkciók / Letöltések / Garancia). Mobilon accordion menü, ragadós hívás-sáv.
+Billentyűzettel is működik (Escape zár).
 
-## Uruchomienie lokalnie
-
-```bash
-cd site
-python3 -m http.server 8000
-# otwórz http://localhost:8000
-```
-
-Uwaga: wyszukiwarka wczytuje `data/products.json`, więc otwieranie plików
-bezpośrednio z dysku (`file://`) może ją zablokować — użyj serwera jak wyżej.
-
-## Publikacja na GitHub Pages
-
-Strona publikuje się automatycznie przez GitHub Actions
-(`.github/workflows/pages.yml`) przy każdym pushu na `main`:
-workflow wgrywa zawartość folderu `site/` jako artefakt Pages.
-
-Jednorazowe włączenie w repozytorium:
-**Settings → Pages → Source: GitHub Actions**.
-
-Alternatywnie działa też **Settings → Pages → Source: Deploy from a branch →
-main / (root)**: plik `index.html` w głównym folderze przekierowuje wtedy
-z adresu głównego do `site/`, więc adres na żywo pozostaje ten sam.
-
-Wszystkie linki są względne, więc strona działa też na własnej domenie
-(plik `CNAME` w folderze `site/`).
-
-## Aktualizacja danych
-
-Dane źródłowe leżą w `data/products.json`. Po ich zmianie przebuduj stronę:
+## Helyi futtatás
 
 ```bash
-python3 build.py
+python3 build.py          # oldal újraépítése
+cd site && python3 -m http.server 8000
+# http://localhost:8000
 ```
 
-Generator nadpisuje pliki HTML w `site/` i kopiuje aktualne dane do
-`site/data/products.json`. Brakujące wartości w danych są pomijane na stronie,
-nigdy nie są zgadywane.
+A kereső `data/products.json`-t tölt be, ezért `file://` helyett helyi szervert használj.
 
-## Uwagi
+## GitHub Pages
 
-- Zdjęcia produktów nie są kopiowane — strona używa własnych, neutralnych
-  ilustracji. Po uzyskaniu zgody dystrybutora można podmienić je na
-  zdjęcia producenta.
-- Linki „Karta katalogowa (PDF)” prowadzą do kart na cooperhunter.pl.
-- Dane kontaktowe na stronie Kontakt wymagają uzupełnienia
-  (nazwa firmy, telefon, e-mail).
+Settings → Pages → Source: **Deploy from a branch** → `main` / (root):
+a gyökér `index.html` átirányít a `site/` mappára. GitHub Actions workflow-val
+(`.github/workflows/pages.yml`) a `site/` mappa publikálható közvetlenül is.
+
+## Képek
+
+A `build.py` `USE_PRODUCT_IMAGES` kapcsolója szabályozza: bekapcsolva az
+`assets-src/` fotói jelennek meg, kikapcsolva saját semleges illusztráció.
+Saját fotóra csere: ugyanolyan nevű fájl az `assets-src/` mappába.
+Éles használat előtt írásos gyártói engedély javasolt (lásd `images.json`).
+
+## Árak
+
+A lengyel nettó PLN árak szándékosan nem szerepelnek az oldalon.
+Forint árak a magyar katalógus/árlista alapján kerülhetnek be az adatokba.
