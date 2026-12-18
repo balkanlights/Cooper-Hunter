@@ -1,16 +1,16 @@
 # C&H Klíma — Cooper&Hunter magyar katalógusoldal
 
 Statikus katalógusoldal a CH-Klíma Magyarország Kft. számára, keretrendszer és
-Lovable nélkül. Műszaki adatok: gyártói adatlapok (cooperhunter.pl), 226 modell,
-9 kategória, 63 termékcsalád. Design és UX a lengyel gyártói oldal mintájára,
+Lovable nélkül. Műszaki adatok: gyártói adatlapok (cooperhunter.pl), 231 modell,
+9 kategória, 64 termékcsalád. Design és UX a lengyel gyártói oldal mintájára,
 magyar felülettel.
 
 **Élő oldal (Pages bekapcsolása után):** https://balkanlights.github.io/Cooper-Hunter/
 
 ## Szerkezet
 
-- `site/` — kész oldal (307 oldal): főoldal méretezővel, 9 kategória, 63 család,
-  226 modell, megoldások, kereső szűréssel és összehasonlítással (max. 3 modell),
+- `site/` — kész oldal (316 oldal): főoldal méretezővel, 9 kategória, 64 család,
+  231 modell, megoldások, kereső szűréssel és összehasonlítással (max. 3 modell),
   kapcsolat partnerlistával, 404
 - `data/` — katalógus forrásadatok (`products.json`, `products.csv`, kategóriánkénti fájlok)
 - `build.py` — oldal generátor az adatokból
