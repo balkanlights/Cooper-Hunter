@@ -1,0 +1,9 @@
+.admin-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}
+.admin-tabs button{font:inherit;font-weight:700;padding:10px 18px;border:1px solid var(--line);background:#fff;border-radius:6px;cursor:pointer;color:var(--navy)}
+.admin-tabs button[aria-selected="true"]{background:var(--navy);color:#fff}
+.admin input,.admin select,.admin textarea{font:inherit;padding:9px;border:1px solid #b9cbe0;border-radius:6px}
+#a-editor{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px;margin-top:16px}
+#a-editor .grid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+#a-editor label{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:13px;color:var(--navy)}
+.fam-row{display:flex;gap:16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.fam-row img{width:120px;height:80px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:8px}

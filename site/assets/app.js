@@ -121,6 +121,135 @@
   });
   paintCmp();
 
+  // --- Kapcsolati adatok és kép-felülírások az adminból (data/*.json) ---
+  fetch(PREFIX + "data/settings.json").then(function (r) { return r.json(); }).then(function (st) {
+    if (!st || !st.phone) return;
+    document.querySelectorAll('a[href^="tel:"]').forEach(function (a) {
+      if (a.textContent.indexOf("+36") > -1 && a.closest(".topbar,.site-footer,.mob-call,.warranty,.page-head")) {
+        a.href = "tel:" + (st.phone_href || st.phone.replace(/[^+0-9]/g, ""));
+        a.textContent = a.textContent.replace(/\+36[0-9 ]+/, st.phone);
+      }
+    });
+  }).catch(function () {});
+  fetch(PREFIX + "data/image-overrides.json").then(function (r) { return r.json(); }).then(function (ov) {
+    if (!ov) return;
+    document.querySelectorAll("img[data-family]").forEach(function (img) {
+      var v = ov[img.getAttribute("data-family")];
+      if (v) { img.removeAttribute("data-b64"); img.src = v; }
+    });
+  }).catch(function () {});
+
+  // --- Kosár (localStorage) ---
+  var CART_KEY = "ch-cart";
+  function getCart() { try { return JSON.parse(localStorage.getItem(CART_KEY)) || []; } catch (e) { return []; } }
+  function setCart(c) { try { localStorage.setItem(CART_KEY, JSON.stringify(c)); } catch (e) {} paintCartCount(); renderCart(); }
+  function paintCartCount() {
+    var n = getCart().reduce(function (a, i) { return a + i.qty; }, 0);
+    document.querySelectorAll("[data-cart-count]").forEach(function (el) { el.textContent = n; });
+  }
+  function esc2(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function ft(v) { return v ? String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " Ft" : "ajánlatkérésre"; }
+  var catalog = null;
+  function loadCatalog() {
+    if (catalog) return Promise.resolve(catalog);
+    return fetch(PREFIX + "data/products.json").then(function (r) { return r.json(); })
+      .then(function (d) { catalog = {}; d.products.forEach(function (p) { catalog[p.model] = p; }); return catalog; })
+      .catch(function () { catalog = {}; return catalog; });
+  }
+  function cartLines(cat) {
+    return getCart().map(function (i) {
+      var p = cat[i.model] || { model: i.model };
+      return { model: i.model, qty: i.qty, family: p.family_hu || p.family || "", price: p.price_huf || null,
+               total: p.price_huf ? p.price_huf * i.qty : null };
+    });
+  }
+  function renderCart() {
+    var box = document.getElementById("cart-box");
+    if (!box) return;
+    loadCatalog().then(function (cat) {
+      var lines = cartLines(cat);
+      if (!lines.length) {
+        box.innerHTML = "<p>A kosár üres. <a href='kereso.html'>Nézz körül a katalógusban →</a></p>";
+        var tc = document.getElementById("to-checkout"); if (tc) tc.style.display = "none";
+        return;
+      }
+      var priced = lines.every(function (l) { return l.total; });
+      var sum = lines.reduce(function (a, l) { return a + (l.total || 0); }, 0);
+      box.innerHTML = "<div class='table-scroll'><table class='spec'><tr><th>Modell</th><th>Család</th><th>Ár</th><th>Mennyiség</th><th>Összesen</th><th></th></tr>" +
+        lines.map(function (l) {
+          return "<tr><td><strong>" + esc2(l.model) + "</strong></td><td>" + esc2(l.family) + "</td><td>" + ft(l.price) + "</td>" +
+            "<td><input type='number' min='1' max='99' value='" + l.qty + "' data-cart-qty='" + esc2(l.model) + "' style='width:70px'></td>" +
+            "<td>" + (l.total ? ft(l.total) : "—") + "</td>" +
+            "<td><button class='cmp-btn' type='button' data-cart-del='" + esc2(l.model) + "'>Törlés</button></td></tr>";
+        }).join("") + "</table></div>" +
+        (priced ? "<p class='price big'>Összesen: " + ft(sum) + "</p>"
+                : "<p class='muted'>A végösszeget ajánlatban adjuk meg: árat és készletet rendelés után visszaigazolunk.</p>");
+    });
+  }
+  document.addEventListener("click", function (ev) {
+    var add = ev.target.closest("[data-cart]");
+    if (add) {
+      var model = add.getAttribute("data-cart");
+      var qEl = document.querySelector("[data-qty='" + model + "']");
+      var qty = qEl ? Math.max(1, parseInt(qEl.value, 10) || 1) : 1;
+      var cart = getCart(), line = cart.find(function (i) { return i.model === model; });
+      if (line) line.qty += qty; else cart.push({ model: model, qty: qty });
+      setCart(cart);
+      add.textContent = "✓ Kosárban";
+      setTimeout(function () { add.textContent = "Kosárba"; }, 1600);
+    }
+    var del = ev.target.closest("[data-cart-del]");
+    if (del) setCart(getCart().filter(function (i) { return i.model !== del.getAttribute("data-cart-del"); }));
+  });
+  document.addEventListener("change", function (ev) {
+    var q = ev.target.closest("[data-cart-qty]");
+    if (q) {
+      var cart = getCart();
+      cart.forEach(function (i) { if (i.model === q.getAttribute("data-cart-qty")) i.qty = Math.max(1, parseInt(q.value, 10) || 1); });
+      setCart(cart);
+    }
+  });
+  paintCartCount(); renderCart();
+
+  // --- Pénztár: rendelés e-mailben (leszklimad lead-minta: név+telefon elég, a többi segít) ---
+  var checkout = document.getElementById("checkout");
+  function orderText(fd) {
+    return loadCatalog().then(function (cat) {
+      var lines = cartLines(cat);
+      var txt = "Cooper&Hunter rendelés / ajánlatkérés\n\n" +
+        "Név: " + fd.get("name") + "\nTelefon: " + fd.get("phone") + "\nE-mail: " + fd.get("email") +
+        (fd.get("company") ? "\nCég: " + fd.get("company") : "") +
+        (fd.get("address") ? "\nCím: " + fd.get("address") : "") +
+        "\nIgény: " + fd.get("service") + "\n\nTételek:\n" +
+        lines.map(function (l) { return "- " + l.model + " (" + l.family + ") x " + l.qty +
+          (l.price ? " — " + ft(l.total) : " — ár ajánlatkérésre"); }).join("\n") +
+        (fd.get("note") ? "\n\nMegjegyzés: " + fd.get("note") : "");
+      return txt;
+    });
+  }
+  if (checkout) {
+    checkout.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      if (!getCart().length) { document.getElementById("checkout-msg").textContent = "A kosár üres."; return; }
+      var fd = new FormData(checkout);
+      orderText(fd).then(function (txt) {
+        location.href = "mailto:info@chklima.hu?subject=" +
+          encodeURIComponent("Rendelés: " + getCart().map(function (i) { return i.model; }).join(", ")) +
+          "&body=" + encodeURIComponent(txt);
+        document.getElementById("checkout-msg").textContent =
+          "Megnyílt a levelezője a kész rendeléssel — küldje el, és visszaigazoljuk az árat és a készletet.";
+      });
+    });
+    document.getElementById("copy-order").addEventListener("click", function () {
+      orderText(new FormData(checkout)).then(function (txt) {
+        navigator.clipboard.writeText(txt).then(function () {
+          document.getElementById("checkout-msg").textContent = "Rendelés a vágólapra másolva.";
+        });
+      });
+    });
+  }
+
   // --- Kereső oldal ---
   var results = document.getElementById("results");
   if (!results) return;
@@ -183,9 +312,11 @@
         '<p class="eyebrow">' + esc(CAT[p.category] || p.category) + " · " + esc(p.family_hu || p.family) + "</p>" +
         '<h3><a href="modell/' + slug(p.model) + '.html">' + esc(p.model) + "</a></h3>" +
         '<p class="meta">' + (bits || "Részletek az adatlapban") + "</p>" +
+        '<p class="price">' + (p.price_huf ? ft(p.price_huf) : "Ár: ajánlatkérésre") + "</p>" +
         '<div class="card-actions"><a class="more" href="modell/' + slug(p.model) + '.html">Részletek →</a>' +
         '<button class="cmp-btn" type="button" data-cmp="' + esc(p.model) + '" aria-pressed="' + on + '">' +
-        (on ? "✓ Összehasonlításban" : "+ Összehasonlítás") + "</button></div></div></article>";
+        (on ? "✓ Összehasonlításban" : "+ Összehasonlítás") + "</button>" +
+        '<button class="btn red small cart-btn" type="button" data-cart="' + esc(p.model) + '">Kosárba</button></div></div></article>';
     }).join("") || "<p>Nincs modell a megadott szűrőkkel. Próbáljon tágabb teljesítménytartományt, vagy törölje a szűrőket.</p>";
     document.getElementById("more").hidden = list.length <= shown;
     paintCmp();

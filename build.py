@@ -33,6 +33,8 @@ IMAGE_MAP = [
     ("Kasetonowe", "kazettas.webp"),
 ]
 
+SETTINGS_FILE = ROOT / "data/settings.json"
+SETTINGS = json.loads(SETTINGS_FILE.read_text(encoding="utf-8")) if SETTINGS_FILE.exists() else {}
 COMPANY = {
     "name": "CH-Klíma Magyarország Kft.",
     "brand": "C&H Klíma",
@@ -40,6 +42,7 @@ COMPANY = {
     "phone": "+36 30 010 7752", "phone_href": "+36300107752",
     "email": "info@chklima.hu",
 }
+COMPANY.update({k: v for k, v in SETTINGS.items() if k in COMPANY and v})
 PARTNERS = [
     ("Budapest", "1151 Budapest, Bogáncs utca 1–3.", "+36 30 010 7752", "info@chklima.hu"),
     ("Budapest XVIII.", "1182 Budapest, Üllői út 545.", "+36 1 295 0296 · +36 70 360 9454", "info@pannonklima.hu"),
@@ -62,6 +65,7 @@ CATS = {
  "klimakonwektory": ("Fan-coilok", "Vizes rendszerekhez: oldalfali, kazettás, légcsatornás és padló kivitel."),
  "sterowanie": ("Vezérlés", "Távirányítók, fali vezérlők, Wi-Fi modulok és központi rendszerek."),
 }
+SOL_IMG = {"otthonra":"sol-otthon.webp","lakasba":"sol-lakas.webp","hotelbe":"sol-hotel.webp","uzletbe":"sol-uzlet.webp","nagy-epuletbe":"sol-nagy.webp"}
 SOLUTIONS = [
  ("otthonra","Otthonra","Családi házba és lakásba: csendes oldalfali klímák, amelyek télen fűtenek is.","klimatyzatory-pokojowe"),
  ("lakasba","Lakásba","Kompakt beltéri egységek nappaliba és hálóba, Wi-Fi vezérléssel telefonról.","klimatyzatory-pokojowe"),
@@ -149,7 +153,7 @@ def visual(prefix, family, label, cls="card-img"):
     if fn:
         return (f'<span class="{cls}"><img data-b64="{prefix}assets/img/{fn}.b64" '
                 f'src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 500 500%27%3E%3Crect width=%27500%27 height=%27500%27 fill=%27%23eef3f9%27/%3E%3C/svg%3E" '
-                f'alt="Cooper&amp;Hunter {e(label)}" loading="lazy" width="500" height="500"></span>')
+                f'data-family="{e(family)}" alt="Cooper&amp;Hunter {e(label)}" loading="lazy" width="500" height="500"></span>')
     return f'<span class="{cls}">{illu(label)}</span>'
 
 # ---------- közös keret ----------
@@ -196,6 +200,7 @@ def nav(prefix):
       <div class="drop" hidden><ul>{sol}</ul></div>
     </div>
     <a class="nav-link" href="{prefix}kereso.html">Kereső és összehasonlítás</a>
+    <a class="nav-link cart-link" href="{prefix}kosar.html">Kosár <span class="cart-count" data-cart-count>0</span></a>
     <a class="nav-cta" href="{prefix}kapcsolat.html">Kapcsolat</a>
   </nav>
   <button class="burger" aria-expanded="false" aria-label="Menü megnyitása">☰</button>
@@ -210,6 +215,7 @@ def nav(prefix):
    <div class="acc"><button class="acc-btn" aria-expanded="false">Megoldások<span aria-hidden="true">▾</span></button>
      <div class="acc-panel" hidden><ul>{sol}</ul></div></div>
    {mob}
+   <a class="mob-link" href="{prefix}kosar.html">Kosár (<span data-cart-count>0</span>)</a>
    <a class="mob-link" href="{prefix}kapcsolat.html">Kapcsolat</a>
    <a class="mob-call" href="tel:{COMPANY['phone_href']}">Hívás: {COMPANY['phone']}</a>
  </div>
@@ -310,6 +316,9 @@ def badges(p):
     if p.get("refrigerant"): b.append(p["refrigerant"])
     return "".join(f'<span class="badge">{e(x)}</span>' for x in b)
 
+def price_txt(p):
+    v = p.get("price_huf")
+    return f"{int(v):,} Ft".replace(",", " ") if v else "Ár: ajánlatkérésre"
 def card(prefix, p):
     bits = []
     if p.get("cooling_kw"): bits.append(f"{num(p['cooling_kw'])} kW hűtés")
@@ -320,9 +329,10 @@ def card(prefix, p):
  <div class="card-body"><p class="eyebrow">{e(p['family_hu'])}</p>
  <h3><a href="{prefix}{model_url(p)}">{e(p['model'])}</a></h3>
  <p class="meta">{' · '.join(bits) if bits else 'Részletek az adatlapban'}</p>
- <p class="badges">{badges(p)}</p>
+ <p class="badges">{badges(p)}</p><p class="price">{price_txt(p)}</p>
  <div class="card-actions"><a class="more" href="{prefix}{model_url(p)}">Részletek →</a>
- <button class="cmp-btn" type="button" data-cmp="{e(p['model'])}" aria-pressed="false">+ Összehasonlítás</button></div>
+ <button class="cmp-btn" type="button" data-cmp="{e(p['model'])}" aria-pressed="false">+ Összehasonlítás</button>
+ <button class="btn red small cart-btn" type="button" data-cart="{e(p['model'])}">Kosárba</button></div>
  </div></article>"""
 
 def fam_card(prefix, c, f):
@@ -348,7 +358,7 @@ def build():
     SITE.mkdir(parents=True, exist_ok=True)
     (SITE / "data").mkdir(exist_ok=True)
     (SITE / "assets").mkdir(exist_ok=True)
-    for asset in ("style.css", "app.js"):
+    for asset in ("style.css", "app.js", "admin.css", "admin.js"):
         src = ROOT / "assets" / asset
         if src.exists(): shutil.copy(src, SITE / "assets" / asset)
     img_dst = SITE / "assets" / "img"
@@ -364,6 +374,9 @@ def build():
     cleaned = dict(DATA)
     cleaned["products"] = [{k: v for k, v in p.items() if k not in ("notes", "price_pln_net")}
                            for p in PRODUCTS]
+    for extra in ("settings.json", "image-overrides.json"):
+        src = ROOT / "data" / extra
+        (SITE / "data" / extra).write_text(src.read_text(encoding="utf-8") if src.exists() else "{}", encoding="utf-8")
     (SITE / "data/products.json").write_text(
         json.dumps(cleaned, ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -372,10 +385,15 @@ def build():
                     ("klimatyzatory-pokojowe", "Nature"), ("klimatyzatory-pokojowe", "Daytona 2"),
                     ("klimatyzatory-pokojowe", "Veritas 2"), ("pompy-ciepla", "Ecopower R290")]
     pop = "".join(fam_card("", c, f) for c, f in popular_fams if (c, f) in by_fam)
-    sol_cards = "".join(
-      f'<article class="card sol-card"><div class="card-body"><h3>{e(t)}</h3><p>{e(d)}</p>'
-      f'<a class="more" href="megoldasok/{s}.html">Tudjon meg többet →</a></div></article>'
-      for s, t, d, _ in SOLUTIONS)
+    sol_cards = ""
+    for i, (s, t, d, _c) in enumerate(SOLUTIONS):
+        img = visual("", "", t, "sol-img") if False else (
+          f'<span class="sol-img"><img data-b64="assets/img/{SOL_IMG[s]}.b64" '
+          f'src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 663 540%27%3E%3Crect width=%27663%27 height=%27540%27 fill=%27%23eef3f9%27/%3E%3C/svg%3E" '
+          f'alt="Cooper&amp;Hunter megoldás: {e(t)}" loading="lazy" width="663" height="540"></span>')
+        sol_cards += (f'<article class="sol-row{" rev" if i % 2 else ""}">{img}'
+          f'<div class="sol-txt"><p class="eyebrow">Megoldások</p><h3>Komplex rendszerek: {e(t.lower())}</h3><p>{e(d)}</p>'
+          f'<a class="btn red" href="megoldasok/{s}.html">Tudjon meg többet</a></div></article>')
     cat_cards = "".join(
       f'<a class="cat-tile" href="{cat_url(c)}"><strong>{e(n)}</strong>'
       f'<span>{len(by_cat[c])} modell</span><small>{e(d)}</small></a>'
@@ -414,7 +432,7 @@ def build():
 </div></section>
 <section class="wrap section"><div class="sec-head"><h2>Legnépszerűbb termékcsaládok</h2>
  <a class="more" href="kereso.html">Összes modell →</a></div><div class="grid">{pop}</div></section>
-<section class="band"><div class="wrap section"><h2>Megoldások</h2><div class="grid">{sol_cards}</div></div></section>
+<section class="wrap section"><h2 class="center">Megoldások minden épületre</h2>{sol_cards}</section>
 <section class="wrap section"><h2>Termékkategóriák</h2><div class="cat-grid">{cat_cards}</div></section>
 <section class="band"><div class="wrap section two-col">
  <div><h2>Technológiák</h2>{tech_acc}</div>
@@ -496,24 +514,60 @@ def build():
         siblings = [x for x in by_fam[(c, p["family"])] if x is not p][:4]
         lead_bits = [num(p.get("cooling_kw"), " kW hűtés"), num(p.get("heating_kw"), " kW fűtés"),
                      ("SEER " + num(p["seer"])) if p.get("seer") else None]
+        hl = []
+        if p.get("cooling_kw"): hl.append((num(p["cooling_kw"]) + " kW", "hűtőteljesítmény"))
+        if p.get("heating_kw"): hl.append((num(p["heating_kw"]) + " kW", "fűtőteljesítmény"))
+        if p.get("seer"): hl.append(("SEER " + num(p["seer"]), "hűtési hatékonyság"))
+        if p.get("scop"): hl.append(("SCOP " + num(p["scop"]), "fűtési hatékonyság"))
+        if p.get("energy_class_cooling"): hl.append((p["energy_class_cooling"], "energiaosztály"))
+        if p.get("operating_range_heating"): hl.append((p["operating_range_heating"], "fűtési tartomány"))
+        if p.get("indoor_noise_db"): hl.append((str(p["indoor_noise_db"]) + " dB(A)", "beltéri zaj"))
+        if p.get("wifi") is True: hl.append(("Wi-Fi", "telefonos vezérlés"))
+        hl_html = "".join(f'<div class="highlight"><strong>{e(v)}</strong><span>{e(k)}</span></div>' for v, k in hl[:6])
+        tech_cards = [
+          ("I-Action inverter", "A kompresszor nem kapcsol ki teljesen a célhőmérséklet elérésekor, hanem minimális fogyasztással tartja azt — egyenletes komfort, alacsonyabb számla."),
+          ("I FEEL", "A távirányító érzékelője ott méri a hőmérsékletet, ahol Ön van, és ahhoz igazítja a működést."),
+          ("CH 7-SKY levegőtisztítás", "Többféle szűrő kombinációja a tisztább beltéri levegőért, típustól függő szűrőkészlettel."),
+          ("Intelligens leolvasztás", "Csak akkor és addig olvaszt, amikor valóban kell — fűtésben kevesebb energia vész el."),
+        ]
+        tech_html = "".join(f'<article class="tech-card"><p class="eyebrow">Technológia</p><h3>{e(t)}</h3><p>{e(d)}</p></article>' for t, d in tech_cards)
         body = f"""<section class="page-head"><div class="wrap">
         {crumbs('../', [(CATS[c][0], cat_url(c)), (p['family_hu'], fam_url(c, p['family'])), (p['model'], None)])}
-        <h1>{e(p['model'])}</h1>
+        <p class="eyebrow">{e(p['family_hu'])}</p><h1>{e(p['model'])}</h1>
         <p class="lead">{' · '.join(x for x in lead_bits if x) or 'Műszaki adatok alább.'}</p>
         <p class="badges">{badges(p)}</p></div></section>
-        <section class="wrap section two-col"><div>
+        <section class="wrap section"><div class="model-hero">
         <div class="model-art">{visual('../', p['family'], p['family_hu'], 'hero-img')}</div>
+        <div><h2>Miért ezt válassza?</h2>
+        <p>A {e(p['family_hu'])} család {e(p['model'])} modellje gyártói adatokkal, raktárról elérhető kivitelben. Árat és készletet rendelés után visszaigazolunk, telepítéssel is kérhető.</p>
+        <div class="highlight-grid">{hl_html}</div>
+        <div class="buy-box"><p class="price big">{price_txt(p)}</p>
+        <label>Mennyiség <input type="number" min="1" max="99" value="1" data-qty="{e(p['model'])}"></label>
+        <button class="btn red" type="button" data-cart="{e(p['model'])}">Kosárba</button>
+        <a class="btn" href="../kosar.html">Kosár megtekintése</a>
+        <p class="muted">Online fizetés egyelőre nincs; rendelés e-mailben, visszaigazolással.</p></div>
+        <p><button class="cmp-btn big" type="button" data-cmp="{e(p['model'])}" aria-pressed="false">+ Hozzáadás az összehasonlításhoz</button></p>
+        </div></div></section>
+        <section class="finder"><div class="wrap finder-in">
+        <div><h2>Megfelelő méret ez a modell?</h2><p>Adja meg a helyiség méretét, tájékoztató teljesítményt számolunk.</p></div>
+        <form class="finder-form" id="finder">
+          <label>Helyiség mérete (m²) <input type="number" id="room" min="5" max="300" placeholder="pl. 25"></label>
+          <label>Használat <select id="use"><option value="1">Hűtés és fűtés</option><option value="0.9">Csak hűtés</option><option value="1.15">Erős napsütés / tetőtér</option></select></label>
+          <button class="btn red" type="submit">Számolás</button>
+          <p class="finder-out" id="finder-out" role="status"></p>
+        </form></div></section>
+        <section class="wrap section"><h2>Technológiák</h2><div class="tech-grid">{tech_html}</div></section>
+        <section class="wrap section two-col"><div>
         {accordion("Funkciók", features(p), True)}
         {accordion("Letöltések", downloads(p))}
-        {accordion("Garancia és telepítés", "<p>A jótállási jegy szerint 36 hónap, a kompresszorra további 24 hónap, feltételekkel (évenkénti karbantartás, NKVH-regisztrált szerelő). A szakszerű telepítés a hatékony és hosszú távon megbízható működés alapja — kérjen ajánlatot partnerünktől.</p>")}
+        {accordion("Garancia és telepítés", "<p>A jótállási jegy szerint 36 hónap, a kompresszorra további 24 hónap, feltételekkel (évenkénti karbantartás, NKVH-regisztrált szerelő). A szakszerű telepítés a hatékony működés alapja — kérjen ajánlatot partnerünktől.</p>")}
         </div>
         <div><h2>Műszaki adatok</h2>{spec_table(p)}
         <p class="muted">A hiányzó érték azt jelenti, hogy a gyártói adatlap nem közli.</p>
-        <p><button class="cmp-btn big" type="button" data-cmp="{e(p['model'])}" aria-pressed="false">+ Hozzáadás az összehasonlításhoz</button></p>
         </div></section>
         {f'<section class="wrap section"><h2>További modellek a családból</h2><div class="grid">{"".join(card("../", x) for x in siblings)}</div></section>' if siblings else ''}
         <div class="sticky-cta"><a class="btn red" href="tel:{COMPANY['phone_href']}">Hívás</a>
-        <a class="btn" href="mailto:{COMPANY['email']}?subject=Ajánlatkérés: {e(p['model'])}">Ajánlatkérés e-mailben</a></div>"""
+        <button class="btn" type="button" data-cart="{e(p['model'])}">Kosárba</button></div>"""
         write(model_url(p), page("../", p["model"],
               f"{p['model']} ({p['family_hu']}) Cooper&Hunter: műszaki adatok, funkciók, adatlap.", body))
 
@@ -545,6 +599,65 @@ def build():
     </section>"""
     write("kereso.html", page("", "Kereső és összehasonlítás",
           "Cooper&Hunter modellek keresése, szűrése és összehasonlítása.", body))
+
+
+    # ---- webshop: kosár, pénztár, admin ----
+    body = f"""<section class="page-head"><div class="wrap">{crumbs('', [("Kosár", None)])}
+    <h1>Kosár</h1><p class="lead">Ellenőrizze a tételeket, majd adja le a rendelést. Árat és készletet visszaigazolunk.</p></div></section>
+    <section class="wrap section"><div id="cart-box"></div>
+    <p><a class="btn ghost-dark" href="kereso.html">Tovább vásárolok</a>
+    <a class="btn red" href="penztar.html" id="to-checkout">Tovább a pénztárhoz</a></p></section>"""
+    write("kosar.html", page("", "Kosár", "Cooper&Hunter kosár.", body))
+    body = f"""<section class="page-head"><div class="wrap">{crumbs('', [("Kosár", "kosar.html"), ("Pénztár", None)])}
+    <h1>Pénztár — rendelés leadása</h1>
+    <p class="lead">Online fizetés egyelőre nincs: a rendelést e-mailben kapjuk meg, árat, készletet és telepítési időpontot visszaigazolunk.</p></div></section>
+    <section class="wrap section two-col"><div><h2>Rendelés összesítő</h2><div id="cart-box"></div></div>
+    <form id="checkout" class="checkout-form">
+     <label>Név *<input name="name" required autocomplete="name"></label>
+     <label>Telefon *<input name="phone" required autocomplete="tel" inputmode="tel"></label>
+     <label>E-mail *<input name="email" type="email" required autocomplete="email"></label>
+     <label>Cégnév (ha van)<input name="company" autocomplete="organization"></label>
+     <label>Telepítés / szállítás címe<input name="address" autocomplete="street-address"></label>
+     <label>Igényelt szolgáltatás<select name="service">
+       <option>Készülék + telepítés</option><option>Csak készülék</option>
+       <option>Helyszíni felmérés előbb</option><option>Ajánlatkérés</option></select></label>
+     <label>Megjegyzés<textarea name="note" rows="4" placeholder="Helyiség mérete, emelet, határidő…"></textarea></label>
+     <label class="check"><input type="checkbox" name="consent" required> Elfogadom, hogy a rendelésemmel kapcsolatban megkeressenek. *</label>
+     <button class="btn red" type="submit">Rendelés elküldése e-mailben</button>
+     <button class="btn ghost-dark" type="button" id="copy-order">Rendelés másolása</button>
+     <p class="muted" id="checkout-msg" role="status"></p>
+    </form></section>"""
+    write("penztar.html", page("", "Pénztár", "Cooper&Hunter rendelés leadása.", body))
+    admin_body = """<section class="wrap section admin">
+    <h1>Admin — termékkezelés</h1>
+    <p class="muted">Statikus oldalhoz készült szerkesztő: a módosítás a böngészőben történik, a végén JSON fájlokat exportál.
+    Az exportált fájlokat a GitHub repó <code>data/</code> mappájába kell feltölteni (egy fájl = egy feltöltés), utána az oldal frissül.
+    Részletes leírás: <a href="https://github.com/balkanlights/Cooper-Hunter/blob/main/ADMIN.md">ADMIN.md</a></p>
+    <div class="admin-tabs" role="tablist">
+      <button data-tab="products" aria-selected="true">Termékek és árak</button>
+      <button data-tab="families" aria-selected="false">Családok és képek</button>
+      <button data-tab="settings" aria-selected="false">Kapcsolat</button>
+      <button data-tab="export" aria-selected="false">Export / import</button>
+    </div>
+    <div data-pane="products">
+      <p><input type="search" id="a-q" placeholder="Keresés modellre, családra…" style="min-width:280px">
+      <button class="btn small" id="a-add" type="button">+ Új termék</button>
+      <span class="muted" id="a-count"></span></p>
+      <div class="table-scroll"><table class="spec" id="a-table"></table></div>
+      <div id="a-editor"></div>
+    </div>
+    <div data-pane="families" hidden><div id="a-families"></div></div>
+    <div data-pane="settings" hidden><form id="a-settings" class="checkout-form"></form></div>
+    <div data-pane="export" hidden>
+      <p>Letöltés, majd feltöltés a repó <code>data/</code> mappájába ugyanazzal a névvel:</p>
+      <p><button class="btn" id="x-products" type="button">products.json</button>
+      <button class="btn" id="x-settings" type="button">settings.json</button>
+      <button class="btn" id="x-images" type="button">image-overrides.json</button></p>
+      <p>Import meglévő fájlból: <input type="file" id="a-import" accept=".json"></p>
+      <p class="muted">A nem mentett módosítás a böngésző helyi tárában megmarad ezen a gépen.</p>
+    </div></section>"""
+    write("admin.html", page("", "Admin", "Termékkezelő admin.", admin_body)
+          .replace("</body>", '<link rel="stylesheet" href="assets/admin.css"><script src="assets/admin.js" defer></script></body>'))
 
     # ---- kapcsolat ----
     partner_cards = "".join(
