@@ -16,7 +16,89 @@
    "sterowanie": 39
   },
   "families": 63,
-  "note": "Technical facts from manufacturer datasheets (karta PDFs) and price list. Missing values are null, not invented. Accordion contents on product pages were not fully accessible via text fetch; datasheet PDFs used as primary source."
+  "note": "Technical facts from manufacturer datasheets (karta PDFs) and price list. Missing values are null, not invented. Accordion contents on product pages were not fully accessible via text fetch; datasheet PDFs used as primary source.",
+  "hu_catalog_2026": {
+   "source_file": "Cooper-2026-katalogus.pdf (Lakossági légkondicionálók 2026, chklima.hu)",
+   "pages": 37,
+   "contains_prices": false,
+   "note": "A katalógus magyar lakossági kínálatot és műszaki adatokat tartalmaz, árakat nem. Ár csak a CH-Klíma saját nyilvános termékoldaláról került be.",
+   "matched_models": 71,
+   "priced_models": 3,
+   "price_source": "https://www.chklima.hu/CH-PARAPET/KONZOL",
+   "price_checked": "2026-12-18",
+   "catalog_base_codes": [
+    "CH-HRV030S",
+    "CH-S07FTXF2-NG",
+    "CH-S07FTXF6",
+    "CH-S09FTXAL2",
+    "CH-S09FTXAM",
+    "CH-S09FTXAM2S",
+    "CH-S09FTXAN",
+    "CH-S09FTXD2",
+    "CH-S09FTXF2-NG",
+    "CH-S09FTXF6",
+    "CH-S09FTXLA6",
+    "CH-S09FVX2-NG",
+    "CH-S12FTXAL2",
+    "CH-S12FTXAM",
+    "CH-S12FTXAM2S",
+    "CH-S12FTXAN",
+    "CH-S12FTXD2",
+    "CH-S12FTXF2-NG",
+    "CH-S12FTXF6",
+    "CH-S12FTXLA6",
+    "CH-S12FVX2-NG",
+    "CH-S18FTXAL2",
+    "CH-S18FTXAM",
+    "CH-S18FTXAM2S",
+    "CH-S18FTXAN",
+    "CH-S18FTXD2",
+    "CH-S18FTXF2-NG",
+    "CH-S18FTXF6",
+    "CH-S18FTXLA6",
+    "CH-S18FVX2-NG",
+    "CH-S24FTXAL2",
+    "CH-S24FTXAM",
+    "CH-S24FTXAM2S",
+    "CH-S24FTXAN",
+    "CH-S24FTXD2",
+    "CH-S24FTXF2-NG",
+    "CH-S24FTXF6",
+    "CH-S24FTXK2-NG",
+    "CH-S24FTXLA6",
+    "CHML-IC12RK2",
+    "CHML-IC18R2K",
+    "CHML-IC24RK2",
+    "CHML-ID09RK2",
+    "CHML-ID12RK2",
+    "CHML-ID18RK2",
+    "CHML-ID24RK2",
+    "CHML-IK09RK",
+    "CHML-IK12RK",
+    "CHML-IK18RK",
+    "CHML-U14RK2-NG",
+    "CHML-U18RK2-NG",
+    "CHML-U21RK3-NG",
+    "CHML-U24RK3-NG",
+    "CHML-U28RK4-NG",
+    "CHML-U36RK4-HW",
+    "CHML-U36RK4-NG",
+    "CHML-U42RK5-HW",
+    "CHML-U42RK5-NG"
+   ],
+   "catalog_only_not_on_site": [
+    "CH-S07FTXF2-NG",
+    "CH-S09FTXAM",
+    "CH-S12FTXAM",
+    "CH-S18FTXAM",
+    "CH-S24FTXAM",
+    "CH-S24FTXK2-NG",
+    "CHML-IC18R2K",
+    "CHML-IK09RK",
+    "CHML-IK12RK",
+    "CHML-IK18RK"
+   ]
+  }
  },
  "products": [
   {
@@ -42,6 +124,8 @@
    "indoor_noise_db": "19/22/23/26/31/34/37/38",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/aVEo7S79iWuJAmlW94ZYAQLBS/karta-nature.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/aVEo7S79iWuJAmlW94ZYAQLBS/karta-nature.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Nature"
   },
   {
@@ -67,6 +151,8 @@
    "indoor_noise_db": "19/24/30/32/34/36/39/43",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/aVEo7S79iWuJAmlW94ZYAQLBS/karta-nature.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/aVEo7S79iWuJAmlW94ZYAQLBS/karta-nature.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Nature"
   },
   {
@@ -92,6 +178,8 @@
    "indoor_noise_db": "23/26/29/34/37/40/42/45",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/aVEo7S79iWuJAmlW94ZYAQLBS/karta-nature.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/aVEo7S79iWuJAmlW94ZYAQLBS/karta-nature.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Nature"
   },
   {
@@ -117,6 +205,8 @@
    "indoor_noise_db": "27/33/36/38/40/41/44/48",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/aVEo7S79iWuJAmlW94ZYAQLBS/karta-nature.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/aVEo7S79iWuJAmlW94ZYAQLBS/karta-nature.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Nature"
   },
   {
@@ -142,6 +232,8 @@
    "indoor_noise_db": "18/22/26/30/34/38/43",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/yiqJH9l5xS651QANSwELYix26/karta-supreme.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/yiqJH9l5xS651QANSwELYix26/karta-supreme.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Supreme"
   },
   {
@@ -167,6 +259,8 @@
    "indoor_noise_db": "20/24/28/32/36/41/46",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/yiqJH9l5xS651QANSwELYix26/karta-supreme.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/yiqJH9l5xS651QANSwELYix26/karta-supreme.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Supreme"
   },
   {
@@ -192,6 +286,8 @@
    "indoor_noise_db": "30/33/36/39/42/45/48",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/yiqJH9l5xS651QANSwELYix26/karta-supreme.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/yiqJH9l5xS651QANSwELYix26/karta-supreme.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Supreme"
   },
   {
@@ -217,6 +313,8 @@
    "indoor_noise_db": "32/35/38/41/44/47/50",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/yiqJH9l5xS651QANSwELYix26/karta-supreme.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/yiqJH9l5xS651QANSwELYix26/karta-supreme.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Supreme"
   },
   {
@@ -242,6 +340,8 @@
    "indoor_noise_db": "39/36/34/33/29/25/22",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Vital Plus"
   },
   {
@@ -267,6 +367,8 @@
    "indoor_noise_db": "38/36/34/32/28/25/21",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Vital Plus"
   },
   {
@@ -292,6 +394,8 @@
    "indoor_noise_db": "41/37/35/33/30/26/24",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Vital Plus"
   },
   {
@@ -317,6 +421,8 @@
    "indoor_noise_db": "47/45/43/41/35/30/28",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Vital Plus"
   },
   {
@@ -342,6 +448,8 @@
    "indoor_noise_db": "50/46/44/42/40/36/32",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Vital Plus"
   },
   {
@@ -367,6 +475,8 @@
    "indoor_noise_db": "25/32/36/39",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpXbQok6cSiBkUOtu3MC028U2/karta-veritas-2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpXbQok6cSiBkUOtu3MC028U2/karta-veritas-2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Veritas 2"
   },
   {
@@ -392,6 +502,8 @@
    "indoor_noise_db": "23/29/32/35/36/38/41",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpXbQok6cSiBkUOtu3MC028U2/karta-veritas-2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpXbQok6cSiBkUOtu3MC028U2/karta-veritas-2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Veritas 2"
   },
   {
@@ -417,6 +529,8 @@
    "indoor_noise_db": "34/38/42/44",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpXbQok6cSiBkUOtu3MC028U2/karta-veritas-2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpXbQok6cSiBkUOtu3MC028U2/karta-veritas-2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Veritas 2"
   },
   {
@@ -442,6 +556,8 @@
    "indoor_noise_db": "33/36/38/40/41/44/48",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpXbQok6cSiBkUOtu3MC028U2/karta-veritas-2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpXbQok6cSiBkUOtu3MC028U2/karta-veritas-2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Veritas 2"
   },
   {
@@ -467,6 +583,8 @@
    "indoor_noise_db": "20/22/24/26/28/32/37",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/HV6AZuzik1oHzDYbmInWGqJ12/karta-arctic-2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/HV6AZuzik1oHzDYbmInWGqJ12/karta-arctic-2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Arctic 2"
   },
   {
@@ -492,6 +610,8 @@
    "indoor_noise_db": "21/23/24/26/29/33/38",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/HV6AZuzik1oHzDYbmInWGqJ12/karta-arctic-2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/HV6AZuzik1oHzDYbmInWGqJ12/karta-arctic-2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Arctic 2"
   },
   {
@@ -517,6 +637,8 @@
    "indoor_noise_db": "24/27/31/34/38/41/45",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/HV6AZuzik1oHzDYbmInWGqJ12/karta-arctic-2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/HV6AZuzik1oHzDYbmInWGqJ12/karta-arctic-2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Arctic 2"
   },
   {
@@ -542,6 +664,8 @@
    "indoor_noise_db": "27/29/35/37/39/42/47",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/HV6AZuzik1oHzDYbmInWGqJ12/karta-arctic-2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/HV6AZuzik1oHzDYbmInWGqJ12/karta-arctic-2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Arctic 2"
   },
   {
@@ -567,6 +691,8 @@
    "indoor_noise_db": "39/36/34/31/26/24/22/21",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/TDEp7yLW7VNUMpwg0zRmeIrI4/karta-arctic-plus.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/TDEp7yLW7VNUMpwg0zRmeIrI4/karta-arctic-plus.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Arctic Plus"
   },
   {
@@ -592,6 +718,8 @@
    "indoor_noise_db": "43/39/37/34/31/28/25",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/TDEp7yLW7VNUMpwg0zRmeIrI4/karta-arctic-plus.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/TDEp7yLW7VNUMpwg0zRmeIrI4/karta-arctic-plus.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Arctic Plus"
   },
   {
@@ -617,6 +745,8 @@
    "indoor_noise_db": "47/45/43/41/35/30/28",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/TDEp7yLW7VNUMpwg0zRmeIrI4/karta-arctic-plus.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/TDEp7yLW7VNUMpwg0zRmeIrI4/karta-arctic-plus.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Arctic Plus"
   },
   {
@@ -642,6 +772,8 @@
    "indoor_noise_db": "48/44/41/40/38/37/35/27",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/TDEp7yLW7VNUMpwg0zRmeIrI4/karta-arctic-plus.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/TDEp7yLW7VNUMpwg0zRmeIrI4/karta-arctic-plus.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Arctic Plus"
   },
   {
@@ -667,6 +799,12 @@
    "indoor_noise_db": "23/26/29/32/34/36/39",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/DyqmduHBk2aWgKLL1VKZEGlCw/karta-konsola-2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/DyqmduHBk2aWgKLL1VKZEGlCw/karta-konsola-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": 429900,
+   "price_net_huf": 338504,
+   "price_currency": "HUF",
+   "price_source": "https://www.chklima.hu/CH-PARAPET/KONZOL",
+   "price_checked": "2026-12-18",
    "family_hu": "Konsole 2"
   },
   {
@@ -692,6 +830,12 @@
    "indoor_noise_db": "25/29/33/36/38/40/44",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/DyqmduHBk2aWgKLL1VKZEGlCw/karta-konsola-2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/DyqmduHBk2aWgKLL1VKZEGlCw/karta-konsola-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": 449900,
+   "price_net_huf": 354252,
+   "price_currency": "HUF",
+   "price_source": "https://www.chklima.hu/CH-PARAPET/KONZOL",
+   "price_checked": "2026-12-18",
    "family_hu": "Konsole 2"
   },
   {
@@ -717,6 +861,12 @@
    "indoor_noise_db": "32/37/40/42/45/47/49",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/DyqmduHBk2aWgKLL1VKZEGlCw/karta-konsola-2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/DyqmduHBk2aWgKLL1VKZEGlCw/karta-konsola-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": 559900,
+   "price_net_huf": 440866,
+   "price_currency": "HUF",
+   "price_source": "https://www.chklima.hu/CH-PARAPET/KONZOL",
+   "price_checked": "2026-12-18",
    "family_hu": "Konsole 2"
   },
   {
@@ -742,6 +892,8 @@
    "indoor_noise_db": "24/29/32/34/37/39",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/G2HdWKMQA966er9zHJikc1TTl/karta-veyron.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/G2HdWKMQA966er9zHJikc1TTl/karta-veyron.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Veyron"
   },
   {
@@ -767,6 +919,8 @@
    "indoor_noise_db": "24/30/32/34/37/39",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/G2HdWKMQA966er9zHJikc1TTl/karta-veyron.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/G2HdWKMQA966er9zHJikc1TTl/karta-veyron.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Veyron"
   },
   {
@@ -792,6 +946,8 @@
    "indoor_noise_db": "31/36/37/40/42/44",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/G2HdWKMQA966er9zHJikc1TTl/karta-veyron.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/G2HdWKMQA966er9zHJikc1TTl/karta-veyron.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Veyron"
   },
   {
@@ -817,6 +973,8 @@
    "indoor_noise_db": "32/35/38/40/42/45",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/G2HdWKMQA966er9zHJikc1TTl/karta-veyron.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/G2HdWKMQA966er9zHJikc1TTl/karta-veyron.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Veyron"
   },
   {
@@ -842,6 +1000,8 @@
    "indoor_noise_db": "25/27/29/31/34/36/38",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/zZC0ZueYbK5sv6yp0G0LDSeIJ/karta-daytona-2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/zZC0ZueYbK5sv6yp0G0LDSeIJ/karta-daytona-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Daytona 2"
   },
   {
@@ -867,6 +1027,8 @@
    "indoor_noise_db": "25/27/29/32/35/38/42",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/zZC0ZueYbK5sv6yp0G0LDSeIJ/karta-daytona-2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/zZC0ZueYbK5sv6yp0G0LDSeIJ/karta-daytona-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Daytona 2"
   },
   {
@@ -892,6 +1054,8 @@
    "indoor_noise_db": "30/34/36/38/41/43/44",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/zZC0ZueYbK5sv6yp0G0LDSeIJ/karta-daytona-2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/zZC0ZueYbK5sv6yp0G0LDSeIJ/karta-daytona-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Daytona 2"
   },
   {
@@ -917,6 +1081,8 @@
    "indoor_noise_db": "33/36/38/40/41/44/48",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/zZC0ZueYbK5sv6yp0G0LDSeIJ/karta-daytona-2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/zZC0ZueYbK5sv6yp0G0LDSeIJ/karta-daytona-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Daytona 2"
   },
   {
@@ -942,6 +1108,8 @@
    "indoor_noise_db": "19/22/26/30/34/36/38/41",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/02/AVGSkEnoWfu7Ik7kWGL9mzzOO/supreme-continental-2026.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/02/AVGSkEnoWfu7Ik7kWGL9mzzOO/supreme-continental-2026.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Supreme Continental 2"
   },
   {
@@ -967,6 +1135,8 @@
    "indoor_noise_db": "19/23/29/32/35/37/39/43",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/02/AVGSkEnoWfu7Ik7kWGL9mzzOO/supreme-continental-2026.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/02/AVGSkEnoWfu7Ik7kWGL9mzzOO/supreme-continental-2026.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Supreme Continental 2"
   },
   {
@@ -992,6 +1162,8 @@
    "indoor_noise_db": "31/32/35/37/39/41/43",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/02/AVGSkEnoWfu7Ik7kWGL9mzzOO/supreme-continental-2026.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/02/AVGSkEnoWfu7Ik7kWGL9mzzOO/supreme-continental-2026.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Supreme Continental 2"
   },
   {
@@ -1017,6 +1189,8 @@
    "indoor_noise_db": "27/33/36/38/40/41/44/48",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/02/AVGSkEnoWfu7Ik7kWGL9mzzOO/supreme-continental-2026.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/02/AVGSkEnoWfu7Ik7kWGL9mzzOO/supreme-continental-2026.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Supreme Continental 2"
   },
   {
@@ -1042,6 +1216,8 @@
    "indoor_noise_db": "21/26/29/33/35/37/40",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/GPTsbyDEB7bXetXDElGujNsOY/karta-vital-2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/GPTsbyDEB7bXetXDElGujNsOY/karta-vital-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Vital 2"
   },
   {
@@ -1067,6 +1243,8 @@
    "indoor_noise_db": "24/26/30/33/35/37/41",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/GPTsbyDEB7bXetXDElGujNsOY/karta-vital-2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/GPTsbyDEB7bXetXDElGujNsOY/karta-vital-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Vital 2"
   },
   {
@@ -1092,6 +1270,8 @@
    "indoor_noise_db": "31/38/42/44",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/GPTsbyDEB7bXetXDElGujNsOY/karta-vital-2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/GPTsbyDEB7bXetXDElGujNsOY/karta-vital-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Vital 2"
   },
   {
@@ -1117,6 +1297,8 @@
    "indoor_noise_db": "30/37/45/48",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/GPTsbyDEB7bXetXDElGujNsOY/karta-vital-2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/GPTsbyDEB7bXetXDElGujNsOY/karta-vital-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Vital 2"
   },
   {
@@ -1142,6 +1324,8 @@
    "indoor_noise_db": "48/65",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/07/IZRYKbwCJxjfkNXNbQwGkmJmW/karta-katalogowa.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/07/IZRYKbwCJxjfkNXNbQwGkmJmW/karta-katalogowa.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Mobil klíma"
   },
   {
@@ -1167,6 +1351,8 @@
    "indoor_noise_db": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Free-Match Multi Split (kültéri egység)"
   },
   {
@@ -1192,6 +1378,8 @@
    "indoor_noise_db": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Free-Match Multi Split (kültéri egység)"
   },
   {
@@ -1217,6 +1405,8 @@
    "indoor_noise_db": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Free-Match Multi Split (kültéri egység)"
   },
   {
@@ -1242,6 +1432,8 @@
    "indoor_noise_db": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Free-Match Multi Split (kültéri egység)"
   },
   {
@@ -1267,6 +1459,8 @@
    "indoor_noise_db": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Free-Match Multi Split (kültéri egység)"
   },
   {
@@ -1292,6 +1486,8 @@
    "indoor_noise_db": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Free-Match Multi Split (kültéri egység)"
   },
   {
@@ -1317,6 +1513,8 @@
    "indoor_noise_db": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Free-Match Multi Split (kültéri egység)"
   },
   {
@@ -1342,6 +1540,8 @@
    "indoor_noise_db": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/2ANzKpsAtQr3oAeE1y7EjuzLw/karta-multi-water-heating.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/2ANzKpsAtQr3oAeE1y7EjuzLw/karta-multi-water-heating.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Multi Split Water Heating (kültéri egység)"
   },
   {
@@ -1367,6 +1567,8 @@
    "indoor_noise_db": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/2ANzKpsAtQr3oAeE1y7EjuzLw/karta-multi-water-heating.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/2ANzKpsAtQr3oAeE1y7EjuzLw/karta-multi-water-heating.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Multi Split Water Heating (kültéri egység)"
   },
   {
@@ -1392,6 +1594,8 @@
    "indoor_noise_db": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/2ANzKpsAtQr3oAeE1y7EjuzLw/karta-multi-water-heating.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/2ANzKpsAtQr3oAeE1y7EjuzLw/karta-multi-water-heating.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Multi Split Water Heating – Zasobnik wody (víztartály / hidromodul)"
   },
   {
@@ -1417,6 +1621,8 @@
    "indoor_noise_db": "21/26/29/33/35/37/40",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/II4AcAal2XQlFPPOhVEeOgCSG/karta-vital-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/II4AcAal2XQlFPPOhVEeOgCSG/karta-vital-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Vital 2 (Free-Match beltéri)"
   },
   {
@@ -1442,6 +1648,8 @@
    "indoor_noise_db": "24/26/30/33/35/37/41",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/II4AcAal2XQlFPPOhVEeOgCSG/karta-vital-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/II4AcAal2XQlFPPOhVEeOgCSG/karta-vital-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Vital 2 (Free-Match beltéri)"
   },
   {
@@ -1467,6 +1675,8 @@
    "indoor_noise_db": "31/38/42/44",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/II4AcAal2XQlFPPOhVEeOgCSG/karta-vital-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/II4AcAal2XQlFPPOhVEeOgCSG/karta-vital-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Vital 2 (Free-Match beltéri)"
   },
   {
@@ -1492,6 +1702,8 @@
    "indoor_noise_db": "30/37/45/48",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/II4AcAal2XQlFPPOhVEeOgCSG/karta-vital-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/II4AcAal2XQlFPPOhVEeOgCSG/karta-vital-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Vital 2 (Free-Match beltéri)"
   },
   {
@@ -1517,6 +1729,8 @@
    "indoor_noise_db": "39/36/34/33/29/25/22",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZTvY7X3fxsLNoLwmOVS0oh7PJ/karta-vital-plus-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZTvY7X3fxsLNoLwmOVS0oh7PJ/karta-vital-plus-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Vital Plus (Free-Match beltéri)"
   },
   {
@@ -1542,6 +1756,8 @@
    "indoor_noise_db": "38/36/34/32/28/25/21",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZTvY7X3fxsLNoLwmOVS0oh7PJ/karta-vital-plus-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZTvY7X3fxsLNoLwmOVS0oh7PJ/karta-vital-plus-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Vital Plus (Free-Match beltéri)"
   },
   {
@@ -1567,6 +1783,8 @@
    "indoor_noise_db": "41/37/35/33/30/26/24",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZTvY7X3fxsLNoLwmOVS0oh7PJ/karta-vital-plus-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZTvY7X3fxsLNoLwmOVS0oh7PJ/karta-vital-plus-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Vital Plus (Free-Match beltéri)"
   },
   {
@@ -1592,6 +1810,8 @@
    "indoor_noise_db": "47/45/43/41/35/30/28",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZTvY7X3fxsLNoLwmOVS0oh7PJ/karta-vital-plus-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZTvY7X3fxsLNoLwmOVS0oh7PJ/karta-vital-plus-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Vital Plus (Free-Match beltéri)"
   },
   {
@@ -1617,6 +1837,8 @@
    "indoor_noise_db": "50/46/44/42/40/36/32",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZTvY7X3fxsLNoLwmOVS0oh7PJ/karta-vital-plus-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZTvY7X3fxsLNoLwmOVS0oh7PJ/karta-vital-plus-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Vital Plus (Free-Match beltéri)"
   },
   {
@@ -1642,6 +1864,8 @@
    "indoor_noise_db": "25/27/29/31/34/36/38",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/xuFWtiRJSy4P4QeMx97TKIoMM/karta-daytona-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/xuFWtiRJSy4P4QeMx97TKIoMM/karta-daytona-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Daytona 2 (Free-Match beltéri)"
   },
   {
@@ -1667,6 +1891,8 @@
    "indoor_noise_db": "25/27/29/32/35/38/42",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/xuFWtiRJSy4P4QeMx97TKIoMM/karta-daytona-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/xuFWtiRJSy4P4QeMx97TKIoMM/karta-daytona-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Daytona 2 (Free-Match beltéri)"
   },
   {
@@ -1692,6 +1918,8 @@
    "indoor_noise_db": "30/34/36/38/41/43/44",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/xuFWtiRJSy4P4QeMx97TKIoMM/karta-daytona-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/xuFWtiRJSy4P4QeMx97TKIoMM/karta-daytona-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Daytona 2 (Free-Match beltéri)"
   },
   {
@@ -1717,6 +1945,8 @@
    "indoor_noise_db": "33/36/38/40/41/44/48",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/xuFWtiRJSy4P4QeMx97TKIoMM/karta-daytona-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/xuFWtiRJSy4P4QeMx97TKIoMM/karta-daytona-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Daytona 2 (Free-Match beltéri)"
   },
   {
@@ -1742,6 +1972,8 @@
    "indoor_noise_db": "19/22/23/26/31/34/37/38",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/cs9kwpq6bDGFSOEtt6fTVFWAV/karta-nature-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/cs9kwpq6bDGFSOEtt6fTVFWAV/karta-nature-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Nature (Free-Match beltéri)"
   },
   {
@@ -1767,6 +1999,8 @@
    "indoor_noise_db": "19/24/30/32/34/36/39/43",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/cs9kwpq6bDGFSOEtt6fTVFWAV/karta-nature-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/cs9kwpq6bDGFSOEtt6fTVFWAV/karta-nature-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Nature (Free-Match beltéri)"
   },
   {
@@ -1792,6 +2026,8 @@
    "indoor_noise_db": "19/22/26/30/34/36/38/41",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/bYJKYPXHaUcM1HDYsfYdq44oi/karta-supreme-cont-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/bYJKYPXHaUcM1HDYsfYdq44oi/karta-supreme-cont-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Supreme Continental 2 (Free-Match beltéri)"
   },
   {
@@ -1817,6 +2053,8 @@
    "indoor_noise_db": "19/23/29/32/35/37/39/43",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/bYJKYPXHaUcM1HDYsfYdq44oi/karta-supreme-cont-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/bYJKYPXHaUcM1HDYsfYdq44oi/karta-supreme-cont-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Supreme Continental 2 (Free-Match beltéri)"
   },
   {
@@ -1842,6 +2080,8 @@
    "indoor_noise_db": "31/32/35/37/39/41/43",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/bYJKYPXHaUcM1HDYsfYdq44oi/karta-supreme-cont-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/bYJKYPXHaUcM1HDYsfYdq44oi/karta-supreme-cont-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Supreme Continental 2 (Free-Match beltéri)"
   },
   {
@@ -1867,6 +2107,8 @@
    "indoor_noise_db": "27/33/36/38/40/41/44/48",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/bYJKYPXHaUcM1HDYsfYdq44oi/karta-supreme-cont-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/bYJKYPXHaUcM1HDYsfYdq44oi/karta-supreme-cont-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Supreme Continental 2 (Free-Match beltéri)"
   },
   {
@@ -1892,6 +2134,8 @@
    "indoor_noise_db": "23/26/29/32/34/36/39",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/exORwxo0CQ1ePRb5DcZgPhuqx/karta-konsole-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/exORwxo0CQ1ePRb5DcZgPhuqx/karta-konsole-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Konsole 2 (Free-Match beltéri)"
   },
   {
@@ -1917,6 +2161,8 @@
    "indoor_noise_db": "25/29/33/36/38/40/44",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/exORwxo0CQ1ePRb5DcZgPhuqx/karta-konsole-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/exORwxo0CQ1ePRb5DcZgPhuqx/karta-konsole-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Konsole 2 (Free-Match beltéri)"
   },
   {
@@ -1942,6 +2188,8 @@
    "indoor_noise_db": "32/37/40/42/45/47/49",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/exORwxo0CQ1ePRb5DcZgPhuqx/karta-konsole-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/exORwxo0CQ1ePRb5DcZgPhuqx/karta-konsole-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Konsole 2 (Free-Match beltéri)"
   },
   {
@@ -1967,6 +2215,8 @@
    "indoor_noise_db": "28/30/32/34/36/39/41",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/5FX2Cp5wnVfXxfEFuN7mUfBDR/karta-kasetonowe-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/5FX2Cp5wnVfXxfEFuN7mUfBDR/karta-kasetonowe-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Kazettás 2 (Free-Match beltéri)"
   },
   {
@@ -1992,6 +2242,8 @@
    "indoor_noise_db": "28/30/32/34/36/39/43",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/5FX2Cp5wnVfXxfEFuN7mUfBDR/karta-kasetonowe-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/5FX2Cp5wnVfXxfEFuN7mUfBDR/karta-kasetonowe-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Kazettás 2 (Free-Match beltéri)"
   },
   {
@@ -2017,6 +2269,8 @@
    "indoor_noise_db": "37/38/39/40/42/43/44",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/5FX2Cp5wnVfXxfEFuN7mUfBDR/karta-kasetonowe-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/5FX2Cp5wnVfXxfEFuN7mUfBDR/karta-kasetonowe-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Kazettás 2 (Free-Match beltéri)"
   },
   {
@@ -2042,6 +2296,8 @@
    "indoor_noise_db": "34/35/36/37/38/39/41",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fxlnh9ySSEMFKKFYhIeyJS6Av/karta-kanalowe-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fxlnh9ySSEMFKKFYhIeyJS6Av/karta-kanalowe-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Légcsatornás 2 (Free-Match beltéri)"
   },
   {
@@ -2067,6 +2323,8 @@
    "indoor_noise_db": "32/33/34/35/36/37/39",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fxlnh9ySSEMFKKFYhIeyJS6Av/karta-kanalowe-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fxlnh9ySSEMFKKFYhIeyJS6Av/karta-kanalowe-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Légcsatornás 2 (Free-Match beltéri)"
   },
   {
@@ -2092,6 +2350,8 @@
    "indoor_noise_db": "34/37/38/38/39/39/41",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fxlnh9ySSEMFKKFYhIeyJS6Av/karta-kanalowe-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fxlnh9ySSEMFKKFYhIeyJS6Av/karta-kanalowe-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Légcsatornás 2 (Free-Match beltéri)"
   },
   {
@@ -2117,6 +2377,8 @@
    "indoor_noise_db": "36/36/38/38/40/40/45",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fxlnh9ySSEMFKKFYhIeyJS6Av/karta-kanalowe-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fxlnh9ySSEMFKKFYhIeyJS6Av/karta-kanalowe-2-multi.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Légcsatornás 2 (Free-Match beltéri)"
   },
   {
@@ -2142,6 +2404,8 @@
    "indoor_noise_db": "29/33/35/36",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Kazettás 2 (kereskedelmi)"
   },
   {
@@ -2167,6 +2431,8 @@
    "indoor_noise_db": "35/39/41/43",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Kazettás 2 (kereskedelmi)"
   },
   {
@@ -2192,6 +2458,8 @@
    "indoor_noise_db": "34/36/38/39",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Kazettás 2 (kereskedelmi)"
   },
   {
@@ -2217,6 +2485,8 @@
    "indoor_noise_db": "38/42/46/47",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Kazettás 2 (kereskedelmi)"
   },
   {
@@ -2242,6 +2512,8 @@
    "indoor_noise_db": "38/39/41/43",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Kazettás 2 (kereskedelmi)"
   },
   {
@@ -2267,6 +2539,8 @@
    "indoor_noise_db": "41/45/48/50",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Kazettás 2 (kereskedelmi)"
   },
   {
@@ -2292,6 +2566,8 @@
    "indoor_noise_db": "44/48/50/52",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Kazettás 2 (kereskedelmi)"
   },
   {
@@ -2317,6 +2593,8 @@
    "indoor_noise_db": "30/32/33/35",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Légcsatornás 2 (kereskedelmi)"
   },
   {
@@ -2342,6 +2620,8 @@
    "indoor_noise_db": "31/33/35/36",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Légcsatornás 2 (kereskedelmi)"
   },
   {
@@ -2367,6 +2647,8 @@
    "indoor_noise_db": "31/33/35/37",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Légcsatornás 2 (kereskedelmi)"
   },
   {
@@ -2392,6 +2674,8 @@
    "indoor_noise_db": "37/39/41/43",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Légcsatornás 2 (kereskedelmi)"
   },
   {
@@ -2417,6 +2701,8 @@
    "indoor_noise_db": "36/37/38/39",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Légcsatornás 2 (kereskedelmi)"
   },
   {
@@ -2442,6 +2728,8 @@
    "indoor_noise_db": "38/40/42/43",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Légcsatornás 2 (kereskedelmi)"
   },
   {
@@ -2467,6 +2755,8 @@
    "indoor_noise_db": "40/42/44/46",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Légcsatornás 2 (kereskedelmi)"
   },
   {
@@ -2492,6 +2782,8 @@
    "indoor_noise_db": "28/31/34/35",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Padló/mennyezeti 2 (kereskedelmi)"
   },
   {
@@ -2517,6 +2809,8 @@
    "indoor_noise_db": "36/38/40/41",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Padló/mennyezeti 2 (kereskedelmi)"
   },
   {
@@ -2542,6 +2836,8 @@
    "indoor_noise_db": "35/37/39/41",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Padló/mennyezeti 2 (kereskedelmi)"
   },
   {
@@ -2567,6 +2863,8 @@
    "indoor_noise_db": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Padló/mennyezeti 2 (kereskedelmi)"
   },
   {
@@ -2592,6 +2890,8 @@
    "indoor_noise_db": "43/45/46/48",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Padló/mennyezeti 2 (kereskedelmi)"
   },
   {
@@ -2617,6 +2917,8 @@
    "indoor_noise_db": "43/45/48/51",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Padló/mennyezeti 2 (kereskedelmi)"
   },
   {
@@ -2642,6 +2944,8 @@
    "indoor_noise_db": "44/48/51/53",
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Padló/mennyezeti 2 (kereskedelmi)"
   },
   {
@@ -2667,6 +2971,8 @@
    "indoor_noise_db": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Légkezelő aggregát + AHU Kit (kereskedelmi)"
   },
   {
@@ -2692,6 +2998,8 @@
    "indoor_noise_db": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Légkezelő aggregát + AHU Kit (kereskedelmi)"
   },
   {
@@ -2717,6 +3025,8 @@
    "indoor_noise_db": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Légkezelő aggregát + AHU Kit (kereskedelmi)"
   },
   {
@@ -2742,6 +3052,8 @@
    "indoor_noise_db": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Légkezelő aggregát + AHU Kit (kereskedelmi)"
   },
   {
@@ -2767,6 +3079,8 @@
    "indoor_noise_db": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Légkezelő aggregát + AHU Kit (kereskedelmi)"
   },
   {
@@ -2792,6 +3106,8 @@
    "indoor_noise_db": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Légkezelő aggregát + AHU Kit (kereskedelmi)"
   },
   {
@@ -2817,6 +3133,8 @@
    "indoor_noise_db": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Légkezelő aggregát + AHU Kit (kereskedelmi)"
   },
   {
@@ -2843,6 +3161,8 @@
    "airflow_m3h": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/IS6MKc0crLLlAHkvvfjOqEtTY/broszura-ecopower-pro-r290-2026.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Ecopower PRO R290"
   },
   {
@@ -2869,6 +3189,8 @@
    "airflow_m3h": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/IS6MKc0crLLlAHkvvfjOqEtTY/broszura-ecopower-pro-r290-2026.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Ecopower PRO R290"
   },
   {
@@ -2895,6 +3217,8 @@
    "airflow_m3h": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/IS6MKc0crLLlAHkvvfjOqEtTY/broszura-ecopower-pro-r290-2026.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Ecopower PRO R290"
   },
   {
@@ -2921,6 +3245,8 @@
    "airflow_m3h": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/ElBkkBaOfgUIlGC7Xi1EiahIP/broszura-hyperpower-2026.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Hyperpower R290"
   },
   {
@@ -2947,6 +3273,8 @@
    "airflow_m3h": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/ElBkkBaOfgUIlGC7Xi1EiahIP/broszura-hyperpower-2026.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Hyperpower R290"
   },
   {
@@ -2973,6 +3301,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Ecopower R290"
   },
   {
@@ -2999,6 +3329,8 @@
    "airflow_m3h": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/JL8Jm8auLo6uYO9zDKQqocmRG/karta-katalogowa-28.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Ecopower R290"
   },
   {
@@ -3025,6 +3357,8 @@
    "airflow_m3h": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2022/11/G39viGii625ZBWwEZnl7QV4GU/instrukcja-uzytkownika-premium-evipower-inverter-pl.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Evipower Premium R32"
   },
   {
@@ -3051,6 +3385,8 @@
    "airflow_m3h": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2022/11/G39viGii625ZBWwEZnl7QV4GU/instrukcja-uzytkownika-premium-evipower-inverter-pl.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Evipower Premium R32"
   },
   {
@@ -3077,6 +3413,8 @@
    "airflow_m3h": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2022/11/G39viGii625ZBWwEZnl7QV4GU/instrukcja-uzytkownika-premium-evipower-inverter-pl.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Evipower Premium R32"
   },
   {
@@ -3103,6 +3441,8 @@
    "airflow_m3h": 200,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV K2"
   },
   {
@@ -3129,6 +3469,8 @@
    "airflow_m3h": 300,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV K2"
   },
   {
@@ -3155,6 +3497,8 @@
    "airflow_m3h": 400,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV K2"
   },
   {
@@ -3181,6 +3525,8 @@
    "airflow_m3h": 600,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV K2"
   },
   {
@@ -3207,6 +3553,8 @@
    "airflow_m3h": 800,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV K2"
   },
   {
@@ -3233,6 +3581,8 @@
    "airflow_m3h": 1000,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV K2"
   },
   {
@@ -3259,6 +3609,8 @@
    "airflow_m3h": 1300,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV K2"
   },
   {
@@ -3285,6 +3637,8 @@
    "airflow_m3h": 1500,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV (A)K4"
   },
   {
@@ -3311,6 +3665,8 @@
    "airflow_m3h": 1500,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV (A)K4"
   },
   {
@@ -3337,6 +3693,8 @@
    "airflow_m3h": 2000,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV (A)K4"
   },
   {
@@ -3363,6 +3721,8 @@
    "airflow_m3h": 2000,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV (A)K4"
   },
   {
@@ -3389,6 +3749,8 @@
    "airflow_m3h": 2500,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV (A)K4"
   },
   {
@@ -3415,6 +3777,8 @@
    "airflow_m3h": 2500,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV (A)K4"
   },
   {
@@ -3441,6 +3805,8 @@
    "airflow_m3h": 3000,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV (A)K4"
   },
   {
@@ -3467,6 +3833,8 @@
    "airflow_m3h": 3000,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV (A)K4"
   },
   {
@@ -3493,6 +3861,8 @@
    "airflow_m3h": 150,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/33z32W5jnSnTVq3VzWuPfh3Se/karta-rekuperatory-kdc2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV KDC2"
   },
   {
@@ -3519,6 +3889,8 @@
    "airflow_m3h": 250,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/33z32W5jnSnTVq3VzWuPfh3Se/karta-rekuperatory-kdc2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV KDC2"
   },
   {
@@ -3545,6 +3917,8 @@
    "airflow_m3h": 350,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/33z32W5jnSnTVq3VzWuPfh3Se/karta-rekuperatory-kdc2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV KDC2"
   },
   {
@@ -3571,6 +3945,8 @@
    "airflow_m3h": 500,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/33z32W5jnSnTVq3VzWuPfh3Se/karta-rekuperatory-kdc2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV KDC2"
   },
   {
@@ -3597,6 +3973,8 @@
    "airflow_m3h": 650,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/33z32W5jnSnTVq3VzWuPfh3Se/karta-rekuperatory-kdc2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV KDC2"
   },
   {
@@ -3623,6 +4001,8 @@
    "airflow_m3h": 800,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/33z32W5jnSnTVq3VzWuPfh3Se/karta-rekuperatory-kdc2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV KDC2"
   },
   {
@@ -3649,6 +4029,8 @@
    "airflow_m3h": 1000,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/33z32W5jnSnTVq3VzWuPfh3Se/karta-rekuperatory-kdc2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV KDC2"
   },
   {
@@ -3675,6 +4057,8 @@
    "airflow_m3h": 1500,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/33z32W5jnSnTVq3VzWuPfh3Se/karta-rekuperatory-kdc2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV KDC2"
   },
   {
@@ -3701,6 +4085,8 @@
    "airflow_m3h": 2000,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/33z32W5jnSnTVq3VzWuPfh3Se/karta-rekuperatory-kdc2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV KDC2"
   },
   {
@@ -3727,6 +4113,8 @@
    "airflow_m3h": 350,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV elektromos fűtő"
   },
   {
@@ -3753,6 +4141,8 @@
    "airflow_m3h": 650,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV elektromos fűtő"
   },
   {
@@ -3779,6 +4169,8 @@
    "airflow_m3h": 1000,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV elektromos fűtő"
   },
   {
@@ -3805,6 +4197,8 @@
    "airflow_m3h": 64,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/79gID17kT6RGnCdiMHwyPHS3v/karta-rekuperatory-scienne.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Fali hővisszanyerő"
   },
   {
@@ -3831,6 +4225,8 @@
    "airflow_m3h": 50,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/79gID17kT6RGnCdiMHwyPHS3v/karta-rekuperatory-scienne.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Fali hővisszanyerő"
   },
   {
@@ -3857,6 +4253,8 @@
    "airflow_m3h": 50,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/79gID17kT6RGnCdiMHwyPHS3v/karta-rekuperatory-scienne.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Fali hővisszanyerő"
   },
   {
@@ -3883,6 +4281,8 @@
    "airflow_m3h": 200,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/rebHPfkNgVqz4xPzWWysOfkyC/karta-oczyszczacz-andes.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Andes"
   },
   {
@@ -3909,6 +4309,8 @@
    "airflow_m3h": 492,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/4ddxAFS5Lva0W0vYxc1ybmIhr/karta-katalogowa-scienne.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Oldalfali fan-coil (2)K"
   },
   {
@@ -3935,6 +4337,8 @@
    "airflow_m3h": 585,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/4ddxAFS5Lva0W0vYxc1ybmIhr/karta-katalogowa-scienne.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Oldalfali fan-coil (2)K"
   },
   {
@@ -3961,6 +4365,8 @@
    "airflow_m3h": 825,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/4ddxAFS5Lva0W0vYxc1ybmIhr/karta-katalogowa-scienne.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Oldalfali fan-coil (2)K"
   },
   {
@@ -3987,6 +4393,8 @@
    "airflow_m3h": 862,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/4ddxAFS5Lva0W0vYxc1ybmIhr/karta-katalogowa-scienne.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Oldalfali fan-coil (2)K"
   },
   {
@@ -4013,6 +4421,8 @@
    "airflow_m3h": 979,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/4ddxAFS5Lva0W0vYxc1ybmIhr/karta-katalogowa-scienne.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Oldalfali fan-coil (2)K"
   },
   {
@@ -4039,6 +4449,8 @@
    "airflow_m3h": 510,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/OmSSugplfSkETrpUVnxlyYvzZ/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Kazettás fan-coil (2)K"
   },
   {
@@ -4065,6 +4477,8 @@
    "airflow_m3h": 680,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/OmSSugplfSkETrpUVnxlyYvzZ/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Kazettás fan-coil (2)K"
   },
   {
@@ -4091,6 +4505,8 @@
    "airflow_m3h": 1020,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/OmSSugplfSkETrpUVnxlyYvzZ/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Kazettás fan-coil (2)K"
   },
   {
@@ -4117,6 +4533,8 @@
    "airflow_m3h": 1360,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/OmSSugplfSkETrpUVnxlyYvzZ/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Kazettás fan-coil (2)K"
   },
   {
@@ -4143,6 +4561,8 @@
    "airflow_m3h": 1700,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/OmSSugplfSkETrpUVnxlyYvzZ/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Kazettás fan-coil (2)K"
   },
   {
@@ -4169,6 +4589,8 @@
    "airflow_m3h": 374,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/swifDQDcdyGQcYaZX5BnbSkHp/karta-katalogowa-kanalowe.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Légcsatornás fan-coil (2)K"
   },
   {
@@ -4195,6 +4617,8 @@
    "airflow_m3h": 550,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/swifDQDcdyGQcYaZX5BnbSkHp/karta-katalogowa-kanalowe.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Légcsatornás fan-coil (2)K"
   },
   {
@@ -4221,6 +4645,8 @@
    "airflow_m3h": 800,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/swifDQDcdyGQcYaZX5BnbSkHp/karta-katalogowa-kanalowe.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Légcsatornás fan-coil (2)K"
   },
   {
@@ -4247,6 +4673,8 @@
    "airflow_m3h": 1400,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/swifDQDcdyGQcYaZX5BnbSkHp/karta-katalogowa-kanalowe.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Légcsatornás fan-coil (2)K"
   },
   {
@@ -4273,6 +4701,8 @@
    "airflow_m3h": 255,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/oLvt06aoRqBj25n4AovRGOZU5/karta-katalogowa-przypodlogowe.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Padló fan-coil (2)K"
   },
   {
@@ -4299,6 +4729,8 @@
    "airflow_m3h": 400,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/oLvt06aoRqBj25n4AovRGOZU5/karta-katalogowa-przypodlogowe.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Padló fan-coil (2)K"
   },
   {
@@ -4325,6 +4757,8 @@
    "airflow_m3h": 595,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/oLvt06aoRqBj25n4AovRGOZU5/karta-katalogowa-przypodlogowe.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Padló fan-coil (2)K"
   },
   {
@@ -4351,6 +4785,8 @@
    "airflow_m3h": 790,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/oLvt06aoRqBj25n4AovRGOZU5/karta-katalogowa-przypodlogowe.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Padló fan-coil (2)K"
   },
   {
@@ -4377,6 +4813,8 @@
    "airflow_m3h": 1190,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/oLvt06aoRqBj25n4AovRGOZU5/karta-katalogowa-przypodlogowe.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Padló fan-coil (2)K"
   },
   {
@@ -4403,6 +4841,8 @@
    "airflow_m3h": 1360,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/oLvt06aoRqBj25n4AovRGOZU5/karta-katalogowa-przypodlogowe.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Padló fan-coil (2)K"
   },
   {
@@ -4429,6 +4869,8 @@
    "airflow_m3h": 510,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/05/EbhGqPpkxszgBHeKICQo12Aqy/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Kazettás fan-coil K2"
   },
   {
@@ -4455,6 +4897,8 @@
    "airflow_m3h": 680,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/05/EbhGqPpkxszgBHeKICQo12Aqy/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Kazettás fan-coil K2"
   },
   {
@@ -4481,6 +4925,8 @@
    "airflow_m3h": 850,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/05/EbhGqPpkxszgBHeKICQo12Aqy/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Kazettás fan-coil K2"
   },
   {
@@ -4507,6 +4953,8 @@
    "airflow_m3h": 1000,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/05/EbhGqPpkxszgBHeKICQo12Aqy/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Kazettás fan-coil K2"
   },
   {
@@ -4533,6 +4981,8 @@
    "airflow_m3h": 1400,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/05/EbhGqPpkxszgBHeKICQo12Aqy/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Kazettás fan-coil K2"
   },
   {
@@ -4559,6 +5009,8 @@
    "airflow_m3h": 1600,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/05/EbhGqPpkxszgBHeKICQo12Aqy/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Kazettás fan-coil K2"
   },
   {
@@ -4585,6 +5037,8 @@
    "airflow_m3h": 2000,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/05/EbhGqPpkxszgBHeKICQo12Aqy/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Kazettás fan-coil K2"
   },
   {
@@ -4611,6 +5065,8 @@
    "airflow_m3h": 2550,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/05/EbhGqPpkxszgBHeKICQo12Aqy/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Kazettás fan-coil K2"
   },
   {
@@ -4637,6 +5093,8 @@
    "airflow_m3h": 255,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2022/02/4VWWAH8GwDhp6NYleC3nrZtd8/karta-katalogowa.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Padló fan-coil K2"
   },
   {
@@ -4663,6 +5121,8 @@
    "airflow_m3h": 425,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2022/02/4VWWAH8GwDhp6NYleC3nrZtd8/karta-katalogowa.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Padló fan-coil K2"
   },
   {
@@ -4689,6 +5149,8 @@
    "airflow_m3h": 595,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2022/02/4VWWAH8GwDhp6NYleC3nrZtd8/karta-katalogowa.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Padló fan-coil K2"
   },
   {
@@ -4715,6 +5177,8 @@
    "airflow_m3h": 800,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2022/02/4VWWAH8GwDhp6NYleC3nrZtd8/karta-katalogowa.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Padló fan-coil K2"
   },
   {
@@ -4741,6 +5205,8 @@
    "airflow_m3h": 1150,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2022/02/4VWWAH8GwDhp6NYleC3nrZtd8/karta-katalogowa.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Padló fan-coil K2"
   },
   {
@@ -4767,6 +5233,8 @@
    "airflow_m3h": 1300,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2022/02/4VWWAH8GwDhp6NYleC3nrZtd8/karta-katalogowa.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Padló fan-coil K2"
   },
   {
@@ -4793,6 +5261,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Klíma vezérlés"
   },
   {
@@ -4819,6 +5289,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Távirányító"
   },
   {
@@ -4845,6 +5317,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Távirányító"
   },
   {
@@ -4871,6 +5345,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Távirányító"
   },
   {
@@ -4897,6 +5373,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Távirányító"
   },
   {
@@ -4923,6 +5401,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Távirányító"
   },
   {
@@ -4949,6 +5429,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Távirányító"
   },
   {
@@ -4975,6 +5457,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Távirányító"
   },
   {
@@ -5001,6 +5485,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Távirányító"
   },
   {
@@ -5027,6 +5513,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Vezetékes vezérlő"
   },
   {
@@ -5053,6 +5541,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Vezetékes vezérlő"
   },
   {
@@ -5079,6 +5569,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Vezetékes vezérlő"
   },
   {
@@ -5105,6 +5597,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Vezetékes vezérlő"
   },
   {
@@ -5131,6 +5625,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Vezetékes vezérlő"
   },
   {
@@ -5157,6 +5653,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Központi vezérlő"
   },
   {
@@ -5183,6 +5681,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV vezérlés"
   },
   {
@@ -5209,6 +5709,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV érintős vezérlő"
   },
   {
@@ -5235,6 +5737,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV érintős vezérlő"
   },
   {
@@ -5261,6 +5765,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV érzékelő"
   },
   {
@@ -5287,6 +5793,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV érzékelő"
   },
   {
@@ -5313,6 +5821,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV Wi-Fi modul"
   },
   {
@@ -5339,6 +5849,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "HRV Wi-Fi modul"
   },
   {
@@ -5365,6 +5877,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "IAQ levegőminőség-modul"
   },
   {
@@ -5391,6 +5905,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "On/Off vezérlőmodul"
   },
   {
@@ -5417,6 +5933,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "On/Off vezérlőmodul"
   },
   {
@@ -5443,6 +5961,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Modbus átjáró"
   },
   {
@@ -5469,6 +5989,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null,
    "family_hu": "Fresh Air Kit modul"
   },
   {
@@ -5495,6 +6017,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Hőszivattyú bővítő vezérlő"
   },
   {
@@ -5521,6 +6045,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Hidromodul All-in-One"
   },
   {
@@ -5547,6 +6073,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Hidromodul"
   },
   {
@@ -5573,6 +6101,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Hidromodul"
   },
   {
@@ -5599,6 +6129,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Hőszivattyú vezérlés"
   },
   {
@@ -5625,6 +6157,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Hőszivattyú Wi-Fi modul"
   },
   {
@@ -5651,6 +6185,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Fan-coil távirányító"
   },
   {
@@ -5677,6 +6213,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Fan-coil vezérlő"
   },
   {
@@ -5703,6 +6241,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Fan-coil központi vezérlő"
   },
   {
@@ -5729,6 +6269,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Fan-coil vezérlő"
   },
   {
@@ -5755,6 +6297,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Fan-coil távirányító"
   },
   {
@@ -5781,6 +6325,8 @@
    "airflow_m3h": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null,
    "family_hu": "Fan-coil vezérlő"
   }
  ]

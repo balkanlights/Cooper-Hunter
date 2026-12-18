@@ -16,7 +16,89 @@
    "sterowanie": 39
   },
   "families": 63,
-  "note": "Technical facts from manufacturer datasheets (karta PDFs) and price list. Missing values are null, not invented. Accordion contents on product pages were not fully accessible via text fetch; datasheet PDFs used as primary source."
+  "note": "Technical facts from manufacturer datasheets (karta PDFs) and price list. Missing values are null, not invented. Accordion contents on product pages were not fully accessible via text fetch; datasheet PDFs used as primary source.",
+  "hu_catalog_2026": {
+   "source_file": "Cooper-2026-katalogus.pdf (Lakossági légkondicionálók 2026, chklima.hu)",
+   "pages": 37,
+   "contains_prices": false,
+   "note": "A katalógus magyar lakossági kínálatot és műszaki adatokat tartalmaz, árakat nem. Ár csak a CH-Klíma saját nyilvános termékoldaláról került be.",
+   "matched_models": 71,
+   "priced_models": 3,
+   "price_source": "https://www.chklima.hu/CH-PARAPET/KONZOL",
+   "price_checked": "2026-12-18",
+   "catalog_base_codes": [
+    "CH-HRV030S",
+    "CH-S07FTXF2-NG",
+    "CH-S07FTXF6",
+    "CH-S09FTXAL2",
+    "CH-S09FTXAM",
+    "CH-S09FTXAM2S",
+    "CH-S09FTXAN",
+    "CH-S09FTXD2",
+    "CH-S09FTXF2-NG",
+    "CH-S09FTXF6",
+    "CH-S09FTXLA6",
+    "CH-S09FVX2-NG",
+    "CH-S12FTXAL2",
+    "CH-S12FTXAM",
+    "CH-S12FTXAM2S",
+    "CH-S12FTXAN",
+    "CH-S12FTXD2",
+    "CH-S12FTXF2-NG",
+    "CH-S12FTXF6",
+    "CH-S12FTXLA6",
+    "CH-S12FVX2-NG",
+    "CH-S18FTXAL2",
+    "CH-S18FTXAM",
+    "CH-S18FTXAM2S",
+    "CH-S18FTXAN",
+    "CH-S18FTXD2",
+    "CH-S18FTXF2-NG",
+    "CH-S18FTXF6",
+    "CH-S18FTXLA6",
+    "CH-S18FVX2-NG",
+    "CH-S24FTXAL2",
+    "CH-S24FTXAM",
+    "CH-S24FTXAM2S",
+    "CH-S24FTXAN",
+    "CH-S24FTXD2",
+    "CH-S24FTXF2-NG",
+    "CH-S24FTXF6",
+    "CH-S24FTXK2-NG",
+    "CH-S24FTXLA6",
+    "CHML-IC12RK2",
+    "CHML-IC18R2K",
+    "CHML-IC24RK2",
+    "CHML-ID09RK2",
+    "CHML-ID12RK2",
+    "CHML-ID18RK2",
+    "CHML-ID24RK2",
+    "CHML-IK09RK",
+    "CHML-IK12RK",
+    "CHML-IK18RK",
+    "CHML-U14RK2-NG",
+    "CHML-U18RK2-NG",
+    "CHML-U21RK3-NG",
+    "CHML-U24RK3-NG",
+    "CHML-U28RK4-NG",
+    "CHML-U36RK4-HW",
+    "CHML-U36RK4-NG",
+    "CHML-U42RK5-HW",
+    "CHML-U42RK5-NG"
+   ],
+   "catalog_only_not_on_site": [
+    "CH-S07FTXF2-NG",
+    "CH-S09FTXAM",
+    "CH-S12FTXAM",
+    "CH-S18FTXAM",
+    "CH-S24FTXAM",
+    "CH-S24FTXK2-NG",
+    "CHML-IC18R2K",
+    "CHML-IK09RK",
+    "CHML-IK12RK",
+    "CHML-IK18RK"
+   ]
+  }
  },
  "products": [
   {
@@ -42,7 +124,9 @@
    "indoor_noise_db": "19/22/23/26/31/34/37/38",
    "price_pln_net": 3790,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/aVEo7S79iWuJAmlW94ZYAQLBS/karta-nature.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/aVEo7S79iWuJAmlW94ZYAQLBS/karta-nature.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/aVEo7S79iWuJAmlW94ZYAQLBS/karta-nature.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S12FTXAN-BL/WP",
@@ -67,7 +151,9 @@
    "indoor_noise_db": "19/24/30/32/34/36/39/43",
    "price_pln_net": 4450,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/aVEo7S79iWuJAmlW94ZYAQLBS/karta-nature.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/aVEo7S79iWuJAmlW94ZYAQLBS/karta-nature.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/aVEo7S79iWuJAmlW94ZYAQLBS/karta-nature.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S18FTXAN-BL/WP",
@@ -92,7 +178,9 @@
    "indoor_noise_db": "23/26/29/34/37/40/42/45",
    "price_pln_net": 5490,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/aVEo7S79iWuJAmlW94ZYAQLBS/karta-nature.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/aVEo7S79iWuJAmlW94ZYAQLBS/karta-nature.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/aVEo7S79iWuJAmlW94ZYAQLBS/karta-nature.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S24FTXAN-BL/WP",
@@ -117,7 +205,9 @@
    "indoor_noise_db": "27/33/36/38/40/41/44/48",
    "price_pln_net": 6890,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/aVEo7S79iWuJAmlW94ZYAQLBS/karta-nature.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/aVEo7S79iWuJAmlW94ZYAQLBS/karta-nature.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/aVEo7S79iWuJAmlW94ZYAQLBS/karta-nature.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S09FTXAM2S-WP",
@@ -142,7 +232,9 @@
    "indoor_noise_db": "18/22/26/30/34/38/43",
    "price_pln_net": 5390,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/yiqJH9l5xS651QANSwELYix26/karta-supreme.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/yiqJH9l5xS651QANSwELYix26/karta-supreme.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/yiqJH9l5xS651QANSwELYix26/karta-supreme.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S12FTXAM2S-WP",
@@ -167,7 +259,9 @@
    "indoor_noise_db": "20/24/28/32/36/41/46",
    "price_pln_net": 5690,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/yiqJH9l5xS651QANSwELYix26/karta-supreme.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/yiqJH9l5xS651QANSwELYix26/karta-supreme.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/yiqJH9l5xS651QANSwELYix26/karta-supreme.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S18FTXAM2S-WP",
@@ -192,7 +286,9 @@
    "indoor_noise_db": "30/33/36/39/42/45/48",
    "price_pln_net": 7490,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/yiqJH9l5xS651QANSwELYix26/karta-supreme.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/yiqJH9l5xS651QANSwELYix26/karta-supreme.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/yiqJH9l5xS651QANSwELYix26/karta-supreme.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S24FTXAM2S-WP",
@@ -217,7 +313,9 @@
    "indoor_noise_db": "32/35/38/41/44/47/50",
    "price_pln_net": 8390,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/yiqJH9l5xS651QANSwELYix26/karta-supreme.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/yiqJH9l5xS651QANSwELYix26/karta-supreme.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/yiqJH9l5xS651QANSwELYix26/karta-supreme.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S07FTXF6",
@@ -242,7 +340,9 @@
    "indoor_noise_db": "39/36/34/33/29/25/22",
    "price_pln_net": 2300,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S09FTXF6",
@@ -267,7 +367,9 @@
    "indoor_noise_db": "38/36/34/32/28/25/21",
    "price_pln_net": 2450,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S12FTXF6",
@@ -292,7 +394,9 @@
    "indoor_noise_db": "41/37/35/33/30/26/24",
    "price_pln_net": 2750,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S18FTXF6",
@@ -317,7 +421,9 @@
    "indoor_noise_db": "47/45/43/41/35/30/28",
    "price_pln_net": 3890,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S24FTXF6",
@@ -342,7 +448,9 @@
    "indoor_noise_db": "50/46/44/42/40/36/32",
    "price_pln_net": 5690,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/M90LqvutHMzKOfMev8xs4X4zM/karta-vital-plus.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S09FTXQ2-NG",
@@ -367,7 +475,9 @@
    "indoor_noise_db": "25/32/36/39",
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpXbQok6cSiBkUOtu3MC028U2/karta-veritas-2.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpXbQok6cSiBkUOtu3MC028U2/karta-veritas-2.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpXbQok6cSiBkUOtu3MC028U2/karta-veritas-2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-S12FTXQ2-NG",
@@ -392,7 +502,9 @@
    "indoor_noise_db": "23/29/32/35/36/38/41",
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpXbQok6cSiBkUOtu3MC028U2/karta-veritas-2.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpXbQok6cSiBkUOtu3MC028U2/karta-veritas-2.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpXbQok6cSiBkUOtu3MC028U2/karta-veritas-2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-S18FTXQ2-NG",
@@ -417,7 +529,9 @@
    "indoor_noise_db": "34/38/42/44",
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpXbQok6cSiBkUOtu3MC028U2/karta-veritas-2.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpXbQok6cSiBkUOtu3MC028U2/karta-veritas-2.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpXbQok6cSiBkUOtu3MC028U2/karta-veritas-2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-S24FTXQ2-NG",
@@ -442,7 +556,9 @@
    "indoor_noise_db": "33/36/38/40/41/44/48",
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpXbQok6cSiBkUOtu3MC028U2/karta-veritas-2.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpXbQok6cSiBkUOtu3MC028U2/karta-veritas-2.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpXbQok6cSiBkUOtu3MC028U2/karta-veritas-2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-S09FTXLA2-NG",
@@ -467,7 +583,9 @@
    "indoor_noise_db": "20/22/24/26/28/32/37",
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/HV6AZuzik1oHzDYbmInWGqJ12/karta-arctic-2.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/HV6AZuzik1oHzDYbmInWGqJ12/karta-arctic-2.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/HV6AZuzik1oHzDYbmInWGqJ12/karta-arctic-2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-S12FTXLA2-NG",
@@ -492,7 +610,9 @@
    "indoor_noise_db": "21/23/24/26/29/33/38",
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/HV6AZuzik1oHzDYbmInWGqJ12/karta-arctic-2.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/HV6AZuzik1oHzDYbmInWGqJ12/karta-arctic-2.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/HV6AZuzik1oHzDYbmInWGqJ12/karta-arctic-2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-S18FTXLA2-NG",
@@ -517,7 +637,9 @@
    "indoor_noise_db": "24/27/31/34/38/41/45",
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/HV6AZuzik1oHzDYbmInWGqJ12/karta-arctic-2.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/HV6AZuzik1oHzDYbmInWGqJ12/karta-arctic-2.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/HV6AZuzik1oHzDYbmInWGqJ12/karta-arctic-2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-S24FTXLA2-NG",
@@ -542,7 +664,9 @@
    "indoor_noise_db": "27/29/35/37/39/42/47",
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/HV6AZuzik1oHzDYbmInWGqJ12/karta-arctic-2.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/HV6AZuzik1oHzDYbmInWGqJ12/karta-arctic-2.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/HV6AZuzik1oHzDYbmInWGqJ12/karta-arctic-2.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-S09FTXLA6",
@@ -567,7 +691,9 @@
    "indoor_noise_db": "39/36/34/31/26/24/22/21",
    "price_pln_net": 2850,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/TDEp7yLW7VNUMpwg0zRmeIrI4/karta-arctic-plus.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/TDEp7yLW7VNUMpwg0zRmeIrI4/karta-arctic-plus.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/TDEp7yLW7VNUMpwg0zRmeIrI4/karta-arctic-plus.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S12FTXLA6",
@@ -592,7 +718,9 @@
    "indoor_noise_db": "43/39/37/34/31/28/25",
    "price_pln_net": 3150,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/TDEp7yLW7VNUMpwg0zRmeIrI4/karta-arctic-plus.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/TDEp7yLW7VNUMpwg0zRmeIrI4/karta-arctic-plus.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/TDEp7yLW7VNUMpwg0zRmeIrI4/karta-arctic-plus.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S18FTXLA6",
@@ -617,7 +745,9 @@
    "indoor_noise_db": "47/45/43/41/35/30/28",
    "price_pln_net": 4850,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/TDEp7yLW7VNUMpwg0zRmeIrI4/karta-arctic-plus.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/TDEp7yLW7VNUMpwg0zRmeIrI4/karta-arctic-plus.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/TDEp7yLW7VNUMpwg0zRmeIrI4/karta-arctic-plus.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S24FTXLA6",
@@ -642,7 +772,9 @@
    "indoor_noise_db": "48/44/41/40/38/37/35/27",
    "price_pln_net": 6090,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/TDEp7yLW7VNUMpwg0zRmeIrI4/karta-arctic-plus.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/TDEp7yLW7VNUMpwg0zRmeIrI4/karta-arctic-plus.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/TDEp7yLW7VNUMpwg0zRmeIrI4/karta-arctic-plus.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S09FVX2-NG",
@@ -667,7 +799,13 @@
    "indoor_noise_db": "23/26/29/32/34/36/39",
    "price_pln_net": 4490,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/DyqmduHBk2aWgKLL1VKZEGlCw/karta-konsola-2.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/DyqmduHBk2aWgKLL1VKZEGlCw/karta-konsola-2.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/DyqmduHBk2aWgKLL1VKZEGlCw/karta-konsola-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": 429900,
+   "price_net_huf": 338504,
+   "price_currency": "HUF",
+   "price_source": "https://www.chklima.hu/CH-PARAPET/KONZOL",
+   "price_checked": "2026-12-18"
   },
   {
    "model": "CH-S12FVX2-NG",
@@ -692,7 +830,13 @@
    "indoor_noise_db": "25/29/33/36/38/40/44",
    "price_pln_net": 4690,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/DyqmduHBk2aWgKLL1VKZEGlCw/karta-konsola-2.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/DyqmduHBk2aWgKLL1VKZEGlCw/karta-konsola-2.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/DyqmduHBk2aWgKLL1VKZEGlCw/karta-konsola-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": 449900,
+   "price_net_huf": 354252,
+   "price_currency": "HUF",
+   "price_source": "https://www.chklima.hu/CH-PARAPET/KONZOL",
+   "price_checked": "2026-12-18"
   },
   {
    "model": "CH-S18FVX2-NG",
@@ -717,7 +861,13 @@
    "indoor_noise_db": "32/37/40/42/45/47/49",
    "price_pln_net": 6490,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/DyqmduHBk2aWgKLL1VKZEGlCw/karta-konsola-2.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/DyqmduHBk2aWgKLL1VKZEGlCw/karta-konsola-2.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/DyqmduHBk2aWgKLL1VKZEGlCw/karta-konsola-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": 559900,
+   "price_net_huf": 440866,
+   "price_currency": "HUF",
+   "price_source": "https://www.chklima.hu/CH-PARAPET/KONZOL",
+   "price_checked": "2026-12-18"
   },
   {
    "model": "CH-S09FTXA",
@@ -742,7 +892,9 @@
    "indoor_noise_db": "24/29/32/34/37/39",
    "price_pln_net": 2150,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/G2HdWKMQA966er9zHJikc1TTl/karta-veyron.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/G2HdWKMQA966er9zHJikc1TTl/karta-veyron.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/G2HdWKMQA966er9zHJikc1TTl/karta-veyron.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-S12FTXA",
@@ -767,7 +919,9 @@
    "indoor_noise_db": "24/30/32/34/37/39",
    "price_pln_net": 2250,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/G2HdWKMQA966er9zHJikc1TTl/karta-veyron.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/G2HdWKMQA966er9zHJikc1TTl/karta-veyron.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/G2HdWKMQA966er9zHJikc1TTl/karta-veyron.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-S18FTXA",
@@ -792,7 +946,9 @@
    "indoor_noise_db": "31/36/37/40/42/44",
    "price_pln_net": 3450,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/G2HdWKMQA966er9zHJikc1TTl/karta-veyron.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/G2HdWKMQA966er9zHJikc1TTl/karta-veyron.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/G2HdWKMQA966er9zHJikc1TTl/karta-veyron.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-S24FTXA",
@@ -817,7 +973,9 @@
    "indoor_noise_db": "32/35/38/40/42/45",
    "price_pln_net": 4550,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/G2HdWKMQA966er9zHJikc1TTl/karta-veyron.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/G2HdWKMQA966er9zHJikc1TTl/karta-veyron.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/G2HdWKMQA966er9zHJikc1TTl/karta-veyron.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-S09FTXD2-BL/SC/WP",
@@ -842,7 +1000,9 @@
    "indoor_noise_db": "25/27/29/31/34/36/38",
    "price_pln_net": 3290,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/zZC0ZueYbK5sv6yp0G0LDSeIJ/karta-daytona-2.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/zZC0ZueYbK5sv6yp0G0LDSeIJ/karta-daytona-2.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/zZC0ZueYbK5sv6yp0G0LDSeIJ/karta-daytona-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S12FTXD2-BL/SC/WP",
@@ -867,7 +1027,9 @@
    "indoor_noise_db": "25/27/29/32/35/38/42",
    "price_pln_net": 3490,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/zZC0ZueYbK5sv6yp0G0LDSeIJ/karta-daytona-2.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/zZC0ZueYbK5sv6yp0G0LDSeIJ/karta-daytona-2.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/zZC0ZueYbK5sv6yp0G0LDSeIJ/karta-daytona-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S18FTXD2-BL/SC/WP",
@@ -892,7 +1054,9 @@
    "indoor_noise_db": "30/34/36/38/41/43/44",
    "price_pln_net": 5290,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/zZC0ZueYbK5sv6yp0G0LDSeIJ/karta-daytona-2.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/zZC0ZueYbK5sv6yp0G0LDSeIJ/karta-daytona-2.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/zZC0ZueYbK5sv6yp0G0LDSeIJ/karta-daytona-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S24FTXD2-BL/SC/WP",
@@ -917,7 +1081,9 @@
    "indoor_noise_db": "33/36/38/40/41/44/48",
    "price_pln_net": 6290,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/zZC0ZueYbK5sv6yp0G0LDSeIJ/karta-daytona-2.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/zZC0ZueYbK5sv6yp0G0LDSeIJ/karta-daytona-2.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/zZC0ZueYbK5sv6yp0G0LDSeIJ/karta-daytona-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S09FTXAL2-SC/GD/FB/WP",
@@ -942,7 +1108,9 @@
    "indoor_noise_db": "19/22/26/30/34/36/38/41",
    "price_pln_net": 4290,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/02/AVGSkEnoWfu7Ik7kWGL9mzzOO/supreme-continental-2026.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/02/AVGSkEnoWfu7Ik7kWGL9mzzOO/supreme-continental-2026.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/02/AVGSkEnoWfu7Ik7kWGL9mzzOO/supreme-continental-2026.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S12FTXAL2-SC/GD/FB/WP",
@@ -967,7 +1135,9 @@
    "indoor_noise_db": "19/23/29/32/35/37/39/43",
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/02/AVGSkEnoWfu7Ik7kWGL9mzzOO/supreme-continental-2026.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/02/AVGSkEnoWfu7Ik7kWGL9mzzOO/supreme-continental-2026.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/02/AVGSkEnoWfu7Ik7kWGL9mzzOO/supreme-continental-2026.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S18FTXAL2-SC/GD/FB/WP",
@@ -992,7 +1162,9 @@
    "indoor_noise_db": "31/32/35/37/39/41/43",
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/02/AVGSkEnoWfu7Ik7kWGL9mzzOO/supreme-continental-2026.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/02/AVGSkEnoWfu7Ik7kWGL9mzzOO/supreme-continental-2026.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/02/AVGSkEnoWfu7Ik7kWGL9mzzOO/supreme-continental-2026.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S24FTXAL2-SC/GD/FB/WP",
@@ -1017,7 +1189,9 @@
    "indoor_noise_db": "27/33/36/38/40/41/44/48",
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/02/AVGSkEnoWfu7Ik7kWGL9mzzOO/supreme-continental-2026.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/02/AVGSkEnoWfu7Ik7kWGL9mzzOO/supreme-continental-2026.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/02/AVGSkEnoWfu7Ik7kWGL9mzzOO/supreme-continental-2026.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S09FTXF2-NG",
@@ -1042,7 +1216,9 @@
    "indoor_noise_db": "21/26/29/33/35/37/40",
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/GPTsbyDEB7bXetXDElGujNsOY/karta-vital-2.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/GPTsbyDEB7bXetXDElGujNsOY/karta-vital-2.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/GPTsbyDEB7bXetXDElGujNsOY/karta-vital-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S12FTXF2-NG",
@@ -1067,7 +1243,9 @@
    "indoor_noise_db": "24/26/30/33/35/37/41",
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/GPTsbyDEB7bXetXDElGujNsOY/karta-vital-2.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/GPTsbyDEB7bXetXDElGujNsOY/karta-vital-2.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/GPTsbyDEB7bXetXDElGujNsOY/karta-vital-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S18FTXF2-NG",
@@ -1092,7 +1270,9 @@
    "indoor_noise_db": "31/38/42/44",
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/GPTsbyDEB7bXetXDElGujNsOY/karta-vital-2.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/GPTsbyDEB7bXetXDElGujNsOY/karta-vital-2.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/GPTsbyDEB7bXetXDElGujNsOY/karta-vital-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S24FTXF2-NG",
@@ -1117,7 +1297,9 @@
    "indoor_noise_db": "30/37/45/48",
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/GPTsbyDEB7bXetXDElGujNsOY/karta-vital-2.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/05/GPTsbyDEB7bXetXDElGujNsOY/karta-vital-2.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/05/GPTsbyDEB7bXetXDElGujNsOY/karta-vital-2.pdf",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-M10L5B",
@@ -1142,7 +1324,9 @@
    "indoor_noise_db": "48/65",
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/07/IZRYKbwCJxjfkNXNbQwGkmJmW/karta-katalogowa.pdf",
-   "source_url": "https://cooperhunter.pl/storage/files/2026/07/IZRYKbwCJxjfkNXNbQwGkmJmW/karta-katalogowa.pdf"
+   "source_url": "https://cooperhunter.pl/storage/files/2026/07/IZRYKbwCJxjfkNXNbQwGkmJmW/karta-katalogowa.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CHML-U14RK2-NG",
@@ -1168,7 +1352,9 @@
    "price_pln_net": 4650,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
-   "notes": "Kültéri egység; csatlakoztatható beltéri egységek száma: 1-2; kültéri zajszint: 52 dB(A); EER/COP az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Kültéri egység; csatlakoztatható beltéri egységek száma: 1-2; kültéri zajszint: 52 dB(A); EER/COP az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CHML-U18RK2-NG",
@@ -1194,7 +1380,9 @@
    "price_pln_net": 5000,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
-   "notes": "Kültéri egység; csatlakoztatható beltéri egységek száma: 1-2; kültéri zajszint: 54 dB(A); EER/COP az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Kültéri egység; csatlakoztatható beltéri egységek száma: 1-2; kültéri zajszint: 54 dB(A); EER/COP az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CHML-U21RK3-NG",
@@ -1220,7 +1408,9 @@
    "price_pln_net": 6350,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
-   "notes": "Kültéri egység; csatlakoztatható beltéri egységek száma: 2-3; kültéri zajszint: 58 dB(A); EER/COP az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Kültéri egység; csatlakoztatható beltéri egységek száma: 2-3; kültéri zajszint: 58 dB(A); EER/COP az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CHML-U24RK3-NG",
@@ -1246,7 +1436,9 @@
    "price_pln_net": 6550,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
-   "notes": "Kültéri egység; csatlakoztatható beltéri egységek száma: 2-3; kültéri zajszint: 58 dB(A); EER/COP az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Kültéri egység; csatlakoztatható beltéri egységek száma: 2-3; kültéri zajszint: 58 dB(A); EER/COP az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CHML-U28RK4-NG",
@@ -1272,7 +1464,9 @@
    "price_pln_net": 7250,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
-   "notes": "Kültéri egység; csatlakoztatható beltéri egységek száma: 2-4; kültéri zajszint: 58 dB(A); EER/COP az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Kültéri egység; csatlakoztatható beltéri egységek száma: 2-4; kültéri zajszint: 58 dB(A); EER/COP az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CHML-U36RK4-NG",
@@ -1298,7 +1492,9 @@
    "price_pln_net": 10250,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
-   "notes": "Kültéri egység; csatlakoztatható beltéri egységek száma: 2-4; kültéri zajszint: 60 dB(A); EER/COP az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Kültéri egység; csatlakoztatható beltéri egységek száma: 2-4; kültéri zajszint: 60 dB(A); EER/COP az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CHML-U42RK5-NG",
@@ -1324,7 +1520,9 @@
    "price_pln_net": 10990,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/qpovdAjQXtCPM84g9o5BHNGko/karta-multi-agregaty.pdf",
-   "notes": "Kültéri egység; csatlakoztatható beltéri egységek száma: 2-5; kültéri zajszint: 60 dB(A); EER/COP az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Kültéri egység; csatlakoztatható beltéri egységek száma: 2-5; kültéri zajszint: 60 dB(A); EER/COP az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CHML-U36RK4-HW",
@@ -1350,7 +1548,9 @@
    "price_pln_net": 10400,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/2ANzKpsAtQr3oAeE1y7EjuzLw/karta-multi-water-heating.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/2ANzKpsAtQr3oAeE1y7EjuzLw/karta-multi-water-heating.pdf",
-   "notes": "Kültéri egység víztartály-csatlakozással; 29 kombináció, táblázat szerint 1-3 beltéri egység; HMV energiaosztály: A; HMV fűtés tartománya: -22~43 °C (árlista); kültéri zajszint: 56 dB(A); EER/COP nincs megadva; ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Kültéri egység víztartály-csatlakozással; 29 kombináció, táblázat szerint 1-3 beltéri egység; HMV energiaosztály: A; HMV fűtés tartománya: -22~43 °C (árlista); kültéri zajszint: 56 dB(A); EER/COP nincs megadva; ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CHML-U42RK5-HW",
@@ -1376,7 +1576,9 @@
    "price_pln_net": 10900,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/2ANzKpsAtQr3oAeE1y7EjuzLw/karta-multi-water-heating.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/2ANzKpsAtQr3oAeE1y7EjuzLw/karta-multi-water-heating.pdf",
-   "notes": "Kültéri egység víztartály-csatlakozással; 72 kombináció, táblázat szerint 1-4 beltéri egység; HMV energiaosztály: A; HMV fűtés tartománya: -22~43 °C (árlista); kültéri zajszint: 56 dB(A); EER/COP nincs megadva; ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Kültéri egység víztartály-csatlakozással; 72 kombináció, táblázat szerint 1-4 beltéri egység; HMV energiaosztály: A; HMV fűtés tartománya: -22~43 °C (árlista); kültéri zajszint: 56 dB(A); EER/COP nincs megadva; ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "WT200HW1.5ERK",
@@ -1402,7 +1604,9 @@
    "price_pln_net": 4500,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/2ANzKpsAtQr3oAeE1y7EjuzLw/karta-multi-water-heating.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/2ANzKpsAtQr3oAeE1y7EjuzLw/karta-multi-water-heating.pdf",
-   "notes": "185 l-es HMV-tartály; heating_kw = vízmelegítési teljesítmény; scop = SCOP DHW; energiaosztály HMV-re vonatkozik; 1,5 kW elektromos fűtőbetét; külön vezérlő XE71-45/GC1: 250 PLN nettó (árlista); ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "185 l-es HMV-tartály; heating_kw = vízmelegítési teljesítmény; scop = SCOP DHW; energiaosztály HMV-re vonatkozik; 1,5 kW elektromos fűtőbetét; külön vezérlő XE71-45/GC1: 250 PLN nettó (árlista); ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-S09FTXF2-NG(I)",
@@ -1428,7 +1632,9 @@
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/II4AcAal2XQlFPPOhVEeOgCSG/karta-vital-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/II4AcAal2XQlFPPOhVEeOgCSG/karta-vital-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. A 2026/2027 árlista Free-Match részében nem szerepel, ezért ár nincs megadva."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. A 2026/2027 árlista Free-Match részében nem szerepel, ezért ár nincs megadva.",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S12FTXF2-NG(I)",
@@ -1454,7 +1660,9 @@
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/II4AcAal2XQlFPPOhVEeOgCSG/karta-vital-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/II4AcAal2XQlFPPOhVEeOgCSG/karta-vital-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. A 2026/2027 árlista Free-Match részében nem szerepel, ezért ár nincs megadva."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. A 2026/2027 árlista Free-Match részében nem szerepel, ezért ár nincs megadva.",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S18FTXF2-NG(I)",
@@ -1480,7 +1688,9 @@
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/II4AcAal2XQlFPPOhVEeOgCSG/karta-vital-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/II4AcAal2XQlFPPOhVEeOgCSG/karta-vital-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. A 2026/2027 árlista Free-Match részében nem szerepel, ezért ár nincs megadva."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. A 2026/2027 árlista Free-Match részében nem szerepel, ezért ár nincs megadva.",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S24FTXF2-NG(I)",
@@ -1506,7 +1716,9 @@
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/II4AcAal2XQlFPPOhVEeOgCSG/karta-vital-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/II4AcAal2XQlFPPOhVEeOgCSG/karta-vital-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. A 2026/2027 árlista Free-Match részében nem szerepel, ezért ár nincs megadva."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. A 2026/2027 árlista Free-Match részében nem szerepel, ezért ár nincs megadva.",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S07FTXF6(I)",
@@ -1532,7 +1744,9 @@
    "price_pln_net": 890,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZTvY7X3fxsLNoLwmOVS0oh7PJ/karta-vital-plus-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZTvY7X3fxsLNoLwmOVS0oh7PJ/karta-vital-plus-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S09FTXF6(I)",
@@ -1558,7 +1772,9 @@
    "price_pln_net": 990,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZTvY7X3fxsLNoLwmOVS0oh7PJ/karta-vital-plus-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZTvY7X3fxsLNoLwmOVS0oh7PJ/karta-vital-plus-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S12FTXF6(I)",
@@ -1584,7 +1800,9 @@
    "price_pln_net": 1090,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZTvY7X3fxsLNoLwmOVS0oh7PJ/karta-vital-plus-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZTvY7X3fxsLNoLwmOVS0oh7PJ/karta-vital-plus-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S18FTXF6(I)",
@@ -1610,7 +1828,9 @@
    "price_pln_net": 1490,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZTvY7X3fxsLNoLwmOVS0oh7PJ/karta-vital-plus-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZTvY7X3fxsLNoLwmOVS0oh7PJ/karta-vital-plus-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S24FTXF6(I)",
@@ -1636,7 +1856,9 @@
    "price_pln_net": 1690,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZTvY7X3fxsLNoLwmOVS0oh7PJ/karta-vital-plus-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZTvY7X3fxsLNoLwmOVS0oh7PJ/karta-vital-plus-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S09FTXD2-BL/SC/WP(I)",
@@ -1662,7 +1884,9 @@
    "price_pln_net": 1490,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/xuFWtiRJSy4P4QeMx97TKIoMM/karta-daytona-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/xuFWtiRJSy4P4QeMx97TKIoMM/karta-daytona-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Árlistában CH-S..FTXD(2)-BL/SC/WP(I) jelöléssel szerepel. Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Árlistában CH-S..FTXD(2)-BL/SC/WP(I) jelöléssel szerepel. Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S12FTXD2-BL/SC/WP(I)",
@@ -1688,7 +1912,9 @@
    "price_pln_net": 1590,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/xuFWtiRJSy4P4QeMx97TKIoMM/karta-daytona-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/xuFWtiRJSy4P4QeMx97TKIoMM/karta-daytona-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Árlistában CH-S..FTXD(2)-BL/SC/WP(I) jelöléssel szerepel. Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Árlistában CH-S..FTXD(2)-BL/SC/WP(I) jelöléssel szerepel. Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S18FTXD2-BL/SC/WP(I)",
@@ -1714,7 +1940,9 @@
    "price_pln_net": 1850,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/xuFWtiRJSy4P4QeMx97TKIoMM/karta-daytona-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/xuFWtiRJSy4P4QeMx97TKIoMM/karta-daytona-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Árlistában CH-S..FTXD(2)-BL/SC/WP(I) jelöléssel szerepel. Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Árlistában CH-S..FTXD(2)-BL/SC/WP(I) jelöléssel szerepel. Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S24FTXD2-BL/SC/WP(I)",
@@ -1740,7 +1968,9 @@
    "price_pln_net": 2350,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/xuFWtiRJSy4P4QeMx97TKIoMM/karta-daytona-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/xuFWtiRJSy4P4QeMx97TKIoMM/karta-daytona-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Árlistában CH-S..FTXD(2)-BL/SC/WP(I) jelöléssel szerepel. Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Árlistában CH-S..FTXD(2)-BL/SC/WP(I) jelöléssel szerepel. Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S09FTXAN-WP(I)",
@@ -1766,7 +1996,9 @@
    "price_pln_net": 1650,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/cs9kwpq6bDGFSOEtt6fTVFWAV/karta-nature-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/cs9kwpq6bDGFSOEtt6fTVFWAV/karta-nature-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Csak WP változat az adatlapon/árlistában; CH-S12 gázcső: adatlapon 5/8\", árlistában 3/8\" (eltérés). Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Csak WP változat az adatlapon/árlistában; CH-S12 gázcső: adatlapon 5/8\", árlistában 3/8\" (eltérés). Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S12FTXAN-WP(I)",
@@ -1792,7 +2024,9 @@
    "price_pln_net": 1750,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/cs9kwpq6bDGFSOEtt6fTVFWAV/karta-nature-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/cs9kwpq6bDGFSOEtt6fTVFWAV/karta-nature-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Csak WP változat az adatlapon/árlistában; CH-S12 gázcső: adatlapon 5/8\", árlistában 3/8\" (eltérés). Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Csak WP változat az adatlapon/árlistában; CH-S12 gázcső: adatlapon 5/8\", árlistában 3/8\" (eltérés). Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S09FTXAL2-GD/FB/SC/WP(I)",
@@ -1818,7 +2052,9 @@
    "price_pln_net": 1750,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/bYJKYPXHaUcM1HDYsfYdq44oi/karta-supreme-cont-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/bYJKYPXHaUcM1HDYsfYdq44oi/karta-supreme-cont-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Árlistában CH-S..FTXAL(2)-SC/GD/FB/WP(I) jelöléssel szerepel. Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Árlistában CH-S..FTXAL(2)-SC/GD/FB/WP(I) jelöléssel szerepel. Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S12FTXAL2-GD/FB/SC/WP(I)",
@@ -1844,7 +2080,9 @@
    "price_pln_net": 1850,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/bYJKYPXHaUcM1HDYsfYdq44oi/karta-supreme-cont-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/bYJKYPXHaUcM1HDYsfYdq44oi/karta-supreme-cont-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Árlistában CH-S..FTXAL(2)-SC/GD/FB/WP(I) jelöléssel szerepel. Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Árlistában CH-S..FTXAL(2)-SC/GD/FB/WP(I) jelöléssel szerepel. Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S18FTXAL2-GD/FB/SC/WP(I)",
@@ -1870,7 +2108,9 @@
    "price_pln_net": 2050,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/bYJKYPXHaUcM1HDYsfYdq44oi/karta-supreme-cont-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/bYJKYPXHaUcM1HDYsfYdq44oi/karta-supreme-cont-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Árlistában CH-S..FTXAL(2)-SC/GD/FB/WP(I) jelöléssel szerepel. Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Árlistában CH-S..FTXAL(2)-SC/GD/FB/WP(I) jelöléssel szerepel. Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S24FTXAL2-GD/FB/SC/WP(I)",
@@ -1896,7 +2136,9 @@
    "price_pln_net": 2550,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/bYJKYPXHaUcM1HDYsfYdq44oi/karta-supreme-cont-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/bYJKYPXHaUcM1HDYsfYdq44oi/karta-supreme-cont-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Árlistában CH-S..FTXAL(2)-SC/GD/FB/WP(I) jelöléssel szerepel. Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Árlistában CH-S..FTXAL(2)-SC/GD/FB/WP(I) jelöléssel szerepel. Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S09FVX2-NG(I)",
@@ -1922,7 +2164,9 @@
    "price_pln_net": 1850,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/exORwxo0CQ1ePRb5DcZgPhuqx/karta-konsole-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/exORwxo0CQ1ePRb5DcZgPhuqx/karta-konsole-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S12FVX2-NG(I)",
@@ -1948,7 +2192,9 @@
    "price_pln_net": 1950,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/exORwxo0CQ1ePRb5DcZgPhuqx/karta-konsole-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/exORwxo0CQ1ePRb5DcZgPhuqx/karta-konsole-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-S18FVX2-NG(I)",
@@ -1974,7 +2220,9 @@
    "price_pln_net": 2190,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/exORwxo0CQ1ePRb5DcZgPhuqx/karta-konsole-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/exORwxo0CQ1ePRb5DcZgPhuqx/karta-konsole-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CHML-IC12RK2",
@@ -2000,7 +2248,9 @@
    "price_pln_net": 2650,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/5FX2Cp5wnVfXxfEFuN7mUfBDR/karta-kasetonowe-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/5FX2Cp5wnVfXxfEFuN7mUfBDR/karta-kasetonowe-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Wi-Fi az XE73-44/E vezetékes vezérlőbe épített modullal; panel: TF05/TF05/TF06. Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Wi-Fi az XE73-44/E vezetékes vezérlőbe épített modullal; panel: TF05/TF05/TF06. Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CHML-IC18RK2",
@@ -2026,7 +2276,9 @@
    "price_pln_net": 3050,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/5FX2Cp5wnVfXxfEFuN7mUfBDR/karta-kasetonowe-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/5FX2Cp5wnVfXxfEFuN7mUfBDR/karta-kasetonowe-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Wi-Fi az XE73-44/E vezetékes vezérlőbe épített modullal; panel: TF05/TF05/TF06. Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Wi-Fi az XE73-44/E vezetékes vezérlőbe épített modullal; panel: TF05/TF05/TF06. Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CHML-IC24RK2",
@@ -2052,7 +2304,9 @@
    "price_pln_net": 3650,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/5FX2Cp5wnVfXxfEFuN7mUfBDR/karta-kasetonowe-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/5FX2Cp5wnVfXxfEFuN7mUfBDR/karta-kasetonowe-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Wi-Fi az XE73-44/E vezetékes vezérlőbe épített modullal; panel: TF05/TF05/TF06. Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő. Wi-Fi az XE73-44/E vezetékes vezérlőbe épített modullal; panel: TF05/TF05/TF06. Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CHML-ID09RK2",
@@ -2078,7 +2332,9 @@
    "price_pln_net": 1990,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fxlnh9ySSEMFKKFYhIeyJS6Av/karta-kanalowe-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fxlnh9ySSEMFKKFYhIeyJS6Av/karta-kanalowe-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CHML-ID12RK2",
@@ -2104,7 +2360,9 @@
    "price_pln_net": 2050,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fxlnh9ySSEMFKKFYhIeyJS6Av/karta-kanalowe-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fxlnh9ySSEMFKKFYhIeyJS6Av/karta-kanalowe-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CHML-ID18RK2",
@@ -2130,7 +2388,9 @@
    "price_pln_net": 2490,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fxlnh9ySSEMFKKFYhIeyJS6Av/karta-kanalowe-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fxlnh9ySSEMFKKFYhIeyJS6Av/karta-kanalowe-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CHML-ID24RK2",
@@ -2156,7 +2416,9 @@
    "price_pln_net": 3100,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fxlnh9ySSEMFKKFYhIeyJS6Av/karta-kanalowe-2-multi.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fxlnh9ySSEMFKKFYhIeyJS6Av/karta-kanalowe-2-multi.pdf",
-   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN)."
+   "notes": "Beltéri egység (Free-Match); SEER/SCOP/EER/COP és energiaosztály rendszerfüggő, az adatlapon nincs megadva; indoor_noise_db hűtésben értendő.  Ár: 2026/2027 árlista (nettó PLN).",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "CH-IC035RK2 / CH-IU035RK2",
@@ -2182,7 +2444,9 @@
    "price_pln_net": 6500,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 48 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). Panel TF05 620x620x47.5 mm."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 48 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). Panel TF05 620x620x47.5 mm.",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IC050RK2 / CH-IU050RK2",
@@ -2208,7 +2472,9 @@
    "price_pln_net": 6700,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 52 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). Panel TF05 620x620x47.5 mm."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 52 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). Panel TF05 620x620x47.5 mm.",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IC071RK2 / CH-IU071RK2",
@@ -2234,7 +2500,9 @@
    "price_pln_net": 8500,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 55 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). Panel TF06 950x950x52 mm."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 55 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). Panel TF06 950x950x52 mm.",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IC085RK2 / CH-IU085RK2",
@@ -2260,7 +2528,9 @@
    "price_pln_net": 9650,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 57 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). Panel TF06 950x950x52 mm."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 57 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). Panel TF06 950x950x52 mm.",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IC100RK2 / CH-IU100RM2",
@@ -2286,7 +2556,9 @@
    "price_pln_net": 12890,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 57 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). Panel TF06 950x950x52 mm."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 57 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). Panel TF06 950x950x52 mm.",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IC140RK2 / CH-IU140RM2",
@@ -2312,7 +2584,9 @@
    "price_pln_net": 14750,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 59 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). Panel TF06 950x950x52 mm."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 59 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). Panel TF06 950x950x52 mm.",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IC160RK2 / CH-IU160RM2",
@@ -2338,7 +2612,9 @@
    "price_pln_net": 15950,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/h774fTcejdSuvSkVlDoo7R0Qi/karta-kasetonowe-2-lcac.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 60 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). Panel TF06 950x950x52 mm."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 60 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). Panel TF06 950x950x52 mm.",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IDS035PRK2 / CH-IU035RK2",
@@ -2364,7 +2640,9 @@
    "price_pln_net": 5950,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 48 dB(A); ár: 2026/2027 árlista (nettó PLN, szett)."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 48 dB(A); ár: 2026/2027 árlista (nettó PLN, szett).",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IDS050PRK2 / CH-IU050RK2",
@@ -2390,7 +2668,9 @@
    "price_pln_net": 6600,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 52 dB(A); ár: 2026/2027 árlista (nettó PLN, szett)."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 52 dB(A); ár: 2026/2027 árlista (nettó PLN, szett).",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IDS071PRK2 / CH-IU071RK2",
@@ -2416,7 +2696,9 @@
    "price_pln_net": 8000,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 55 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). Fűtési energiaosztály az adatlapon és árlistában is A."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 55 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). Fűtési energiaosztály az adatlapon és árlistában is A.",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IDS085PRK2 / CH-IU085RK2",
@@ -2442,7 +2724,9 @@
    "price_pln_net": 8980,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 57 dB(A); ár: 2026/2027 árlista (nettó PLN, szett)."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 57 dB(A); ár: 2026/2027 árlista (nettó PLN, szett).",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IDH100PRK2 / CH-IU100RM2",
@@ -2468,7 +2752,9 @@
    "price_pln_net": 13150,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 57 dB(A); ár: 2026/2027 árlista (nettó PLN, szett)."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 57 dB(A); ár: 2026/2027 árlista (nettó PLN, szett).",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IDH140PRK2 / CH-IU140RM2",
@@ -2494,7 +2780,9 @@
    "price_pln_net": 15000,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 59 dB(A); ár: 2026/2027 árlista (nettó PLN, szett)."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 59 dB(A); ár: 2026/2027 árlista (nettó PLN, szett).",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IDH160PRK2 / CH-IU160RM2",
@@ -2520,7 +2808,9 @@
    "price_pln_net": 16300,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/ZaeK5CRKmDLWZue3j4iE70YXQ/karta-kanalowe-2-lcac.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 60 dB(A); ár: 2026/2027 árlista (nettó PLN, szett)."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 60 dB(A); ár: 2026/2027 árlista (nettó PLN, szett).",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IF035RK2 / CH-IU035RK2",
@@ -2546,7 +2836,9 @@
    "price_pln_net": 6350,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 48 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). 2025-ös adatlap."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 48 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). 2025-ös adatlap.",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IF050RK2 / CH-IU050RK2",
@@ -2572,7 +2864,9 @@
    "price_pln_net": 6790,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 52 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). 2025-ös adatlap."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 52 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). 2025-ös adatlap.",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IF071RK2 / CH-IU071RK2",
@@ -2598,7 +2892,9 @@
    "price_pln_net": 8100,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 55 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). 2025-ös adatlap."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 55 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). 2025-ös adatlap.",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IF085RK2 / CH-IU085RK2",
@@ -2624,7 +2920,9 @@
    "price_pln_net": 9400,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 57 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). Csak az árlistában szerepel, a gyártói adatlapon nincs sora, ezért a többi műszaki adat null."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 57 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). Csak az árlistában szerepel, a gyártói adatlapon nincs sora, ezért a többi műszaki adat null.",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IF100RK2 / CH-IU100RM2",
@@ -2650,7 +2948,9 @@
    "price_pln_net": 12790,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 57 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). 2025-ös adatlap."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 57 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). 2025-ös adatlap.",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IF140RK2 / CH-IU140RM2",
@@ -2676,7 +2976,9 @@
    "price_pln_net": 14790,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 59 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). 2025-ös adatlap."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 59 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). 2025-ös adatlap.",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IF160RK2 / CH-IU160RM2",
@@ -2702,7 +3004,9 @@
    "price_pln_net": 16290,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2025/02/5VPkP8fAjqR7CBKA9D9qDdkdp/karta-katalogowa-podsufitowe2.pdf",
-   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 60 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). 2025-ös adatlap."
+   "notes": "Beltéri/kültéri szett; Wi-Fi a vezetékes vezérlőbe építve; kültéri zajszint: 60 dB(A); ár: 2026/2027 árlista (nettó PLN, szett). 2025-ös adatlap.",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IU035RK2 + AHU 105.2",
@@ -2728,7 +3032,9 @@
    "price_pln_net": 5650,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
-   "notes": "Kültéri egység + AHUKIT 105.2 légkezelő-kit (beltéri méret a kit mérete, szélesség x mélység x magasság); kit teljesítménytartománya 3,5-16,0 kW; vezetékes vezérlő XE7A-24/H; kültéri zajszint: 48 dB(A); SEER/SCOP/EER/COP/energiaosztály/Wi-Fi az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN, szett)."
+   "notes": "Kültéri egység + AHUKIT 105.2 légkezelő-kit (beltéri méret a kit mérete, szélesség x mélység x magasság); kit teljesítménytartománya 3,5-16,0 kW; vezetékes vezérlő XE7A-24/H; kültéri zajszint: 48 dB(A); SEER/SCOP/EER/COP/energiaosztály/Wi-Fi az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN, szett).",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IU050RK2 + AHU 105.2",
@@ -2754,7 +3060,9 @@
    "price_pln_net": 5750,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
-   "notes": "Kültéri egység + AHUKIT 105.2 légkezelő-kit (beltéri méret a kit mérete, szélesség x mélység x magasság); kit teljesítménytartománya 3,5-16,0 kW; vezetékes vezérlő XE7A-24/H; kültéri zajszint: 52 dB(A); SEER/SCOP/EER/COP/energiaosztály/Wi-Fi az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN, szett)."
+   "notes": "Kültéri egység + AHUKIT 105.2 légkezelő-kit (beltéri méret a kit mérete, szélesség x mélység x magasság); kit teljesítménytartománya 3,5-16,0 kW; vezetékes vezérlő XE7A-24/H; kültéri zajszint: 52 dB(A); SEER/SCOP/EER/COP/energiaosztály/Wi-Fi az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN, szett).",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IU071RK2 + AHU 105.2",
@@ -2780,7 +3088,9 @@
    "price_pln_net": 7350,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
-   "notes": "Kültéri egység + AHUKIT 105.2 légkezelő-kit (beltéri méret a kit mérete, szélesség x mélység x magasság); kit teljesítménytartománya 3,5-16,0 kW; vezetékes vezérlő XE7A-24/H; kültéri zajszint: 55 dB(A); SEER/SCOP/EER/COP/energiaosztály/Wi-Fi az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN, szett)."
+   "notes": "Kültéri egység + AHUKIT 105.2 légkezelő-kit (beltéri méret a kit mérete, szélesség x mélység x magasság); kit teljesítménytartománya 3,5-16,0 kW; vezetékes vezérlő XE7A-24/H; kültéri zajszint: 55 dB(A); SEER/SCOP/EER/COP/energiaosztály/Wi-Fi az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN, szett).",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IU085RK2 + AHU 105.2",
@@ -2806,7 +3116,9 @@
    "price_pln_net": 7750,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
-   "notes": "Kültéri egység + AHUKIT 105.2 légkezelő-kit (beltéri méret a kit mérete, szélesség x mélység x magasság); kit teljesítménytartománya 3,5-16,0 kW; vezetékes vezérlő XE7A-24/H; kültéri zajszint: 57 dB(A); SEER/SCOP/EER/COP/energiaosztály/Wi-Fi az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN, szett)."
+   "notes": "Kültéri egység + AHUKIT 105.2 légkezelő-kit (beltéri méret a kit mérete, szélesség x mélység x magasság); kit teljesítménytartománya 3,5-16,0 kW; vezetékes vezérlő XE7A-24/H; kültéri zajszint: 57 dB(A); SEER/SCOP/EER/COP/energiaosztály/Wi-Fi az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN, szett).",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IU100RM2 + AHU 105.2",
@@ -2832,7 +3144,9 @@
    "price_pln_net": 10990,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
-   "notes": "Kültéri egység + AHUKIT 105.2 légkezelő-kit (beltéri méret a kit mérete, szélesség x mélység x magasság); kit teljesítménytartománya 3,5-16,0 kW; vezetékes vezérlő XE7A-24/H; kültéri zajszint: 57 dB(A); SEER/SCOP/EER/COP/energiaosztály/Wi-Fi az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN, szett)."
+   "notes": "Kültéri egység + AHUKIT 105.2 légkezelő-kit (beltéri méret a kit mérete, szélesség x mélység x magasság); kit teljesítménytartománya 3,5-16,0 kW; vezetékes vezérlő XE7A-24/H; kültéri zajszint: 57 dB(A); SEER/SCOP/EER/COP/energiaosztály/Wi-Fi az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN, szett).",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IU140RM2 + AHU 105.2",
@@ -2858,7 +3172,9 @@
    "price_pln_net": 12750,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
-   "notes": "Kültéri egység + AHUKIT 105.2 légkezelő-kit (beltéri méret a kit mérete, szélesség x mélység x magasság); kit teljesítménytartománya 3,5-16,0 kW; vezetékes vezérlő XE7A-24/H; kültéri zajszint: 59 dB(A); SEER/SCOP/EER/COP/energiaosztály/Wi-Fi az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN, szett)."
+   "notes": "Kültéri egység + AHUKIT 105.2 légkezelő-kit (beltéri méret a kit mérete, szélesség x mélység x magasság); kit teljesítménytartománya 3,5-16,0 kW; vezetékes vezérlő XE7A-24/H; kültéri zajszint: 59 dB(A); SEER/SCOP/EER/COP/energiaosztály/Wi-Fi az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN, szett).",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-IU160RM2 + AHU 105.2",
@@ -2884,7 +3200,9 @@
    "price_pln_net": 13690,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/05/fzdu2GhAvB8W9HmrcUtzz7TJp/karta-ahu-lcac.pdf",
-   "notes": "Kültéri egység + AHUKIT 105.2 légkezelő-kit (beltéri méret a kit mérete, szélesség x mélység x magasság); kit teljesítménytartománya 3,5-16,0 kW; vezetékes vezérlő XE7A-24/H; kültéri zajszint: 60 dB(A); SEER/SCOP/EER/COP/energiaosztály/Wi-Fi az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN, szett)."
+   "notes": "Kültéri egység + AHUKIT 105.2 légkezelő-kit (beltéri méret a kit mérete, szélesség x mélység x magasság); kit teljesítménytartománya 3,5-16,0 kW; vezetékes vezérlő XE7A-24/H; kültéri zajszint: 60 dB(A); SEER/SCOP/EER/COP/energiaosztály/Wi-Fi az adatlapon nincs megadva; ár: 2026/2027 árlista (nettó PLN, szett).",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HP06UIMPZK-P",
@@ -2911,7 +3229,9 @@
    "price_pln_net": 15050,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/IS6MKc0crLLlAHkvvfjOqEtTY/broszura-ecopower-pro-r290-2026.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Monoblock; heating_kw=max A7/W35 range in datasheet; noise=sound pressure 1m outdoor unit; WiFi app/DTU 4G optional; datasheet also lists CH-HP12UIMPZK-P not in 2026/2027 price list; SCOP/SEER not in datasheet"
+   "notes": "Monoblock; heating_kw=max A7/W35 range in datasheet; noise=sound pressure 1m outdoor unit; WiFi app/DTU 4G optional; datasheet also lists CH-HP12UIMPZK-P not in 2026/2027 price list; SCOP/SEER not in datasheet",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HP12UIMPZM-P",
@@ -2938,7 +3258,9 @@
    "price_pln_net": 18800,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/IS6MKc0crLLlAHkvvfjOqEtTY/broszura-ecopower-pro-r290-2026.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Monoblock; heating_kw=max A7/W35 range in datasheet; noise=sound pressure 1m outdoor unit; WiFi app/DTU 4G optional; datasheet also lists CH-HP12UIMPZK-P not in 2026/2027 price list; SCOP/SEER not in datasheet"
+   "notes": "Monoblock; heating_kw=max A7/W35 range in datasheet; noise=sound pressure 1m outdoor unit; WiFi app/DTU 4G optional; datasheet also lists CH-HP12UIMPZK-P not in 2026/2027 price list; SCOP/SEER not in datasheet",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HP17UIMPZM-P",
@@ -2965,7 +3287,9 @@
    "price_pln_net": 23250,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/IS6MKc0crLLlAHkvvfjOqEtTY/broszura-ecopower-pro-r290-2026.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Monoblock; heating_kw=max A7/W35 range in datasheet; noise=sound pressure 1m outdoor unit; WiFi app/DTU 4G optional; datasheet also lists CH-HP12UIMPZK-P not in 2026/2027 price list; SCOP/SEER not in datasheet"
+   "notes": "Monoblock; heating_kw=max A7/W35 range in datasheet; noise=sound pressure 1m outdoor unit; WiFi app/DTU 4G optional; datasheet also lists CH-HP12UIMPZK-P not in 2026/2027 price list; SCOP/SEER not in datasheet",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HP15UIMPZM-H",
@@ -2992,7 +3316,9 @@
    "price_pln_net": 23600,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/ElBkkBaOfgUIlGC7Xi1EiahIP/broszura-hyperpower-2026.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Monoblock; heating_kw=max A7/W35; SCOP at 35C moderate climate (55C: 3.86/4.01 resp.); noise=sound pressure 1m outdoor; WiFi not stated (DTU 4G)"
+   "notes": "Monoblock; heating_kw=max A7/W35; SCOP at 35C moderate climate (55C: 3.86/4.01 resp.); noise=sound pressure 1m outdoor; WiFi not stated (DTU 4G)",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HP22UIMPZM-H",
@@ -3019,7 +3345,9 @@
    "price_pln_net": 31050,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/ElBkkBaOfgUIlGC7Xi1EiahIP/broszura-hyperpower-2026.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Monoblock; heating_kw=max A7/W35; SCOP at 35C moderate climate (55C: 3.86/4.01 resp.); noise=sound pressure 1m outdoor; WiFi not stated (DTU 4G)"
+   "notes": "Monoblock; heating_kw=max A7/W35; SCOP at 35C moderate climate (55C: 3.86/4.01 resp.); noise=sound pressure 1m outdoor; WiFi not stated (DTU 4G)",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HP22UIMPZM",
@@ -3046,7 +3374,9 @@
    "price_pln_net": 48700,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Price list ranges cooling 4.20-15.00 (A35/W7), heating 8.00-22.00 (A7/W35); price incl. standard controller; WiFi via optional CH NET module; dimensions/weight/noise/SCOP not found in PL datasheet search"
+   "notes": "Price list ranges cooling 4.20-15.00 (A35/W7), heating 8.00-22.00 (A7/W35); price incl. standard controller; WiFi via optional CH NET module; dimensions/weight/noise/SCOP not found in PL datasheet search",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HP28UIMPZM",
@@ -3073,7 +3403,9 @@
    "price_pln_net": 52000,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/JL8Jm8auLo6uYO9zDKQqocmRG/karta-katalogowa-28.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Cooling max 6.01-18.04 A35/W7, heating 7.61-27.94 A7/W35; noise=sound pressure 1m outdoor; price incl. standard controller; cooling operating range in price list footnote applies only to CH-HP22UIMPZM"
+   "notes": "Cooling max 6.01-18.04 A35/W7, heating 7.61-27.94 A7/W35; noise=sound pressure 1m outdoor; price incl. standard controller; cooling operating range in price list footnote applies only to CH-HP22UIMPZM",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HP08UIMPRK-P",
@@ -3100,7 +3432,9 @@
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2022/11/G39viGii625ZBWwEZnl7QV4GU/instrukcja-uzytkownika-premium-evipower-inverter-pl.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Not in 2026/2027 price list (was in earlier lists); max of ranges A35/W7 cooling, A7/W35 heating from manual; price/dimensions/weight/noise/SCOP not extracted from PL source"
+   "notes": "Not in 2026/2027 price list (was in earlier lists); max of ranges A35/W7 cooling, A7/W35 heating from manual; price/dimensions/weight/noise/SCOP not extracted from PL source",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HP12UIMPRM-P",
@@ -3127,7 +3461,9 @@
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2022/11/G39viGii625ZBWwEZnl7QV4GU/instrukcja-uzytkownika-premium-evipower-inverter-pl.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Not in 2026/2027 price list (was in earlier lists); max of ranges A35/W7 cooling, A7/W35 heating from manual; price/dimensions/weight/noise/SCOP not extracted from PL source"
+   "notes": "Not in 2026/2027 price list (was in earlier lists); max of ranges A35/W7 cooling, A7/W35 heating from manual; price/dimensions/weight/noise/SCOP not extracted from PL source",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HP23UIMPRM-P",
@@ -3154,7 +3490,9 @@
    "price_pln_net": null,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2022/11/G39viGii625ZBWwEZnl7QV4GU/instrukcja-uzytkownika-premium-evipower-inverter-pl.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Not in 2026/2027 price list (was in earlier lists); max of ranges A35/W7 cooling, A7/W35 heating from manual; price/dimensions/weight/noise/SCOP not extracted from PL source"
+   "notes": "Not in 2026/2027 price list (was in earlier lists); max of ranges A35/W7 cooling, A7/W35 heating from manual; price/dimensions/weight/noise/SCOP not extracted from PL source",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV2K2",
@@ -3181,7 +3519,9 @@
    "price_pln_net": 4890,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "WiFi module optional; dimensions/weight from K2 catalogue table (older K2/K3 card via search); G3 filter"
+   "notes": "WiFi module optional; dimensions/weight from K2 catalogue table (older K2/K3 card via search); G3 filter",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV3K2",
@@ -3208,7 +3548,9 @@
    "price_pln_net": 4990,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "WiFi module optional; dimensions/weight from K2 catalogue table (older K2/K3 card via search); G3 filter"
+   "notes": "WiFi module optional; dimensions/weight from K2 catalogue table (older K2/K3 card via search); G3 filter",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV4K2",
@@ -3235,7 +3577,9 @@
    "price_pln_net": 5890,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "WiFi module optional; dimensions/weight from K2 catalogue table (older K2/K3 card via search); G3 filter"
+   "notes": "WiFi module optional; dimensions/weight from K2 catalogue table (older K2/K3 card via search); G3 filter",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV6K2",
@@ -3262,7 +3606,9 @@
    "price_pln_net": 7390,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "WiFi module optional; dimensions/weight from K2 catalogue table (older K2/K3 card via search); G3 filter"
+   "notes": "WiFi module optional; dimensions/weight from K2 catalogue table (older K2/K3 card via search); G3 filter",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV8K2",
@@ -3289,7 +3635,9 @@
    "price_pln_net": 8790,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "WiFi module optional; dimensions/weight from K2 catalogue table (older K2/K3 card via search); G3 filter"
+   "notes": "WiFi module optional; dimensions/weight from K2 catalogue table (older K2/K3 card via search); G3 filter",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV10K2",
@@ -3316,7 +3664,9 @@
    "price_pln_net": 9690,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "WiFi module optional; dimensions/weight from K2 catalogue table (older K2/K3 card via search); G3 filter"
+   "notes": "WiFi module optional; dimensions/weight from K2 catalogue table (older K2/K3 card via search); G3 filter",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV13K2",
@@ -3343,7 +3693,9 @@
    "price_pln_net": 9990,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "WiFi module optional; dimensions/weight from K2 catalogue table (older K2/K3 card via search); G3 filter"
+   "notes": "WiFi module optional; dimensions/weight from K2 catalogue table (older K2/K3 card via search); G3 filter",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV15K4",
@@ -3370,7 +3722,9 @@
    "price_pln_net": 13890,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "cellulose exchanger; WiFi module optional; noise=low speed L/M/H in datasheet, price list value used; G3 filter"
+   "notes": "cellulose exchanger; WiFi module optional; noise=low speed L/M/H in datasheet, price list value used; G3 filter",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV15AK4",
@@ -3397,7 +3751,9 @@
    "price_pln_net": 14190,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "aluminium exchanger; WiFi module optional; noise=low speed L/M/H in datasheet, price list value used; G3 filter"
+   "notes": "aluminium exchanger; WiFi module optional; noise=low speed L/M/H in datasheet, price list value used; G3 filter",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV20K4",
@@ -3424,7 +3780,9 @@
    "price_pln_net": 14890,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "cellulose exchanger; WiFi module optional; noise=low speed L/M/H in datasheet, price list value used; G3 filter"
+   "notes": "cellulose exchanger; WiFi module optional; noise=low speed L/M/H in datasheet, price list value used; G3 filter",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV20AK4",
@@ -3451,7 +3809,9 @@
    "price_pln_net": 14990,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "aluminium exchanger; WiFi module optional; noise=low speed L/M/H in datasheet, price list value used; G3 filter"
+   "notes": "aluminium exchanger; WiFi module optional; noise=low speed L/M/H in datasheet, price list value used; G3 filter",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV25K4",
@@ -3478,7 +3838,9 @@
    "price_pln_net": 18590,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "cellulose exchanger; WiFi module optional; noise=low speed L/M/H in datasheet, price list value used; G3 filter"
+   "notes": "cellulose exchanger; WiFi module optional; noise=low speed L/M/H in datasheet, price list value used; G3 filter",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV25AK4",
@@ -3505,7 +3867,9 @@
    "price_pln_net": 19990,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "aluminium exchanger; WiFi module optional; noise=low speed L/M/H in datasheet, price list value used; G3 filter"
+   "notes": "aluminium exchanger; WiFi module optional; noise=low speed L/M/H in datasheet, price list value used; G3 filter",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV30K4",
@@ -3532,7 +3896,9 @@
    "price_pln_net": 19990,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "cellulose exchanger; WiFi module optional; noise=low speed L/M/H in datasheet, price list value used; G3 filter"
+   "notes": "cellulose exchanger; WiFi module optional; noise=low speed L/M/H in datasheet, price list value used; G3 filter",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV30AK4",
@@ -3559,7 +3925,9 @@
    "price_pln_net": 21990,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/02/jvMvLIMTvYf8R9Ii0dczVUoCT/karta-katalogowa-ak4.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "aluminium exchanger; WiFi module optional; noise=low speed L/M/H in datasheet, price list value used; G3 filter"
+   "notes": "aluminium exchanger; WiFi module optional; noise=low speed L/M/H in datasheet, price list value used; G3 filter",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV1.5KDC2",
@@ -3586,7 +3954,9 @@
    "price_pln_net": 6500,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/33z32W5jnSnTVq3VzWuPfh3Se/karta-rekuperatory-kdc2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Cross-flow enthalpic exchanger, DC inverter, 10 speeds, auto bypass; WiFi optional; leaflet: https://cooperhunter.pl/storage/files/2025/10/FlVa1wR2w5W9jzA8ZeTMOu7oN/ulotka-nowe-rekuperatory-hrv-pl.pdf"
+   "notes": "Cross-flow enthalpic exchanger, DC inverter, 10 speeds, auto bypass; WiFi optional; leaflet: https://cooperhunter.pl/storage/files/2025/10/FlVa1wR2w5W9jzA8ZeTMOu7oN/ulotka-nowe-rekuperatory-hrv-pl.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV2.5KDC2",
@@ -3613,7 +3983,9 @@
    "price_pln_net": 6950,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/33z32W5jnSnTVq3VzWuPfh3Se/karta-rekuperatory-kdc2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Cross-flow enthalpic exchanger, DC inverter, 10 speeds, auto bypass; WiFi optional; leaflet: https://cooperhunter.pl/storage/files/2025/10/FlVa1wR2w5W9jzA8ZeTMOu7oN/ulotka-nowe-rekuperatory-hrv-pl.pdf"
+   "notes": "Cross-flow enthalpic exchanger, DC inverter, 10 speeds, auto bypass; WiFi optional; leaflet: https://cooperhunter.pl/storage/files/2025/10/FlVa1wR2w5W9jzA8ZeTMOu7oN/ulotka-nowe-rekuperatory-hrv-pl.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV3.5KDC2",
@@ -3640,7 +4012,9 @@
    "price_pln_net": 7500,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/33z32W5jnSnTVq3VzWuPfh3Se/karta-rekuperatory-kdc2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Cross-flow enthalpic exchanger, DC inverter, 10 speeds, auto bypass; WiFi optional; leaflet: https://cooperhunter.pl/storage/files/2025/10/FlVa1wR2w5W9jzA8ZeTMOu7oN/ulotka-nowe-rekuperatory-hrv-pl.pdf"
+   "notes": "Cross-flow enthalpic exchanger, DC inverter, 10 speeds, auto bypass; WiFi optional; leaflet: https://cooperhunter.pl/storage/files/2025/10/FlVa1wR2w5W9jzA8ZeTMOu7oN/ulotka-nowe-rekuperatory-hrv-pl.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV5KDC2",
@@ -3667,7 +4041,9 @@
    "price_pln_net": 9190,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/33z32W5jnSnTVq3VzWuPfh3Se/karta-rekuperatory-kdc2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Cross-flow enthalpic exchanger, DC inverter, 10 speeds, auto bypass; WiFi optional; leaflet: https://cooperhunter.pl/storage/files/2025/10/FlVa1wR2w5W9jzA8ZeTMOu7oN/ulotka-nowe-rekuperatory-hrv-pl.pdf"
+   "notes": "Cross-flow enthalpic exchanger, DC inverter, 10 speeds, auto bypass; WiFi optional; leaflet: https://cooperhunter.pl/storage/files/2025/10/FlVa1wR2w5W9jzA8ZeTMOu7oN/ulotka-nowe-rekuperatory-hrv-pl.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV6.5KDC2",
@@ -3694,7 +4070,9 @@
    "price_pln_net": 10290,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/33z32W5jnSnTVq3VzWuPfh3Se/karta-rekuperatory-kdc2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Cross-flow enthalpic exchanger, DC inverter, 10 speeds, auto bypass; WiFi optional; leaflet: https://cooperhunter.pl/storage/files/2025/10/FlVa1wR2w5W9jzA8ZeTMOu7oN/ulotka-nowe-rekuperatory-hrv-pl.pdf"
+   "notes": "Cross-flow enthalpic exchanger, DC inverter, 10 speeds, auto bypass; WiFi optional; leaflet: https://cooperhunter.pl/storage/files/2025/10/FlVa1wR2w5W9jzA8ZeTMOu7oN/ulotka-nowe-rekuperatory-hrv-pl.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV8KDC2",
@@ -3721,7 +4099,9 @@
    "price_pln_net": 11490,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/33z32W5jnSnTVq3VzWuPfh3Se/karta-rekuperatory-kdc2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Cross-flow enthalpic exchanger, DC inverter, 10 speeds, auto bypass; WiFi optional; leaflet: https://cooperhunter.pl/storage/files/2025/10/FlVa1wR2w5W9jzA8ZeTMOu7oN/ulotka-nowe-rekuperatory-hrv-pl.pdf"
+   "notes": "Cross-flow enthalpic exchanger, DC inverter, 10 speeds, auto bypass; WiFi optional; leaflet: https://cooperhunter.pl/storage/files/2025/10/FlVa1wR2w5W9jzA8ZeTMOu7oN/ulotka-nowe-rekuperatory-hrv-pl.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV10KDC2",
@@ -3748,7 +4128,9 @@
    "price_pln_net": 12690,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/33z32W5jnSnTVq3VzWuPfh3Se/karta-rekuperatory-kdc2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Cross-flow enthalpic exchanger, DC inverter, 10 speeds, auto bypass; WiFi optional; leaflet: https://cooperhunter.pl/storage/files/2025/10/FlVa1wR2w5W9jzA8ZeTMOu7oN/ulotka-nowe-rekuperatory-hrv-pl.pdf"
+   "notes": "Cross-flow enthalpic exchanger, DC inverter, 10 speeds, auto bypass; WiFi optional; leaflet: https://cooperhunter.pl/storage/files/2025/10/FlVa1wR2w5W9jzA8ZeTMOu7oN/ulotka-nowe-rekuperatory-hrv-pl.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV15KDC2",
@@ -3775,7 +4157,9 @@
    "price_pln_net": 22990,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/33z32W5jnSnTVq3VzWuPfh3Se/karta-rekuperatory-kdc2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Cross-flow enthalpic exchanger, DC inverter, 10 speeds, auto bypass; WiFi optional; leaflet: https://cooperhunter.pl/storage/files/2025/10/FlVa1wR2w5W9jzA8ZeTMOu7oN/ulotka-nowe-rekuperatory-hrv-pl.pdf"
+   "notes": "Cross-flow enthalpic exchanger, DC inverter, 10 speeds, auto bypass; WiFi optional; leaflet: https://cooperhunter.pl/storage/files/2025/10/FlVa1wR2w5W9jzA8ZeTMOu7oN/ulotka-nowe-rekuperatory-hrv-pl.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV20KDC2",
@@ -3802,7 +4186,9 @@
    "price_pln_net": 25600,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/33z32W5jnSnTVq3VzWuPfh3Se/karta-rekuperatory-kdc2.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Cross-flow enthalpic exchanger, DC inverter, 10 speeds, auto bypass; WiFi optional; leaflet: https://cooperhunter.pl/storage/files/2025/10/FlVa1wR2w5W9jzA8ZeTMOu7oN/ulotka-nowe-rekuperatory-hrv-pl.pdf"
+   "notes": "Cross-flow enthalpic exchanger, DC inverter, 10 speeds, auto bypass; WiFi optional; leaflet: https://cooperhunter.pl/storage/files/2025/10/FlVa1wR2w5W9jzA8ZeTMOu7oN/ulotka-nowe-rekuperatory-hrv-pl.pdf",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-EC35",
@@ -3829,7 +4215,9 @@
    "price_pln_net": 1150,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Electric duct heater for HRV; airflow/heating are max of ranges in price list"
+   "notes": "Electric duct heater for HRV; airflow/heating are max of ranges in price list",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-EC65",
@@ -3856,7 +4244,9 @@
    "price_pln_net": 1450,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Electric duct heater for HRV; airflow/heating are max of ranges in price list"
+   "notes": "Electric duct heater for HRV; airflow/heating are max of ranges in price list",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-EC100",
@@ -3883,7 +4273,9 @@
    "price_pln_net": 1500,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Electric duct heater for HRV; airflow/heating are max of ranges in price list"
+   "notes": "Electric duct heater for HRV; airflow/heating are max of ranges in price list",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV070K WF",
@@ -3910,7 +4302,9 @@
    "price_pln_net": 1750,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/79gID17kT6RGnCdiMHwyPHS3v/karta-rekuperatory-scienne.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Airflow 26/55/64, noise 12/28/32 dB(A) 3m, recovery up to 97%, panel dimensions, white"
+   "notes": "Airflow 26/55/64, noise 12/28/32 dB(A) 3m, recovery up to 97%, panel dimensions, white",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV070K2 CWF",
@@ -3937,7 +4331,9 @@
    "price_pln_net": 2050,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/79gID17kT6RGnCdiMHwyPHS3v/karta-rekuperatory-scienne.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "CO2 sensor, white; airflow 20/40/50 (boost 60), recovery up to 97%, panel dimensions; datasheet noise 32.7, price list 33"
+   "notes": "CO2 sensor, white; airflow 20/40/50 (boost 60), recovery up to 97%, panel dimensions; datasheet noise 32.7, price list 33",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV070K2 HWFB",
@@ -3964,7 +4360,9 @@
    "price_pln_net": 2050,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/79gID17kT6RGnCdiMHwyPHS3v/karta-rekuperatory-scienne.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "humidity sensor, black; airflow 20/40/50 (boost 60), recovery up to 97%, panel dimensions; datasheet noise 32.7, price list 33"
+   "notes": "humidity sensor, black; airflow 20/40/50 (boost 60), recovery up to 97%, panel dimensions; datasheet noise 32.7, price list 33",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-P23W5i",
@@ -3991,7 +4389,9 @@
    "price_pln_net": 500,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/rebHPfkNgVqz4xPzWWysOfkyC/karta-oczyszczacz-andes.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Room 20-30 m2, airflow 200+-10%, noise 26.3-50.4 dB(A), HEPA13 5-layer + ionizer, 50W; Tien-shan not in 2026/2027 price list and no PL datasheet found in search"
+   "notes": "Room 20-30 m2, airflow 200+-10%, noise 26.3-50.4 dB(A), HEPA13 5-layer + ionizer, 50W; Tien-shan not in 2026/2027 price list and no PL datasheet found in search",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FW27(2)K",
@@ -4018,7 +4418,9 @@
    "price_pln_net": 2600,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/4ddxAFS5Lva0W0vYxc1ybmIhr/karta-katalogowa-scienne.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list"
+   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FW29(2)K",
@@ -4045,7 +4447,9 @@
    "price_pln_net": 2700,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/4ddxAFS5Lva0W0vYxc1ybmIhr/karta-katalogowa-scienne.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list"
+   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FW38(2)K",
@@ -4072,7 +4476,9 @@
    "price_pln_net": 2900,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/4ddxAFS5Lva0W0vYxc1ybmIhr/karta-katalogowa-scienne.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list"
+   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FW45(2)K",
@@ -4099,7 +4505,9 @@
    "price_pln_net": 3100,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/4ddxAFS5Lva0W0vYxc1ybmIhr/karta-katalogowa-scienne.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list"
+   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FW49(2)K",
@@ -4126,7 +4534,9 @@
    "price_pln_net": 3150,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/4ddxAFS5Lva0W0vYxc1ybmIhr/karta-katalogowa-scienne.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list"
+   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FC030(2)K",
@@ -4153,7 +4563,9 @@
    "price_pln_net": 2300,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/OmSSugplfSkETrpUVnxlyYvzZ/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe cassette, unit dimensions/weight excl. panel; max speed values; product page accordion spec table accessible in text fetch but unit dimensions/weight rows missing there, taken from PDF datasheet"
+   "notes": "2-pipe cassette, unit dimensions/weight excl. panel; max speed values; product page accordion spec table accessible in text fetch but unit dimensions/weight rows missing there, taken from PDF datasheet",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FC038(2)K",
@@ -4180,7 +4592,9 @@
    "price_pln_net": 2400,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/OmSSugplfSkETrpUVnxlyYvzZ/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe cassette, unit dimensions/weight excl. panel; max speed values; product page accordion spec table accessible in text fetch but unit dimensions/weight rows missing there, taken from PDF datasheet"
+   "notes": "2-pipe cassette, unit dimensions/weight excl. panel; max speed values; product page accordion spec table accessible in text fetch but unit dimensions/weight rows missing there, taken from PDF datasheet",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FC055(2)K",
@@ -4207,7 +4621,9 @@
    "price_pln_net": 3350,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/OmSSugplfSkETrpUVnxlyYvzZ/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe cassette, unit dimensions/weight excl. panel; max speed values; product page accordion spec table accessible in text fetch but unit dimensions/weight rows missing there, taken from PDF datasheet"
+   "notes": "2-pipe cassette, unit dimensions/weight excl. panel; max speed values; product page accordion spec table accessible in text fetch but unit dimensions/weight rows missing there, taken from PDF datasheet",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FC075(2)K",
@@ -4234,7 +4650,9 @@
    "price_pln_net": 3800,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/OmSSugplfSkETrpUVnxlyYvzZ/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe cassette, unit dimensions/weight excl. panel; max speed values; product page accordion spec table accessible in text fetch but unit dimensions/weight rows missing there, taken from PDF datasheet"
+   "notes": "2-pipe cassette, unit dimensions/weight excl. panel; max speed values; product page accordion spec table accessible in text fetch but unit dimensions/weight rows missing there, taken from PDF datasheet",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FC085(2)K",
@@ -4261,7 +4679,9 @@
    "price_pln_net": 4100,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/OmSSugplfSkETrpUVnxlyYvzZ/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe cassette, unit dimensions/weight excl. panel; max speed values; product page accordion spec table accessible in text fetch but unit dimensions/weight rows missing there, taken from PDF datasheet"
+   "notes": "2-pipe cassette, unit dimensions/weight excl. panel; max speed values; product page accordion spec table accessible in text fetch but unit dimensions/weight rows missing there, taken from PDF datasheet",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FDH25(2)K",
@@ -4288,7 +4708,9 @@
    "price_pln_net": 1800,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/swifDQDcdyGQcYaZX5BnbSkHp/karta-katalogowa-kanalowe.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list"
+   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FDH34(2)K",
@@ -4315,7 +4737,9 @@
    "price_pln_net": 2000,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/swifDQDcdyGQcYaZX5BnbSkHp/karta-katalogowa-kanalowe.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list"
+   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FDH50(2)K",
@@ -4342,7 +4766,9 @@
    "price_pln_net": 2200,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/swifDQDcdyGQcYaZX5BnbSkHp/karta-katalogowa-kanalowe.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list"
+   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FDH80(2)K",
@@ -4369,7 +4795,9 @@
    "price_pln_net": 3400,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/swifDQDcdyGQcYaZX5BnbSkHp/karta-katalogowa-kanalowe.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list"
+   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FFC15(2)K",
@@ -4396,7 +4824,9 @@
    "price_pln_net": 2250,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/oLvt06aoRqBj25n4AovRGOZU5/karta-katalogowa-przypodlogowe.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list"
+   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FFC24(2)K",
@@ -4423,7 +4853,9 @@
    "price_pln_net": 2500,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/oLvt06aoRqBj25n4AovRGOZU5/karta-katalogowa-przypodlogowe.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list"
+   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FFC35(2)K",
@@ -4450,7 +4882,9 @@
    "price_pln_net": 2700,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/oLvt06aoRqBj25n4AovRGOZU5/karta-katalogowa-przypodlogowe.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list"
+   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FFC43(2)K",
@@ -4477,7 +4911,9 @@
    "price_pln_net": 2900,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/oLvt06aoRqBj25n4AovRGOZU5/karta-katalogowa-przypodlogowe.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list"
+   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FFC56(2)K",
@@ -4504,7 +4940,9 @@
    "price_pln_net": 3200,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/oLvt06aoRqBj25n4AovRGOZU5/karta-katalogowa-przypodlogowe.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list"
+   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FFC74(2)K",
@@ -4531,7 +4969,9 @@
    "price_pln_net": 3700,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2026/09/oLvt06aoRqBj25n4AovRGOZU5/karta-katalogowa-przypodlogowe.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list"
+   "notes": "2-pipe; cooling/heating/airflow/noise = max/highest speed value, full speed ranges in datasheet/price list",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FC030K2",
@@ -4558,7 +4998,9 @@
    "price_pln_net": 2750,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/05/EbhGqPpkxszgBHeKICQo12Aqy/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe cassette K2 incl. panel in price (T-MBQ4-03B1 up to 050, T-MBQ4-02C above); unit dimensions/weight excl. panel; airflow/noise max speed from datasheet, price list gives medium airflow; datasheet model codes CH-FC40K2/50K2 without leading zero"
+   "notes": "2-pipe cassette K2 incl. panel in price (T-MBQ4-03B1 up to 050, T-MBQ4-02C above); unit dimensions/weight excl. panel; airflow/noise max speed from datasheet, price list gives medium airflow; datasheet model codes CH-FC40K2/50K2 without leading zero",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FC040K2",
@@ -4585,7 +5027,9 @@
    "price_pln_net": 2800,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/05/EbhGqPpkxszgBHeKICQo12Aqy/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe cassette K2 incl. panel in price (T-MBQ4-03B1 up to 050, T-MBQ4-02C above); unit dimensions/weight excl. panel; airflow/noise max speed from datasheet, price list gives medium airflow; datasheet model codes CH-FC40K2/50K2 without leading zero"
+   "notes": "2-pipe cassette K2 incl. panel in price (T-MBQ4-03B1 up to 050, T-MBQ4-02C above); unit dimensions/weight excl. panel; airflow/noise max speed from datasheet, price list gives medium airflow; datasheet model codes CH-FC40K2/50K2 without leading zero",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FC050K2",
@@ -4612,7 +5056,9 @@
    "price_pln_net": 3000,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/05/EbhGqPpkxszgBHeKICQo12Aqy/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe cassette K2 incl. panel in price (T-MBQ4-03B1 up to 050, T-MBQ4-02C above); unit dimensions/weight excl. panel; airflow/noise max speed from datasheet, price list gives medium airflow; datasheet model codes CH-FC40K2/50K2 without leading zero"
+   "notes": "2-pipe cassette K2 incl. panel in price (T-MBQ4-03B1 up to 050, T-MBQ4-02C above); unit dimensions/weight excl. panel; airflow/noise max speed from datasheet, price list gives medium airflow; datasheet model codes CH-FC40K2/50K2 without leading zero",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FC060K2",
@@ -4639,7 +5085,9 @@
    "price_pln_net": 3500,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/05/EbhGqPpkxszgBHeKICQo12Aqy/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe cassette K2 incl. panel in price (T-MBQ4-03B1 up to 050, T-MBQ4-02C above); unit dimensions/weight excl. panel; airflow/noise max speed from datasheet, price list gives medium airflow; datasheet model codes CH-FC40K2/50K2 without leading zero"
+   "notes": "2-pipe cassette K2 incl. panel in price (T-MBQ4-03B1 up to 050, T-MBQ4-02C above); unit dimensions/weight excl. panel; airflow/noise max speed from datasheet, price list gives medium airflow; datasheet model codes CH-FC40K2/50K2 without leading zero",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FC085K2",
@@ -4666,7 +5114,9 @@
    "price_pln_net": 3800,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/05/EbhGqPpkxszgBHeKICQo12Aqy/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe cassette K2 incl. panel in price (T-MBQ4-03B1 up to 050, T-MBQ4-02C above); unit dimensions/weight excl. panel; airflow/noise max speed from datasheet, price list gives medium airflow; datasheet model codes CH-FC40K2/50K2 without leading zero"
+   "notes": "2-pipe cassette K2 incl. panel in price (T-MBQ4-03B1 up to 050, T-MBQ4-02C above); unit dimensions/weight excl. panel; airflow/noise max speed from datasheet, price list gives medium airflow; datasheet model codes CH-FC40K2/50K2 without leading zero",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FC100K2",
@@ -4693,7 +5143,9 @@
    "price_pln_net": 4000,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/05/EbhGqPpkxszgBHeKICQo12Aqy/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe cassette K2 incl. panel in price (T-MBQ4-03B1 up to 050, T-MBQ4-02C above); unit dimensions/weight excl. panel; airflow/noise max speed from datasheet, price list gives medium airflow; datasheet model codes CH-FC40K2/50K2 without leading zero"
+   "notes": "2-pipe cassette K2 incl. panel in price (T-MBQ4-03B1 up to 050, T-MBQ4-02C above); unit dimensions/weight excl. panel; airflow/noise max speed from datasheet, price list gives medium airflow; datasheet model codes CH-FC40K2/50K2 without leading zero",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FC120K2",
@@ -4720,7 +5172,9 @@
    "price_pln_net": 4100,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/05/EbhGqPpkxszgBHeKICQo12Aqy/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe cassette K2 incl. panel in price (T-MBQ4-03B1 up to 050, T-MBQ4-02C above); unit dimensions/weight excl. panel; airflow/noise max speed from datasheet, price list gives medium airflow; datasheet model codes CH-FC40K2/50K2 without leading zero"
+   "notes": "2-pipe cassette K2 incl. panel in price (T-MBQ4-03B1 up to 050, T-MBQ4-02C above); unit dimensions/weight excl. panel; airflow/noise max speed from datasheet, price list gives medium airflow; datasheet model codes CH-FC40K2/50K2 without leading zero",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FC150K2",
@@ -4747,7 +5201,9 @@
    "price_pln_net": 4300,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2025/05/EbhGqPpkxszgBHeKICQo12Aqy/karta-katalogowa-kaseta.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe cassette K2 incl. panel in price (T-MBQ4-03B1 up to 050, T-MBQ4-02C above); unit dimensions/weight excl. panel; airflow/noise max speed from datasheet, price list gives medium airflow; datasheet model codes CH-FC40K2/50K2 without leading zero"
+   "notes": "2-pipe cassette K2 incl. panel in price (T-MBQ4-03B1 up to 050, T-MBQ4-02C above); unit dimensions/weight excl. panel; airflow/noise max speed from datasheet, price list gives medium airflow; datasheet model codes CH-FC40K2/50K2 without leading zero",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FFC22K2",
@@ -4774,7 +5230,9 @@
    "price_pln_net": 2100,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2022/02/4VWWAH8GwDhp6NYleC3nrZtd8/karta-katalogowa.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe floor K2; cooling/heating/airflow-medium from price list, airflow here=max, dimensions/weight/noise-max from older PL catalogue card found via search"
+   "notes": "2-pipe floor K2; cooling/heating/airflow-medium from price list, airflow here=max, dimensions/weight/noise-max from older PL catalogue card found via search",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FFC30K2",
@@ -4801,7 +5259,9 @@
    "price_pln_net": 2200,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2022/02/4VWWAH8GwDhp6NYleC3nrZtd8/karta-katalogowa.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe floor K2; cooling/heating/airflow-medium from price list, airflow here=max, dimensions/weight/noise-max from older PL catalogue card found via search"
+   "notes": "2-pipe floor K2; cooling/heating/airflow-medium from price list, airflow here=max, dimensions/weight/noise-max from older PL catalogue card found via search",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FFC42K2",
@@ -4828,7 +5288,9 @@
    "price_pln_net": 2350,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2022/02/4VWWAH8GwDhp6NYleC3nrZtd8/karta-katalogowa.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe floor K2; cooling/heating/airflow-medium from price list, airflow here=max, dimensions/weight/noise-max from older PL catalogue card found via search"
+   "notes": "2-pipe floor K2; cooling/heating/airflow-medium from price list, airflow here=max, dimensions/weight/noise-max from older PL catalogue card found via search",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FFC53K2",
@@ -4855,7 +5317,9 @@
    "price_pln_net": 2450,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2022/02/4VWWAH8GwDhp6NYleC3nrZtd8/karta-katalogowa.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe floor K2; cooling/heating/airflow-medium from price list, airflow here=max, dimensions/weight/noise-max from older PL catalogue card found via search"
+   "notes": "2-pipe floor K2; cooling/heating/airflow-medium from price list, airflow here=max, dimensions/weight/noise-max from older PL catalogue card found via search",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FFC67K2",
@@ -4882,7 +5346,9 @@
    "price_pln_net": 2850,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2022/02/4VWWAH8GwDhp6NYleC3nrZtd8/karta-katalogowa.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe floor K2; cooling/heating/airflow-medium from price list, airflow here=max, dimensions/weight/noise-max from older PL catalogue card found via search"
+   "notes": "2-pipe floor K2; cooling/heating/airflow-medium from price list, airflow here=max, dimensions/weight/noise-max from older PL catalogue card found via search",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-FFC82K2",
@@ -4909,7 +5375,9 @@
    "price_pln_net": 3200,
    "datasheet_url": "https://cooperhunter.pl/storage/files/2022/02/4VWWAH8GwDhp6NYleC3nrZtd8/karta-katalogowa.pdf",
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "2-pipe floor K2; cooling/heating/airflow-medium from price list, airflow here=max, dimensions/weight/noise-max from older PL catalogue card found via search"
+   "notes": "2-pipe floor K2; cooling/heating/airflow-medium from price list, airflow here=max, dimensions/weight/noise-max from older PL catalogue card found via search",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "Moduł WiFi (Veyron)",
@@ -4936,7 +5404,9 @@
    "price_pln_net": 80,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "WiFi module, standard for Veyron"
+   "notes": "WiFi module, standard for Veyron",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "YAA1FB8",
@@ -4963,7 +5433,9 @@
    "price_pln_net": 210,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Konsole 2"
+   "notes": "Konsole 2",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "YAP1FB",
@@ -4990,7 +5462,9 @@
    "price_pln_net": 210,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Vital Plus / Free Match"
+   "notes": "Vital Plus / Free Match",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "YAP1F7",
@@ -5017,7 +5491,9 @@
    "price_pln_net": 210,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Kasetonowe/Kanałowe/Przypodłogowo-podsufitowe 2"
+   "notes": "Kasetonowe/Kanałowe/Przypodłogowo-podsufitowe 2",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "YAC1FB9",
@@ -5044,7 +5520,9 @@
    "price_pln_net": 210,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Daytona 2"
+   "notes": "Daytona 2",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "YBE1F",
@@ -5071,7 +5549,9 @@
    "price_pln_net": 235,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Nature"
+   "notes": "Nature",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "YBE1FB5",
@@ -5098,7 +5578,9 @@
    "price_pln_net": 235,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Arctic Plus / Supreme"
+   "notes": "Arctic Plus / Supreme",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "YBE1FB6",
@@ -5125,7 +5607,9 @@
    "price_pln_net": 235,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Supreme Continental 2"
+   "notes": "Supreme Continental 2",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "VEYRON (pilot)",
@@ -5152,7 +5636,9 @@
    "price_pln_net": 220,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Veyron"
+   "notes": "Veyron",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "XK76",
@@ -5179,7 +5665,9 @@
    "price_pln_net": 560,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "selected wall / Free Match, option"
+   "notes": "selected wall / Free Match, option",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "XE73-44/E",
@@ -5206,7 +5694,9 @@
    "price_pln_net": 420,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Kanałowe/Kasetonowe 2 Free Match/Komercyjne"
+   "notes": "Kanałowe/Kasetonowe 2 Free Match/Komercyjne",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "XE7A-24/HC",
@@ -5233,7 +5723,9 @@
    "price_pln_net": 500,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Kanałowe/Przypodłogowo-podsufitowe/Kasetonowe 2 Komercyjne"
+   "notes": "Kanałowe/Przypodłogowo-podsufitowe/Kasetonowe 2 Komercyjne",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "XE7C-24/HC",
@@ -5260,7 +5752,9 @@
    "price_pln_net": 540,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Kanałowe/Przypodłogowo-podsufitowe 2 Komercyjne"
+   "notes": "Kanałowe/Przypodłogowo-podsufitowe 2 Komercyjne",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "XE71-34/GC1",
@@ -5287,7 +5781,9 @@
    "price_pln_net": 250,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Multi Split Water Heating tank"
+   "notes": "Multi Split Water Heating tank",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CE58-00/EF(CM)",
@@ -5314,7 +5810,9 @@
    "price_pln_net": 3650,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Komercyjne/Free-Match/pokojowe option"
+   "notes": "Komercyjne/Free-Match/pokojowe option",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "Sterownik standardowy K2/(A)K4",
@@ -5341,7 +5839,9 @@
    "price_pln_net": 500,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "HRV K2/(A)K4"
+   "notes": "HRV K2/(A)K4",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "LH-12130",
@@ -5368,7 +5868,9 @@
    "price_pln_net": 580,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "HRV K2/(A)K4 option"
+   "notes": "HRV K2/(A)K4 option",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "LH-14130",
@@ -5395,7 +5897,9 @@
    "price_pln_net": 700,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "HRV K2/(A)K4 option"
+   "notes": "HRV K2/(A)K4 option",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "Czujnik wilgotności (HRV)",
@@ -5422,7 +5926,9 @@
    "price_pln_net": 350,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "K2/(A)K4/KDC2 option"
+   "notes": "K2/(A)K4/KDC2 option",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "Czujnik CO2 (HRV)",
@@ -5449,7 +5955,9 @@
    "price_pln_net": 800,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "K2/(A)K4/KDC2 option"
+   "notes": "K2/(A)K4/KDC2 option",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "Moduł wifi K2/(A)K4",
@@ -5476,7 +5984,9 @@
    "price_pln_net": 250,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "HRV K2/(A)K4 option"
+   "notes": "HRV K2/(A)K4 option",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "Moduł wifi KDC2",
@@ -5503,7 +6013,9 @@
    "price_pln_net": 1250,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "price list layout: KDC2 wifi module 1250 (interpreted)"
+   "notes": "price list layout: KDC2 wifi module 1250 (interpreted)",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "AS-AQ010Z-2",
@@ -5530,7 +6042,9 @@
    "price_pln_net": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "option Supreme/Supreme Continental 2/Daytona 2/Konsole 2; price not clearly readable in price list text"
+   "notes": "option Supreme/Supreme Continental 2/Daytona 2/Konsole 2; price not clearly readable in price list text",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "MK010",
@@ -5557,7 +6071,9 @@
    "price_pln_net": 140,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Free Match option"
+   "notes": "Free Match option",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "MK03",
@@ -5584,7 +6100,9 @@
    "price_pln_net": 140,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Komercyjne option"
+   "notes": "Komercyjne option",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "ME50-00/EG(M)",
@@ -5611,7 +6129,9 @@
    "price_pln_net": 160,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Komercyjne option"
+   "notes": "Komercyjne option",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HRV030S-WP/BL",
@@ -5638,7 +6158,9 @@
    "price_pln_net": 900,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Nature 9k/12k option"
+   "notes": "Nature 9k/12k option",
+   "hu_catalog_2026": true,
+   "price_huf": null
   },
   {
    "model": "Smart Pro 360.2",
@@ -5665,7 +6187,9 @@
    "price_pln_net": 2600,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Ecopower Pro/Hyperpower; 493x392x95 mm, 7 kg per brochure"
+   "notes": "Ecopower Pro/Hyperpower; 493x392x95 mm, 7 kg per brochure",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-WT180HW60M",
@@ -5692,7 +6216,9 @@
    "price_pln_net": 14900,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Ecopower Pro/Hyperpower; 665x1800x595 mm, 137 kg, DHW 180l + buffer 60l"
+   "notes": "Ecopower Pro/Hyperpower; 665x1800x595 mm, 137 kg, DHW 180l + buffer 60l",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HB030WK3",
@@ -5719,7 +6245,9 @@
    "price_pln_net": 8200,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "665x485x295 mm, 53 kg, 3 kW heater"
+   "notes": "665x485x295 mm, 53 kg, 3 kW heater",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH-HB090WM3",
@@ -5746,7 +6274,9 @@
    "price_pln_net": null,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "price on request; 665x485x295 mm, 53 kg, 9 kW heater"
+   "notes": "price on request; 665x485x295 mm, 53 kg, 9 kW heater",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "Sterownik pokojowy Smart Pro 360",
@@ -5773,7 +6303,9 @@
    "price_pln_net": 1640,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Ecopower R290; price list layout ambiguous (set with regulator)"
+   "notes": "Ecopower R290; price list layout ambiguous (set with regulator)",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CH NET (moduł WiFi)",
@@ -5800,7 +6332,9 @@
    "price_pln_net": 700,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "Ecopower R290"
+   "notes": "Ecopower R290",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "RM12F1",
@@ -5827,7 +6361,9 @@
    "price_pln_net": 250,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "wall/cassette (2)K standard"
+   "notes": "wall/cassette (2)K standard",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "WDC3-86S",
@@ -5854,7 +6390,9 @@
    "price_pln_net": 300,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "cassette/duct (2)K option; datasheets name WDC-86S"
+   "notes": "cassette/duct (2)K option; datasheets name WDC-86S",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "CCM30/BKE-B(A)",
@@ -5881,7 +6419,9 @@
    "price_pln_net": 1000,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "(2)K option"
+   "notes": "(2)K option",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "KJRP-75A/BK-E",
@@ -5908,7 +6448,9 @@
    "price_pln_net": 300,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "floor (2)K option"
+   "notes": "floor (2)K option",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "R05/BGE",
@@ -5935,7 +6477,9 @@
    "price_pln_net": 300,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "cassette K2"
+   "notes": "cassette K2",
+   "hu_catalog_2026": false,
+   "price_huf": null
   },
   {
    "model": "KJRP-86A/BMFNKD-E",
@@ -5962,7 +6506,9 @@
    "price_pln_net": 350,
    "datasheet_url": null,
    "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
-   "notes": "floor K2"
+   "notes": "floor K2",
+   "hu_catalog_2026": false,
+   "price_huf": null
   }
  ]
 }

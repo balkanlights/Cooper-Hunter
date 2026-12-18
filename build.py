@@ -314,11 +314,12 @@ def badges(p):
     if p.get("energy_class_cooling"): b.append(p["energy_class_cooling"])
     if p.get("wifi") is True: b.append("Wi-Fi")
     if p.get("refrigerant"): b.append(p["refrigerant"])
+    if p.get("hu_catalog_2026"): b.append("Magyar katalógus 2026")
     return "".join(f'<span class="badge">{e(x)}</span>' for x in b)
 
 def price_txt(p):
     v = p.get("price_huf")
-    return f"{int(v):,} Ft".replace(",", " ") if v else "Ár: ajánlatkérésre"
+    return f"{int(v):,} Ft bruttó".replace(",", " ") if v else "Ár: ajánlatkérésre"
 def card(prefix, p):
     bits = []
     if p.get("cooling_kw"): bits.append(f"{num(p['cooling_kw'])} kW hűtés")

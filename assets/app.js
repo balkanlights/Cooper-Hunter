@@ -183,7 +183,7 @@
             "<td>" + (l.total ? ft(l.total) : "—") + "</td>" +
             "<td><button class='cmp-btn' type='button' data-cart-del='" + esc2(l.model) + "'>Törlés</button></td></tr>";
         }).join("") + "</table></div>" +
-        (priced ? "<p class='price big'>Összesen: " + ft(sum) + "</p>"
+        (priced ? "<p class='price big'>Összesen bruttó: " + ft(sum) + "</p>"
                 : "<p class='muted'>A végösszeget ajánlatban adjuk meg: árat és készletet rendelés után visszaigazolunk.</p>");
     });
   }
@@ -312,7 +312,7 @@
         '<p class="eyebrow">' + esc(CAT[p.category] || p.category) + " · " + esc(p.family_hu || p.family) + "</p>" +
         '<h3><a href="modell/' + slug(p.model) + '.html">' + esc(p.model) + "</a></h3>" +
         '<p class="meta">' + (bits || "Részletek az adatlapban") + "</p>" +
-        '<p class="price">' + (p.price_huf ? ft(p.price_huf) : "Ár: ajánlatkérésre") + "</p>" +
+        '<p class="price">' + (p.price_huf ? ft(p.price_huf) + " bruttó" : "Ár: ajánlatkérésre") + "</p>" +
         '<div class="card-actions"><a class="more" href="modell/' + slug(p.model) + '.html">Részletek →</a>' +
         '<button class="cmp-btn" type="button" data-cmp="' + esc(p.model) + '" aria-pressed="' + on + '">' +
         (on ? "✓ Összehasonlításban" : "+ Összehasonlítás") + "</button>" +
