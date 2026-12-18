@@ -156,6 +156,12 @@ def visual(prefix, family, label, cls="card-img"):
                 f'data-family="{e(family)}" alt="Cooper&amp;Hunter {e(label)}" loading="lazy" width="500" height="500"></span>')
     return f'<span class="{cls}">{illu(label)}</span>'
 
+def logo_img(prefix, cls="logo-img"):
+    return (f'<span class="{cls}"><img data-b64="{prefix}assets/img/logo.webp.b64" '
+            f'src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 600 246%27%3E%3Crect width=%27600%27 height=%27246%27 fill=%27%23ffffff%27/%3E%3C/svg%3E" '
+            f'alt="Cooper&amp;Hunter" width="600" height="246">'
+            f'<small>COMFORT INNOVATIONS</small></span>')
+
 # ---------- közös keret ----------
 def nav(prefix):
     cols = ""
@@ -174,17 +180,9 @@ def nav(prefix):
                 f'<li><a href="{prefix}{cat_url(c)}"><strong>Összes: {e(name)}</strong></a></li>{links}</ul></div></div>')
     return f"""
 <a class="skip" href="#tartalom">Ugrás a tartalomra</a>
-<div class="topbar"><div class="wrap topbar-in">
- <span>{COMPANY['name']} · Cooper&amp;Hunter magyarországi forgalmazó</span>
- <span class="topbar-links"><a href="tel:{COMPANY['phone_href']}">{COMPANY['phone']}</a>
- <a href="mailto:{COMPANY['email']}">{COMPANY['email']}</a></span>
-</div></div>
 <header class="site-header">
  <div class="wrap header-in">
-  <a class="logo" href="{prefix}index.html" aria-label="C&amp;H Klíma — főoldal">
-    <span class="monogram"><span class="c">C</span><span class="h">H</span></span>
-    <span class="logo-text">Cooper <span class="amp">&amp;</span> Hunter<small>COMFORT INNOVATIONS</small></span>
-  </a>
+  <a class="logo" href="{prefix}index.html" aria-label="Cooper&amp;Hunter — főoldal">{logo_img(prefix)}</a>
   <form class="head-search" action="{prefix}kereso.html" method="get" role="search">
     <label class="sr" for="hq">Keresés modellre vagy családra</label>
     <input id="hq" name="q" type="search" placeholder="Keresés: modellkód, pl. CH-S09…">
@@ -201,6 +199,7 @@ def nav(prefix):
     </div>
     <a class="nav-link" href="{prefix}kereso.html">Kereső és összehasonlítás</a>
     <a class="nav-link cart-link" href="{prefix}kosar.html">Kosár <span class="cart-count" data-cart-count>0</span></a>
+    <a class="nav-link nav-phone" href="tel:{COMPANY['phone_href']}">{COMPANY['phone']}</a>
     <a class="nav-cta" href="{prefix}kapcsolat.html">Kapcsolat</a>
   </nav>
   <button class="burger" aria-expanded="false" aria-label="Menü megnyitása">☰</button>
@@ -226,7 +225,7 @@ def footer(prefix):
     sols = "".join(f'<li><a href="{prefix}megoldasok/{s}.html">{e(t)}</a></li>' for s, t, _, _ in SOLUTIONS)
     return f"""
 <footer class="site-footer"><div class="wrap foot-grid">
- <div><span class="monogram light"><span class="c">C</span><span class="h">H</span></span>
+ <div><a class="logo foot-logo" href="{prefix}index.html" aria-label="Cooper&amp;Hunter — főoldal">{logo_img(prefix)}</a>
  <p><strong>{COMPANY['name']}</strong><br>{COMPANY['address']}<br>
  <a href="tel:{COMPANY['phone_href']}">{COMPANY['phone']}</a><br>
  <a href="mailto:{COMPANY['email']}">{COMPANY['email']}</a></p>
@@ -263,7 +262,7 @@ def crumbs(prefix, items):
 
 def specs(p):
     rows = [
-      ("Modell", p["model"]), ("Család", p["family_hu"]),
+      ("Modell", p["model"]), ("Alternatív modellkód", p.get("alias_model")), ("Család", p["family_hu"]),
       ("Hűtőteljesítmény", num(p.get("cooling_kw"), " kW")),
       ("Fűtőteljesítmény", num(p.get("heating_kw"), " kW")),
       ("SEER (hűtési hatékonyság)", num(p.get("seer"))),
@@ -308,6 +307,87 @@ def downloads(p):
         return (f'<p><a class="btn" href="{e(p["datasheet_url"])}" target="_blank" rel="noopener">'
                 f'Gyártói adatlap (PDF)</a></p><p class="muted">Az adatlap a gyártó oldaláról nyílik meg.</p>')
     return "<p>Ehhez a modellhez még nincs online adatlap — kérje munkatársunktól.</p>"
+
+FEATURE_TABS = [
+ ("Modern konstrukció", [
+   ("EASY", "Könnyű karbantartás", "A készülék kialakítása megkönnyíti a tisztítást és a szervizelést."),
+   ("Kompakt kialakítás", "Kompakt konstrukció", "Kis helyigényű beltéri egység, amely szinte bármelyik falra elfér."),
+   ("I-Action", "I-Action inverter", "A kompresszor a célhőmérséklet elérése után minimális fogyasztással tartja a hőmérsékletet."),
+ ]),
+ ("Használati kényelem", [
+   ("Wi-Fi", "Wi-Fi vezérlés", "A készülék telefonról, távolról is vezérelhető és monitorozható (típustól függően)."),
+   ("I FEEL", "I FEEL funkció", "A távirányító érzékelője ott méri a hőmérsékletet, ahol Ön tartózkodik."),
+   ("24h", "Időzítő", "Be- és kikapcsolás időzítése a napi ritmushoz igazítva."),
+ ]),
+ ("Levegőminőség", [
+   ("7-SKY", "CH 7-SKY levegőtisztítás", "Többféle szűrő kombinációja a tisztább beltéri levegőért."),
+   ("Szűrő", "Könnyen tisztítható szűrő", "A szűrő egyszerűen kivehető és mosható, így a levegőminőség fenntartható."),
+   ("Csend", "Csendes működés", "Alacsony beltéri zajszint, hálószobában is kényelmes."),
+ ]),
+]
+def feature_tabs():
+    tabs = ""; panels = ""
+    for i, (name, cards) in enumerate(FEATURE_TABS):
+        tabs += (f'<button class="ftab" role="tab" aria-selected="{str(i==0).lower()}" '
+                 f'data-ftab="{i}">{e(name)}</button>')
+        inner = "".join(
+            f'<article class="fcard"><span class="ficon" aria-hidden="true">{e(icon)}</span>'
+            f'<h3>{e(t)}</h3><p>{e(d)}</p></article>' for icon, t, d in cards)
+        panels += f'<div class="fpanel" data-fpanel="{i}"{" hidden" if i else ""}>{inner}</div>'
+    return (f'<section class="features-sec"><h2 class="center">Ismerje meg a jellemzőket és funkciókat</h2>'
+            f'<div class="ftabs" role="tablist">{tabs}</div>{panels}'
+            f'<p class="center"><button class="show-more" type="button" aria-expanded="false">Mutass többet '
+            f'<span aria-hidden="true">⌄</span></button></p>'
+            f'<div class="fmore" hidden><p class="muted center">A funkciók elérhetősége típustól függ — '
+            f'a pontos felszereltséget a modell adatlapja tartalmazza.</p></div></section>')
+
+def price_list(prefix, ms):
+    rows = ""
+    for p in ms:
+        price = (f"{int(p['price_huf']):,} Ft (bruttó)".replace(",", " ")
+                 if p.get("price_huf") else "Ajánlatkérésre")
+        rows += (f'<tr><td><a href="{prefix}{model_url(p)}">{e(p["model"])}</a></td>'
+                 f'<td>{e(p.get("color") or "—")}</td><td class="price-cell">{price}</td></tr>')
+    return ('<section class="price-sec"><h2 class="center">Árlista</h2>'
+            '<div class="table-scroll"><table class="spec price-table">'
+            '<tr><th>Változat neve</th><th>Szín</th><th>Ár</th></tr>'
+            f'{rows}</table></div>'
+            '<p class="muted">Az ajánlatkérésre jelölt modelleknél árat és készletet '
+            'visszaigazolunk; kitalált ár sehol nem szerepel.</p></section>')
+
+def _dims(v):
+    if not v: return [None, None, None]
+    parts = re.findall(r"[0-9]+(?:[.,][0-9]+)?", str(v))
+    return (parts + [None, None, None])[:3]
+
+def dimensions(ms):
+    rows = ""; any_row = False
+    for p in ms:
+        a, b, c = _dims(p.get("indoor_dimensions_mm"))
+        d, e2, _ = _dims(p.get("outdoor_dimensions_mm"))
+        if not any([a, b, c, d, e2]): continue
+        any_row = True
+        cells = "".join(f"<td>{e(x) if x else '—'}</td>" for x in (a, b, c, d, e2))
+        rows += f'<tr><td>{e(p["model"])}</td>{cells}</tr>'
+    if not any_row: return ""
+    drawing = """<svg class="tech-drawing" viewBox="0 0 640 240" role="img" aria-label="Műszaki rajz méretjelölésekkel">
+<rect x="40" y="60" width="300" height="90" fill="none" stroke="#33475f" stroke-width="2"/>
+<rect x="60" y="128" width="260" height="8" fill="#33475f"/>
+<line x1="40" y1="42" x2="340" y2="42" stroke="#7d90a8"/><text x="178" y="34" font-size="15" fill="#173a7d">A</text>
+<line x1="362" y1="60" x2="362" y2="150" stroke="#7d90a8"/><text x="368" y="110" font-size="15" fill="#173a7d">C</text>
+<rect x="430" y="40" width="150" height="140" fill="none" stroke="#33475f" stroke-width="2"/>
+<circle cx="505" cy="110" r="46" fill="none" stroke="#33475f" stroke-width="2"/>
+<circle cx="505" cy="110" r="8" fill="none" stroke="#33475f"/>
+<line x1="430" y1="202" x2="580" y2="202" stroke="#7d90a8"/><text x="498" y="224" font-size="15" fill="#173a7d">D</text>
+<text x="40" y="196" font-size="14" fill="#5b6b7f">Beltéri egység</text>
+<text x="430" y="224" font-size="14" fill="#5b6b7f"></text></svg>"""
+    return ('<section class="dims-sec"><h2 class="center">Méretek</h2>' + drawing +
+            '<div class="table-scroll"><table class="spec dims-table">'
+            '<tr><th>Modell</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr>'
+            f'{rows}</table></div>'
+            '<p class="muted">Méretek mm-ben: A = beltéri szélesség, B = beltéri mélység, '
+            'C = beltéri magasság, D = kültéri szélesség, E = kültéri mélység. '
+            'A pontos méreteket a gyártói adatlap tartalmazza.</p></section>')
 
 def badges(p):
     b = []
@@ -431,22 +511,29 @@ def build():
    <p class="finder-out" id="finder-out" role="status"></p>
  </form>
 </div></section>
-<section class="wrap section"><div class="sec-head"><h2>Legnépszerűbb termékcsaládok</h2>
+<section class="wrap section"><div class="sec-head"><h2>Leggyakrabban választott termékek</h2>
  <a class="more" href="kereso.html">Összes modell →</a></div><div class="grid">{pop}</div></section>
 <section class="wrap section"><h2 class="center">Megoldások minden épületre</h2>{sol_cards}</section>
 <section class="wrap section"><h2>Termékkategóriák</h2><div class="cat-grid">{cat_cards}</div></section>
 <section class="band"><div class="wrap section two-col">
  <div><h2>Technológiák</h2>{tech_acc}</div>
- <div><h2>A márkáról</h2>
- <p>A Cooper&amp;Hunter HVAC készülékei évtizedek óta jelen vannak a világpiacon: a hangsúly a megbízhatóságon, az energiatakarékosságon és a csendes működésen van.</p>
- <div class="stats"><div><strong>23</strong><span>év tapasztalat</span></div>
- <div><strong>50</strong><span>országban forgalmazva</span></div>
- <div><strong>{len(PRODUCTS)}</strong><span>modell a katalógusban</span></div></div>
- <p><a class="btn" href="kapcsolat.html">Kérjen ajánlatot</a></p></div>
+ <div class="brand-box"><p class="brand-logo">{logo_img("")}</p>
+ <h2>A márkánk</h2>
+ <p>Az elmúlt években a COOPER AND HUNTER készülékek minden kontinensen népszerűvé váltak, a C&amp;H védjegy a HVAC készülékek minőségének és megbízhatóságának jelképévé vált.</p>
+ <p>A kifinomult megjelenés, az ergonómia és a kényelmes használat innovatív technológiával és magas minőséggel párosul.</p>
+ <div class="brand-stats">
+ <div><strong>23</strong><span>év tapasztalat</span></div>
+ <div><strong>10 millió</strong><span>elégedett ügyfél világszerte</span></div>
+ <div><strong>50</strong><span>ország, ahová a C&amp;H készülékeket forgalmazzák</span></div></div>
+ <p><a class="more" href="kapcsolat.html">Több →</a></p></div>
 </div></section>
-<section class="warranty"><div class="wrap"><strong>36 hónap jótállás + 24 hónap a kompresszorra</strong>
- <span>A feltételek (évenkénti karbantartás, regisztrált szerelő) részleteiért kérdezze munkatársunkat vagy partnerünket.</span>
- <a class="btn ghost" href="kapcsolat.html">Partnereink</a></div></section>"""
+<section class="warranty-sec"><div class="wrap warranty-in">
+ <div class="warranty-badge" aria-hidden="true"><strong>5</strong><span>év</span></div>
+ <div><h2>Akár 5 év garancia!</h2>
+ <p>A Cooper&amp;Hunter készülékekben alkalmazott korszerű műszaki megoldások környezetbarát, kényelmes és mindenekelőtt megbízható működést adnak. A magas megbízhatóság teszi lehetővé az akár 5 éves garanciát: a jótállási jegy szerint 36 hónap, a kompresszorra további 24 hónap, feltételekkel (évenkénti karbantartás, NKVH-regisztrált szerelő).</p>
+ <p>A garancia a CH-Klíma Magyarország Kft. és partnerei által értékesített készülékekre vonatkozik.</p>
+ <p><a class="more" href="kapcsolat.html">Partner keresése a környéken →</a></p></div>
+</div></section>"""
     write("index.html", page("", "Klímák és hőszivattyúk",
           "Cooper&Hunter klímák, hőszivattyúk, HRV rendszerek magyar katalógusa a CH-Klíma Magyarország Kft.-től.", body))
 
@@ -503,8 +590,12 @@ def build():
             <section class="wrap section"><h2>Modellek</h2>
             <div class="table-scroll"><table class="spec">{head}{rows}</table></div>
             <div class="grid">{''.join(card('../', p) for p in ms)}</div>
+            {feature_tabs()}
+            {price_list('../', ms)}
+            {dimensions(ms)}
             {accordion("Műszaki adatok — " + first["model"], spec_table(first), True)}
             {accordion("Funkciók", features(first))}
+            <h2 class="center">Letölthető fájlok</h2>
             {accordion("Letöltések", downloads(first))}
             </section>"""
             write(fam_url(c, f), page("../", fam_hu(f),
@@ -557,9 +648,12 @@ def build():
           <button class="btn red" type="submit">Számolás</button>
           <p class="finder-out" id="finder-out" role="status"></p>
         </form></div></section>
+        <section class="wrap section">{feature_tabs()}</section>
+        <section class="wrap section">{price_list('../', by_fam[(c, p['family'])])}{dimensions([p])}</section>
         <section class="wrap section"><h2>Technológiák</h2><div class="tech-grid">{tech_html}</div></section>
         <section class="wrap section two-col"><div>
         {accordion("Funkciók", features(p), True)}
+        <h2>Letölthető fájlok</h2>
         {accordion("Letöltések", downloads(p))}
         {accordion("Garancia és telepítés", "<p>A jótállási jegy szerint 36 hónap, a kompresszorra további 24 hónap, feltételekkel (évenkénti karbantartás, NKVH-regisztrált szerelő). A szakszerű telepítés a hatékony működés alapja — kérjen ajánlatot partnerünktől.</p>")}
         </div>

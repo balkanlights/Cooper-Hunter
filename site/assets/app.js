@@ -354,3 +354,21 @@
     shown = 48; render();
   });
 })();
+
+/* jellemzők fülek + Mutass többet (lengyel termékoldal mintájára) */
+document.querySelectorAll(".features-sec").forEach(function (sec) {
+  var tabs = sec.querySelectorAll(".ftab"), panels = sec.querySelectorAll(".fpanel");
+  tabs.forEach(function (tab) {
+    tab.addEventListener("click", function () {
+      tabs.forEach(function (t) { t.setAttribute("aria-selected", String(t === tab)); });
+      panels.forEach(function (p) { p.hidden = p.dataset.fpanel !== tab.dataset.ftab; });
+    });
+  });
+  var more = sec.querySelector(".show-more"), box = sec.querySelector(".fmore");
+  if (more && box) more.addEventListener("click", function () {
+    var open = more.getAttribute("aria-expanded") === "true";
+    more.setAttribute("aria-expanded", String(!open));
+    box.hidden = open;
+    more.firstChild.textContent = open ? "Mutass többet " : "Mutass kevesebbet ";
+  });
+});
