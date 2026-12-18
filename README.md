@@ -5,7 +5,7 @@ klimakonwektory, sterowanie), zbudowana bez frameworka i bez Lovable.
 Dane techniczne: karty katalogowe producenta (cooperhunter.pl), ceny netto
 z cennika 2026/2027 tam, gdzie podano.
 
-**Strona na żywo:** https://balkanlights.github.io/cooper-hunter/
+**Strona na żywo:** https://balkanlights.github.io/Cooper-Hunter/
 
 ## Struktura repozytorium
 
@@ -42,6 +42,10 @@ workflow wgrywa zawartość folderu `site/` jako artefakt Pages.
 
 Jednorazowe włączenie w repozytorium:
 **Settings → Pages → Source: GitHub Actions**.
+
+Alternatywnie działa też **Settings → Pages → Source: Deploy from a branch →
+main / (root)**: plik `index.html` w głównym folderze przekierowuje wtedy
+z adresu głównego do `site/`, więc adres na żywo pozostaje ten sam.
 
 Wszystkie linki są względne, więc strona działa też na własnej domenie
 (plik `CNAME` w folderze `site/`).
