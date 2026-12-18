@@ -1,0 +1,29 @@
+[
+ {
+  "model": "CH-P23W5i",
+  "family": "Andes",
+  "category": "oczyszczacze",
+  "cooling_kw": null,
+  "heating_kw": null,
+  "seer": null,
+  "scop": null,
+  "eer": null,
+  "cop": null,
+  "energy_class_cooling": null,
+  "energy_class_heating": null,
+  "refrigerant": null,
+  "wifi": null,
+  "operating_range_cooling": null,
+  "operating_range_heating": null,
+  "indoor_dimensions_mm": "325x172x500",
+  "indoor_weight_kg": 5.7,
+  "outdoor_dimensions_mm": null,
+  "outdoor_weight_kg": null,
+  "indoor_noise_db": 50.4,
+  "airflow_m3h": 200,
+  "price_pln_net": 500,
+  "datasheet_url": "https://cooperhunter.pl/storage/files/2026/05/rebHPfkNgVqz4xPzWWysOfkyC/karta-oczyszczacz-andes.pdf",
+  "source_url": "https://cooperhunter.pl/storage/files/2026/11/y5fFxmR7YjHihIy0OpjDsN1Y6/erkul-cennik-2026-2027.pdf",
+  "notes": "Room 20-30 m2, airflow 200+-10%, noise 26.3-50.4 dB(A), HEPA13 5-layer + ionizer, 50W; Tien-shan not in 2026/2027 price list and no PL datasheet found in search"
+ }
+]
